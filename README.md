@@ -2,6 +2,8 @@
 
 Ứng dụng ôn Vật lý 1 dựa trên giao diện và tính năng của dự án tham khảo `thtt/`, với nội dung biên soạn theo đề và bài tập trong `deon/`.
 
+Web ôn tập: **https://giangpvg.me/vatly1/**.
+
 - **200 câu**, chia thành 7 chủ đề, có đáp án và lời giải; gồm 187 bài tập và 13 câu lý thuyết.
 - **8 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng. **Đề 05–08 chỉ gồm 100 bài tập tính toán mới.**
 - Ôn theo chủ đề, hiện lời giải ngay; thi thử cho sửa đáp án trước khi nộp và tự nộp khi hết giờ.
@@ -72,6 +74,12 @@ Kiểm tra gồm ôn luyện, lời giải, thi thử cố định và tùy ch�
 ## Build và lưu tiến độ
 
 `npm run build` tạo `dist/` để đưa lên hosting tĩnh. Không cần backend. Khi đưa vào đường dẫn con, dùng `npm run build -- --base=/vatly1/` và kiểm tra bằng `npm run preview -- --base=/vatly1/`.
+
+Repo dùng GitHub Pages với nguồn **GitHub Actions**. Workflow `.github/workflows/deploy-pages.yml` chạy khi push lên `main`: cài Node.js 22/Python 3.12, kiểm thử, build với base path lấy từ cấu hình Pages, rồi xuất bản riêng `dist/`. Các cập nhật chỉ sửa `README.md` hoặc `docs/` không chạy lại triển khai. Có thể chạy thủ công trong tab Actions bằng **Run workflow**.
+
+GitHub Pages phải dùng **Settings → Pages → Build and deployment → Source → GitHub Actions**. Việc phục vụ trực tiếp thư mục gốc của nhánh sẽ đưa HTML chưa build lên web, khiến đường dẫn `/src/main.js` bị lỗi và trang trắng. Thư mục `dist/` tiếp tục được bỏ qua trong Git; workflow tạo bản build khi triển khai.
+
+Đã kiểm tra bản build tại đường dẫn `/vatly1/` và website thật bằng Chrome: đủ 200 câu/8 đề, làm bài, chấm điểm, lưu/tiếp tục, tự nộp và bố cục điện thoại đều đạt.
 
 Tiến độ lưu bằng `localStorage` với khóa riêng `vatly1-study-v1`; xóa dữ liệu trang sẽ xóa tiến độ. Đồng hồ vẫn chạy khi rời trang. Phông chữ trực tuyến có phông dự phòng, còn thư viện Markdown và toán được đóng gói cùng bản build.
 

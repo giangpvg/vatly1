@@ -13,6 +13,7 @@ Tái sử dụng ứng dụng trong `thtt/` để tự ôn Vật lý 1 từ tài
 - `src/quiz.js` xử lý chọn câu, chấm điểm và thời gian; `src/main.js` hiển thị và lưu tiến độ bằng khóa riêng `vatly1-study-v1`.
 - Markdown được làm sạch bằng DOMPurify; KaTeX hiển thị công thức. Thư viện đóng gói cùng ứng dụng.
 - Ứng dụng chạy tại thư mục gốc; `thtt/` là dự án tham khảo.
+- GitHub Pages dùng nguồn GitHub Actions. `.github/workflows/deploy-pages.yml` kiểm thử và build trên Node.js 22/Python 3.12, lấy base path từ Pages, chỉ xuất bản `dist/` khi push lên `main`; thay đổi chỉ trong `docs/` hoặc `README.md` không kích hoạt triển khai.
 
 ## Dữ liệu và quy ước
 
@@ -31,6 +32,12 @@ Tái sử dụng ứng dụng trong `thtt/` để tự ôn Vật lý 1 từ tài
 
 Đã hoàn thành bản chạy cục bộ tại thư mục gốc. Tám đề Markdown kèm đáp án/lời giải nằm trong `Dethi/`, nguồn theo chủ đề trong `Cauhoi/`. Đợt mới là `Dethi/de-05.md` đến `Dethi/de-08.md`, chỉ có bài tập. Chrome đã làm và chấm đúng cả bốn đề mới, kiểm tra lời giải và không có lỗi công thức. Hướng dẫn sử dụng và cập nhật ở `README.md`; ma trận dạng bài ở `docs/01-question-design.md`; danh mục và giới hạn nguồn ở `docs/02-sources.md`.
 
-Khuyến nghị Node.js 22; các thư viện yêu cầu Node.js 20 trở lên. Môi trường máy có Node.js 18 nên đã dùng Node.js 22 trong thư mục tạm cho kiểm thử trình duyệt. Build trên môi trường hiện có cũng thành công. Chưa có bước xuất bản website trong phạm vi công việc này.
+Khuyến nghị Node.js 22; các thư viện yêu cầu Node.js 20 trở lên. Môi trường máy có Node.js 18 nên đã dùng Node.js 22 trong thư mục tạm cho kiểm thử trình duyệt. Build trên môi trường hiện có cũng thành công.
+
+## Triển khai và sửa trang trắng — 2026-12-27
+
+Website đã xuất bản tại **https://giangpvg.me/vatly1/**. Trước khi sửa, Pages dùng kiểu `legacy`, nguồn nhánh `main` tại thư mục gốc: HTML còn `%BASE_URL%` và gọi `/src/main.js`, tài nguyên trả 404 nên trang trắng. Đã chuyển Pages sang kiểu `workflow`, thêm quy trình build Vite và đẩy commit `5be1e73` lên `origin/main`.
+
+[Lần chạy triển khai](https://github.com/giangpvg/vatly1/actions/runs/52102061837) đã kiểm thử, build và deploy thành công. HTML production hiện tải JavaScript/CSS từ `/vatly1/assets/`. Chrome kiểm tra cả preview production tại `/vatly1/` và website thật đều đạt: đủ 7 chủ đề/8 đề, chọn/sửa đáp án, lời giải, chấm điểm, lưu/tiếp tục, câu lưu/sai, lịch sử, tự nộp và bố cục 320–1440 px. Không có lỗi JavaScript hoặc tài nguyên cục bộ. Các bản cập nhật tiếp theo cần push lên `main` và theo dõi workflow này.
 
 Dự án chưa có `.ai/` khi bắt đầu; tiếp tục lưu ngữ cảnh tại `docs/` theo chỉ dẫn của người dùng.
