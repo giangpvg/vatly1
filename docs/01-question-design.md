@@ -93,4 +93,10 @@ Theo yêu cầu chỉ sinh bài tập, thêm 100 bài tính toán với số li�
 | 06 | 4 | Áp lực thang máy; mặt phẳng nghiêng có ma sát; Atwood; lực căng dây cân bằng |
 | 07 | 3 | Xung lượng khi bật ngược; va chạm dính; tọa độ khối tâm |
 
-Ngân hàng hiện có 200 câu, gồm 187 bài tập và 13 câu lý thuyết cũ. Số câu theo chủ đề 01–07 là 25, 39, 38, 24, 35, 22, 17. Tám đề rời nhau. Toàn bộ 100 mã câu cũ và nội dung của chúng được giữ nguyên; `tests/legacy-question-hashes.json` lưu dấu kiểm tra để phát hiện việc vô tình đánh số lại làm lệch tiến độ trình duyệt.
+Sau đề 08, ngân hàng có 200 câu, gồm 187 bài tập và 13 câu lý thuyết cũ. Số câu theo chủ đề 01–07 là 25, 39, 38, 24, 35, 22, 17. Tám đề đầu rời nhau. Các đợt bổ sung giữ nguyên mã và nội dung của câu đã có.
+
+## Đề 09–18 — thêm 10 đề bài tập
+
+Thêm 250 bài tính toán theo ma trận 25 dạng của đề 05–08, đủ bảy chủ đề trong mỗi đề. Dữ kiện của từng dạng được thay mới, không trùng bộ thông số với ngân hàng trước đó hoặc giữa 10 đề mới. Mỗi bài có bốn phương án khác nhau và lời giải tính số; không bổ sung câu lý thuyết.
+
+Tổng hiện tại: 450 câu/18 đề, gồm 437 bài tập và 13 câu lý thuyết cũ. Số câu theo chủ đề 01–07: 55, 79, 78, 54, 75, 62, 47. Mỗi đề vẫn có 25 câu/60 phút; 18 đề không dùng lại ID câu của nhau. Toàn bộ 200 câu và tám cấu hình đề cũ giữ nguyên. `tests/legacy-question-hashes.json` lưu dấu kiểm tra 200 câu trước để phát hiện việc vô tình đánh số lại hoặc thay nội dung làm lệch tiến độ trình duyệt.

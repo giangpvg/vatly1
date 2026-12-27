@@ -4,13 +4,13 @@
 
 Web ôn tập: **https://giangpvg.me/vatly1/**.
 
-- **200 câu**, chia thành 7 chủ đề, có đáp án và lời giải; gồm 187 bài tập và 13 câu lý thuyết.
-- **8 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng. **Đề 05–08 chỉ gồm 100 bài tập tính toán mới.**
+- **450 câu**, chia thành 7 chủ đề, có đáp án và lời giải; gồm 437 bài tập và 13 câu lý thuyết.
+- **18 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng. **Đề 05–18 chỉ gồm bài tập tính toán; đợt mới 09–18 có 250 bài mới.**
 - Ôn theo chủ đề, hiện lời giải ngay; thi thử cho sửa đáp án trước khi nộp và tự nộp khi hết giờ.
 - Lưu bài đang làm, lịch sử, câu sai và câu đánh dấu trên trình duyệt.
 - Công thức toán, tìm kiếm không dấu và giao diện điện thoại.
 
-Tám đề dùng chung ngân hàng 200 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi gồm các dạng được chọn từ PDF đã cung cấp; chưa có toàn bộ bài giảng để xác nhận bao phủ toàn bộ học phần.
+18 đề dùng chung ngân hàng 450 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi gồm các dạng được chọn từ PDF đã cung cấp; chưa có toàn bộ bài giảng để xác nhận bao phủ toàn bộ học phần.
 
 ## Chạy web
 
@@ -33,6 +33,16 @@ Mở địa chỉ Vite in ra, thường là `http://localhost:5173/`. Chạy cá
 - [Đề 06 — bài tập tính toán](Dethi/de-06.md)
 - [Đề 07 — bài tập tính toán](Dethi/de-07.md)
 - [Đề 08 — bài tập tính toán](Dethi/de-08.md)
+- [Đề 09 — bài tập tính toán](Dethi/de-09.md)
+- [Đề 10 — bài tập tính toán](Dethi/de-10.md)
+- [Đề 11 — bài tập tính toán](Dethi/de-11.md)
+- [Đề 12 — bài tập tính toán](Dethi/de-12.md)
+- [Đề 13 — bài tập tính toán](Dethi/de-13.md)
+- [Đề 14 — bài tập tính toán](Dethi/de-14.md)
+- [Đề 15 — bài tập tính toán](Dethi/de-15.md)
+- [Đề 16 — bài tập tính toán](Dethi/de-16.md)
+- [Đề 17 — bài tập tính toán](Dethi/de-17.md)
+- [Đề 18 — bài tập tính toán](Dethi/de-18.md)
 
 Mỗi file có phần đề, bảng đáp án nhanh và lời giải ở cuối. Nguồn câu hỏi theo chủ đề nằm trong `Cauhoi/`. Trang chủ có liên kết xem PDF minh họa gốc.
 
@@ -52,7 +62,7 @@ Hoặc sửa dữ kiện và lời giải trong `scripts/generate_physics.py`, s
 npm run generate
 ```
 
-Lệnh này **ghi lại toàn bộ bảy bộ câu hỏi, tám file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới. Đợt bổ sung đề 05–08 giữ nguyên mã và nội dung của 100 câu trước; kiểm thử đối chiếu ảnh chụp dữ liệu xác nhận tiến độ cũ tiếp tục khớp.
+Lệnh này **ghi lại toàn bộ bảy bộ câu hỏi, 18 file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới. Đợt 09–18 giữ nguyên mã và nội dung của 200 câu trước cùng cấu trúc tám đề cũ; kiểm thử đối chiếu dữ liệu xác nhận tiến độ cũ tiếp tục khớp.
 
 ## Kiểm tra
 
@@ -61,7 +71,7 @@ npm test
 npm run build
 ```
 
-Các kiểm thử kiểm tra cấu trúc 200 câu, 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Đồng thời kiểm tra 100 câu mới đều là bài tập và 100 câu cũ giữ nguyên. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
+Các kiểm thử kiểm tra cấu trúc 450 câu, 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Đồng thời kiểm tra 250 bài mới chỉ là bài tập, dữ kiện không lặp với ngân hàng cũ hoặc với nhau, và 200 câu trước giữ nguyên. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
 
 Máy đã cài Google Chrome có thể kiểm tra giao diện khi dev server đang chạy:
 
@@ -79,7 +89,7 @@ Repo dùng GitHub Pages với nguồn **GitHub Actions**. Workflow `.github/work
 
 GitHub Pages phải dùng **Settings → Pages → Build and deployment → Source → GitHub Actions**. Việc phục vụ trực tiếp thư mục gốc của nhánh sẽ đưa HTML chưa build lên web, khiến đường dẫn `/src/main.js` bị lỗi và trang trắng. Thư mục `dist/` tiếp tục được bỏ qua trong Git; workflow tạo bản build khi triển khai.
 
-Đã kiểm tra bản build tại đường dẫn `/vatly1/` và website thật bằng Chrome: đủ 200 câu/8 đề, làm bài, chấm điểm, lưu/tiếp tục, tự nộp và bố cục điện thoại đều đạt.
+Đã kiểm tra bản build tại đường dẫn `/vatly1/` và website thật bằng Chrome: đủ 450 câu/18 đề, làm bài, chấm điểm, lưu/tiếp tục, tự nộp và bố cục điện thoại đều đạt.
 
 Tiến độ lưu bằng `localStorage` với khóa riêng `vatly1-study-v1`; xóa dữ liệu trang sẽ xóa tiến độ. Đồng hồ vẫn chạy khi rời trang. Phông chữ trực tuyến có phông dự phòng, còn thư viện Markdown và toán được đóng gói cùng bản build.
 
