@@ -1,8 +1,8 @@
 # Bộ câu hỏi: Động học chất điểm
 
-**Tổng số câu:** 12
+**Tổng số câu:** 13
 
-Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
 
 ## Phần I. Kiến thức nền tảng
@@ -93,6 +93,13 @@ B. $y=4x-2x^3$
 C. $y=12x-54x^3$
 D. $y=4x+2x^3$
 
+**Câu 13.** Chất điểm chuyển động dọc Ox với vận tốc v = 2t² − 1 (m/s), t tính bằng giây. Gia tốc trung bình từ t = 0 đến t = 3 s bằng bao nhiêu?
+
+A. 6 m/s²
+B. 12 m/s²
+C. 17 m/s²
+D. 18 m/s²
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -109,6 +116,7 @@ D. $y=4x+2x^3$
 | 10 | D |
 | 11 | C |
 | 12 | B |
+| 13 | A |
 
 - **Câu 1 (A):** Gia tốc pháp tuyến $a_n=v^2/\rho$ vuông góc với vận tốc và làm thay đổi hướng vận tốc. Gia tốc tiếp tuyến làm thay đổi tốc độ.
 
@@ -133,3 +141,5 @@ D. $y=4x+2x^3$
 - **Câu 11 (C):** Lấy đạo hàm theo từng thành phần: $\vec v=d\vec r/dt=3t\vec i-5\vec j$. Thay $t=2$ s được $\vec v=6\vec i-5\vec j$ cm/s. Đơn vị vị trí là cm nên vận tốc là cm/s.
 
 - **Câu 12 (B):** Từ $x=3t$ suy ra $t=x/3$. Thay vào $y=12t-54t^3$ được $y=(12/3)x-(54/3^3)x^3$, tức $y=4x-2x^3$. Cần chia hệ số bậc ba cho $3^3$, không phải $3$.
+
+- **Câu 13 (A):** $\bar a=(v(3)-v(0))/(3-0)=(17-(-1))/3=6$ m/s². Gia tốc tức thời $a=4t$ tại cuối khoảng là 12 m/s², khác gia tốc trung bình.

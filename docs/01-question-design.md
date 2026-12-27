@@ -2,7 +2,7 @@
 
 Nguồn tham khảo: `deon/Test De 1_Vat ly 1_GD2_HK1_23_24.pdf`, đề minh họa mã 899, ba trang, 25 câu trong 60 phút. Không có đáp án chính thức trong file. Nội dung đã được đọc từ ảnh từng trang; trích xuất text đơn thuần không đọc được đề.
 
-Mỗi đề mới giữ thứ tự 25 dạng dưới đây. Các bài tính có số liệu khác đề gốc và khác nhau giữa ba đề; các câu lý thuyết có biến thể về cùng khái niệm. Phạm vi được xác định theo đề mẫu, chưa có bài giảng để đối chiếu toàn bộ chương trình.
+Ba đề 01–03 giữ thứ tự 25 dạng dưới đây. Các bài tính có số liệu khác đề gốc và khác nhau giữa ba đề; các câu lý thuyết có biến thể về cùng khái niệm. Phạm vi được xác định theo đề mẫu, chưa có bài giảng để đối chiếu toàn bộ chương trình.
 
 | Câu trong đề | Dạng bài | Chủ đề |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Mỗi đề mới giữ thứ tự 25 dạng dưới đây. Các bài tính có 
 | 24 | Định nghĩa vận tốc góc và gia tốc góc trung bình | 03 |
 | 25 | Khử thời gian để tìm phương trình quỹ đạo | 01 |
 
-Mỗi đề gồm 4 câu chủ đề 01, 7 câu chủ đề 02, 6 câu chủ đề 03, 3 câu chủ đề 04 và 5 câu chủ đề 05. Ngân hàng tổng cộng tương ứng 12, 21, 18, 9 và 15 câu.
+Mỗi đề gồm 4 câu chủ đề 01, 7 câu chủ đề 02, 6 câu chủ đề 03, 3 câu chủ đề 04 và 5 câu chủ đề 05. Riêng ba đề 01–03 có tương ứng 12, 21, 18, 9 và 15 câu theo năm chủ đề này.
 
 ## Điểm cần làm rõ từ đề gốc
 
@@ -45,3 +45,36 @@ Mỗi đề gồm 4 câu chủ đề 01, 7 câu chủ đề 02, 6 câu chủ đ�
 ## Kiểm chứng
 
 `tests/physics-cases.json` giữ dữ kiện ban đầu, loại bài và đáp án kỳ vọng của bộ sinh. `tests/quiz.test.js` tính lại độc lập các câu số liệu, kiểm tra đạo hàm/tích phân và khử thời gian; đối chiếu nội dung sau chuyển đổi Markdown. Toàn bộ biểu thức toán được kiểm tra bằng KaTeX với chế độ báo lỗi. Các phương án nhiễu dùng lỗi đổi đơn vị, thiếu hệ số 1/2, sai dấu, dùng vận tốc tức thời thay trung bình hoặc nhầm Cp với Cv tùy dạng.
+
+
+## Đề 04 — bổ sung từ các PDF mới
+
+Đề 04 có 25 câu thuộc các dạng sau, theo thứ tự:
+
+1. Quán tính và định luật I Newton.
+2. Áp lực trong thang máy tăng tốc.
+3. Kéo vật bằng lực xiên, không ma sát.
+4. Trượt trên mặt phẳng nghiêng có ma sát.
+5. Cân bằng dây treo dưới lực ngang.
+6. Máy Atwood lý tưởng.
+7. Động lượng và đổi km/h sang m/s.
+8. Xung lượng khi bóng bật ngược khỏi tường.
+9. Va chạm dính một chiều.
+10. Giật lùi của súng.
+11. Tọa độ khối tâm.
+12. Hình trụ đặc lăn không trượt.
+13. Bảo toàn mômen động lượng.
+14. Mômen lực tiếp tuyến.
+15. Hãm quay, đổi vòng/phút sang rad/s.
+16. Nhiệt lượng trong nén đẳng áp với nội năng đã biết.
+17. Nhiệt lượng đẳng tích khí đơn nguyên tử.
+18. Nhiệt dung riêng, không có chuyển thể.
+19. Công giãn đẳng nhiệt thuận nghịch.
+20. Thể tích sau nén đoạn nhiệt thuận nghịch.
+21. Thể tích từ phương trình khí lý tưởng.
+22. Phương trình khí lý tưởng giữa hai trạng thái.
+23. Tích phân công lực biến thiên theo vị trí.
+24. Độ cao nảy sau hao hụt cơ năng.
+25. Gia tốc trung bình từ vận tốc đa thức.
+
+Ngân hàng cuối cùng có 100 câu/7 chủ đề. Số câu theo chủ đề 01–07: 13, 23, 22, 12, 19, 6, 5. Cả bốn đề rời nhau, không có câu dùng lại giữa các đề. Danh mục tài liệu và các giới hạn đọc nguồn được ghi ở `docs/02-sources.md`.

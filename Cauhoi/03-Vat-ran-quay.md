@@ -1,8 +1,8 @@
 # Bộ câu hỏi: Chuyển động quay của vật rắn
 
-**Tổng số câu:** 18
+**Tổng số câu:** 22
 
-Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
 
 ## Phần I. Kiến thức nền tảng
@@ -135,6 +135,34 @@ B. -4 rad/s
 C. -2 rad/s
 D. 2 rad/s
 
+**Câu 19.** Hình trụ đặc đồng chất lăn không trượt từ nghỉ xuống một dốc có độ chênh cao 3 m. Cho I = mR²/2 quanh trục đối xứng, bỏ qua hao phí và lấy g = 10 m/s². Tốc độ khối tâm ở chân dốc xấp xỉ bằng bao nhiêu?
+
+A. 10 m/s
+B. 7,75 m/s
+C. 5,48 m/s
+D. 6,32 m/s
+
+**Câu 20.** Một hệ quay quanh trục cố định có tổng mômen ngoại lực đối với trục bằng không. Mômen quán tính giảm từ 4 xuống 2 kg·m², tốc độ góc ban đầu 3 rad/s. Tốc độ góc sau bằng bao nhiêu?
+
+A. 6 rad/s
+B. 1,5 rad/s
+C. 12 rad/s
+D. 3 rad/s
+
+**Câu 21.** Tác dụng lực tiếp tuyến 18 N vào vành đĩa bán kính 0,4 m. Lực nằm trong mặt phẳng đĩa. Độ lớn mômen lực đối với trục qua tâm vuông góc mặt đĩa bằng bao nhiêu?
+
+A. 7,2 N·m
+B. 3,6 N·m
+C. 14,4 N·m
+D. 45 N·m
+
+**Câu 22.** Bánh đà có mômen quán tính 0,6 kg·m² quay với tốc độ 300 vòng/phút, sau đó bị hãm chậm dần đều và dừng trong 10 s. Độ lớn mômen lực hãm xấp xỉ bằng bao nhiêu?
+
+A. 18 N·m
+B. 1,88 N·m
+C. 0,6 N·m
+D. 3,77 N·m
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -157,6 +185,10 @@ D. 2 rad/s
 | 16 | A |
 | 17 | B |
 | 18 | D |
+| 19 | D |
+| 20 | A |
+| 21 | A |
+| 22 | B |
 
 - **Câu 1 (D):** Vận tốc góc trung bình bằng độ dời góc chia khoảng thời gian. Đạo hàm $d\theta/dt$ là vận tốc góc tức thời; $\Delta\omega/\Delta t$ là gia tốc góc trung bình.
 
@@ -193,3 +225,11 @@ D. 2 rad/s
 - **Câu 17 (B):** Tích phân $d\theta/dt=8t-5$ cho $\theta=4t^2-5t+C$. Điều kiện đầu cho $C=3$, vậy $\theta=4t^2-5t+3$ rad. Khi tích phân $at$, hệ số phải là $a/2$.
 
 - **Câu 18 (D):** Vận tốc góc $\omega=d\theta/dt=8t-10$, nên $\omega(1)=-2$ rad/s. Tốc độ góc là độ lớn $|\omega|=2$ rad/s và luôn không âm.
+
+- **Câu 19 (D):** Bảo toàn cơ năng với $v=\omega R$: $mgh=\frac12mv^2+\frac12I\omega^2=\frac34mv^2$. Suy ra $v=\sqrt{4gh/3}=\sqrt{40}\approx 6,32$ m/s. Cần tính cả động năng tịnh tiến và quay.
+
+- **Câu 20 (A):** Bảo toàn mômen động lượng: $I_1\omega_1=I_2\omega_2$. Vậy $\omega_2=4\cdot3/2=6$ rad/s. Động năng quay không nhất thiết bảo toàn khi hệ thay đổi cấu hình.
+
+- **Câu 21 (A):** Lực tiếp tuyến vuông góc với bán kính nên $\tau=RF\sin90^\circ=0.4\cdot18=7.2$ N·m. Dùng bán kính, không dùng đường kính.
+
+- **Câu 22 (B):** Đổi $\omega_0=300\cdot2\pi/60=10\pi$ rad/s. $|\alpha|=\omega_0/10=\pi$ rad/s², nên $|\tau|=I|\alpha|=0.6\pi\approx 1,88$ N·m. Mômen hãm có chiều ngược với vận tốc góc.

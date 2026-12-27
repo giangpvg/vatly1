@@ -1,8 +1,8 @@
 # Bộ câu hỏi: Khí lý tưởng và các quá trình
 
-**Tổng số câu:** 9
+**Tổng số câu:** 12
 
-Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
 
 ## Phần I. Kiến thức nền tảng
@@ -72,6 +72,27 @@ B. 360 kPa
 C. 40 kPa
 D. 120 kPa
 
+**Câu 10.** Khí O₂ lý tưởng được nén đoạn nhiệt thuận nghịch từ 1 atm, 16 lít đến áp suất 2 atm. Bỏ qua kích thích dao động, cho γ = 1,4. Thể tích cuối xấp xỉ bằng bao nhiêu?
+
+A. 16 lít
+B. 32 lít
+C. 9,75 lít
+D. 8 lít
+
+**Câu 11.** Bình chứa 0,4 mol khí lý tưởng ở 300 K và 100 kPa. Lấy R = 8,315 J/(mol·K). Thể tích khí bằng bao nhiêu lít?
+
+A. 19,96 lít
+B. 4,99 lít
+C. 9,98 lít
+D. 99,78 lít
+
+**Câu 12.** Một lượng khí lý tưởng cố định chuyển từ trạng thái 300 K, 100 kPa, 10 lít sang trạng thái 150 kPa, 12 lít. Nhiệt độ cuối bằng bao nhiêu?
+
+A. 540 K
+B. 360 K
+C. 250 K
+D. 450 K
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -85,6 +106,9 @@ D. 120 kPa
 | 7 | A |
 | 8 | A |
 | 9 | B |
+| 10 | C |
+| 11 | C |
+| 12 | A |
 
 - **Câu 1 (A):** Dùng $TV^{\gamma-1}=\mathrm{const}$, suy ra $T_2=T_1(V_1/V_2)^{0.4}=320(12/24)^{0.4}\approx 242,51$ K. Giãn nở đoạn nhiệt làm khí lạnh đi.
 
@@ -103,3 +127,9 @@ D. 120 kPa
 - **Câu 8 (A):** $T=pV/(nR)=1,2\cdot101325\cdot0,04/(1,5\cdot8.315)\approx 350,95$ K. Suy ra $t=T-273.15\approx 77,8$ °C. Phải đổi lít sang m³ và atm sang Pa.
 
 - **Câu 9 (B):** Đẳng nhiệt với lượng khí không đổi: $p_1V_1=p_2V_2$. Suy ra $p_2=p_1V_1/V_2=120\cdot900/300=360$ kPa. Hai thể tích cùng đơn vị nên có thể lấy tỉ số trực tiếp.
+
+- **Câu 10 (C):** $p_1V_1^\gamma=p_2V_2^\gamma$, nên $V_2=V_1(p_1/p_2)^{1/\gamma}=16(1/2)^{1/1.4}\approx 9,75$ lít. Không dùng định luật Boyle của quá trình đẳng nhiệt.
+
+- **Câu 11 (C):** $V=nRT/p=0.4\cdot8.315\cdot300/100000=0.009978$ m³, nên $V\approx 9,98$ lít. Nhân 1000 khi đổi m³ sang lít.
+
+- **Câu 12 (A):** $p_1V_1/T_1=p_2V_2/T_2$. Do đó $T_2=T_1p_2V_2/(p_1V_1)=300\cdot150\cdot12/(100\cdot10)=540$ K. Các áp suất và thể tích đã cùng đơn vị tương ứng.

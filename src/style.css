@@ -2388,7 +2388,7 @@ dialog > p {
 .brand-mark { width: 56px; height: 56px; }
 .exam-library { margin: 12px 0 44px; }
 .exam-library .eyebrow { display: block; margin-bottom: 9px; }
-.exam-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.exam-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exam-card {
   background: #fff;
   border: 1px solid var(--line);

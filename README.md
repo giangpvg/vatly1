@@ -1,14 +1,14 @@
 # Vật lý 1 · Góc ôn tập
 
-Ứng dụng ôn Vật lý 1 dựa trên giao diện và tính năng của dự án tham khảo `thtt/`, với nội dung biên soạn theo đề minh họa mã 899 trong `deon/`.
+Ứng dụng ôn Vật lý 1 dựa trên giao diện và tính năng của dự án tham khảo `thtt/`, với nội dung biên soạn theo đề và bài tập trong `deon/`.
 
-- **75 câu hỏi mới**, chia thành 5 chủ đề, có đáp án và lời giải.
-- **3 đề cố định**, mỗi đề 25 câu/60 phút, giữ đủ 25 dạng bài của đề tham khảo.
+- **100 câu hỏi mới**, chia thành 7 chủ đề, có đáp án và lời giải.
+- **4 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng từ tài liệu mới.
 - Ôn theo chủ đề, hiện lời giải ngay; thi thử cho sửa đáp án trước khi nộp và tự nộp khi hết giờ.
 - Lưu bài đang làm, lịch sử, câu sai và câu đánh dấu trên trình duyệt.
 - Công thức toán, tìm kiếm không dấu và giao diện điện thoại.
 
-Ba đề dùng chung ngân hàng 75 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi kiến thức bám đề PDF đã cung cấp; chưa có bài giảng để xác nhận bao phủ toàn bộ học phần.
+Bốn đề dùng chung ngân hàng 100 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi gồm các dạng được chọn từ PDF đã cung cấp; chưa có toàn bộ bài giảng để xác nhận bao phủ toàn bộ học phần.
 
 ## Chạy web
 
@@ -26,6 +26,7 @@ Mở địa chỉ Vite in ra, thường là `http://localhost:5173/`. Chạy cá
 - [Đề ôn số 01](Dethi/de-01.md)
 - [Đề ôn số 02](Dethi/de-02.md)
 - [Đề ôn số 03](Dethi/de-03.md)
+- [Đề ôn số 04 — bổ sung](Dethi/de-04.md)
 
 Mỗi file có phần đề, bảng đáp án nhanh và lời giải ở cuối. Nguồn câu hỏi theo chủ đề nằm trong `Cauhoi/`. Trang chủ có liên kết xem PDF minh họa gốc.
 
@@ -33,7 +34,7 @@ Mỗi file có phần đề, bảng đáp án nhanh và lời giải ở cuối.
 
 Lấy g = 10 m/s², R = 8,315 J/(mol·K), 1 atm = 101325 Pa. Đổi °C sang Kelvin bằng cộng 273,15. Quy ước Q = ΔU + A, với A là công khí thực hiện. Khí lưỡng nguyên tử bỏ qua kích thích dao động. Các giả thiết đặc thù được ghi ngay trong từng câu.
 
-Đã đọc trực tiếp ba trang đề gốc. Các câu tính toán dùng dữ kiện mới; mỗi câu có bốn phương án khác nhau. Đặc biệt, tốc độ góc dùng độ lớn của vận tốc góc và các bài đoạn nhiệt nêu rõ giả thiết thuận nghịch.
+Đã đọc trực tiếp ba trang đề gốc, hai đề bổ sung dạng ảnh và nội dung đọc được của hai tài liệu bài tập/minh họa. Các câu tính toán dùng dữ kiện mới; mỗi câu có bốn phương án khác nhau. Tốc độ góc dùng độ lớn của vận tốc góc và các bài đoạn nhiệt nêu rõ giả thiết thuận nghịch. Chi tiết giới hạn tài liệu: [docs/02-sources.md](docs/02-sources.md).
 
 ## Cập nhật nội dung
 
@@ -45,7 +46,7 @@ Hoặc sửa dữ kiện và lời giải trong `scripts/generate_physics.py`, s
 npm run generate
 ```
 
-Lệnh này **ghi lại toàn bộ năm bộ câu hỏi, ba file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới.
+Lệnh này **ghi lại toàn bộ bảy bộ câu hỏi, bốn file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới.
 
 ## Kiểm tra
 
@@ -54,7 +55,7 @@ npm test
 npm run build
 ```
 
-Các kiểm thử kiểm tra cấu trúc 75 câu, độ phủ 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
+Các kiểm thử kiểm tra cấu trúc 100 câu, 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
 
 Máy đã cài Google Chrome có thể kiểm tra giao diện khi dev server đang chạy:
 

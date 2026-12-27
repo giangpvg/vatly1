@@ -1,4 +1,4 @@
-"""Generate three reproducible practice exams inspired by the supplied PDF."""
+"""Generate reproducible practice exams inspired by the supplied PDFs."""
 import json
 import math
 import random
@@ -12,25 +12,28 @@ TITLES = {
     '03': 'Chuyển động quay của vật rắn',
     '04': 'Khí lý tưởng và các quá trình',
     '05': 'Nguyên lý nhiệt động lực học',
+    '06': 'Định luật Newton và các lực cơ học',
+    '07': 'Động lượng, va chạm và khối tâm',
 }
 SLUGS = {'01': 'Dong-hoc', '02': 'Cong-nang-luong', '03': 'Vat-ran-quay',
-         '04': 'Khi-ly-tuong', '05': 'Nhiet-dong-luc-hoc'}
+         '04': 'Khi-ly-tuong', '05': 'Nhiet-dong-luc-hoc',
+         '06': 'Dinh-luat-Newton', '07': 'Dong-luong-va-cham'}
 
 
 def fmt(value):
     return f'{value:.2f}'.rstrip('0').rstrip('.').replace('.', ',')
 
 
-def create_exam(variant):
+def question_builders(exam_number):
     rows = []
 
     def add(kind, chapter, prompt, answer, distractors, explanation, section=2, **verification):
         options = [answer, *distractors]
         assert len(options) == len(set(options)) == 4, (kind, options)
-        random.Random(899 + variant * 100 + len(rows)).shuffle(options)
+        random.Random(899 + (exam_number - 1) * 100 + len(rows)).shuffle(options)
         rows.append(dict(kind=kind, chapter=chapter, prompt=prompt, options=options,
                          answer=options.index(answer), explanation=explanation,
-                         section=section, exam=variant + 1, sourceNumber=len(rows) + 1,
+                         section=section, exam=exam_number, sourceNumber=len(rows) + 1,
                          verification=verification))
 
     def numeric(kind, chapter, prompt, value, unit, explanation, alternatives=None, **parameters):
@@ -39,6 +42,11 @@ def create_exam(variant):
             [f'{fmt(v)} {unit}' for v in alternatives], explanation,
             value=value, unit=unit, parameters=parameters)
 
+    return rows, add, numeric
+
+
+def create_exam(variant):
+    rows, add, numeric = question_builders(variant + 1)
     # The order mirrors the 25 archetypes in the reference, using new data.
     m, k, v = [(0.2, 80, 0.6), (0.25, 100, 0.8), (0.16, 64, 1.2)][variant]
     amplitude = v * math.sqrt(m / k) * 100
@@ -261,8 +269,123 @@ def create_exam(variant):
     return rows
 
 
+def create_supplement():
+    rows, add, numeric = question_builders(4)
+    add('newton_inertia', '06',
+        'Trong hệ quy chiếu quán tính, một vật đang chuyển động có hợp lực bằng không. Kết luận nào đúng?',
+        'Vật tiếp tục chuyển động thẳng đều.',
+        ['Vật lập tức dừng lại.', 'Vật luôn chuyển động tròn đều.', 'Vật tiếp tục tăng tốc.'],
+        r'Theo định luật I Newton, khi $\sum\vec F=0$ thì $\vec a=0$. Vận tốc được giữ nguyên cả độ lớn lẫn hướng; vật đang chuyển động sẽ chuyển động thẳng đều.', section=1)
+    numeric('elevator_normal', '06',
+            'Người khối lượng 60 kg đứng trong thang máy đang tăng tốc lên trên với gia tốc 2 m/s². Lấy g = 10 m/s². Áp lực người tác dụng lên sàn có độ lớn bao nhiêu?',
+            720, 'N', r'Chọn chiều dương hướng lên: $N-mg=ma$. Do đó $N=m(g+a)=60(10+2)=720$ N. Áp lực lên sàn và lực sàn đỡ người có cùng độ lớn theo định luật III Newton.',
+            alternatives=[600, 480, 120], m=60, a=2)
+    value = 50 * math.cos(math.pi / 6) / 20
+    numeric('oblique_pull', '06',
+            'Kéo vali khối lượng 20 kg trên sàn ngang không ma sát bằng lực 50 N, chếch lên 30° so với phương ngang. Vali vẫn tiếp xúc sàn, lấy g = 10 m/s². Gia tốc của vali xấp xỉ bằng bao nhiêu?',
+            value, 'm/s²', rf'Theo phương ngang, $ma=F\cos30^\circ$. Vậy $a=50\cos30^\circ/20\approx {fmt(value)}$ m/s². Theo phương đứng $N=mg-F\sin30^\circ=175$ N nên giả thiết tiếp xúc sàn phù hợp.',
+            alternatives=[2.5, 1.25, 4.33], m=20, force=50, angle=30)
+    value = 10 * (math.sin(math.pi / 6) - 0.2 * math.cos(math.pi / 6))
+    numeric('incline_friction', '06',
+            'Một vật đang trượt xuống mặt phẳng nghiêng góc 30° so với phương ngang, hệ số ma sát trượt 0,2. Lấy g = 10 m/s². Gia tốc theo chiều xuống dốc xấp xỉ bằng bao nhiêu?',
+            value, 'm/s²', rf'Chiếu lực dọc dốc: $ma=mg\sin30^\circ-\mu mg\cos30^\circ$. Suy ra $a=10(0.5-0.2\cos30^\circ)\approx {fmt(value)}$ m/s². Ma sát hướng lên dốc vì vật đang trượt xuống.',
+            alternatives=[5, 6.73, 1.73], angle=30, mu=0.2)
+    numeric('string_tension', '06',
+            'Vật khối lượng 4 kg treo bằng dây nhẹ. Một lực ngang 30 N giữ vật cân bằng, dây lệch so với phương thẳng đứng. Lấy g = 10 m/s². Lực căng dây bằng bao nhiêu?',
+            50, 'N', r'Cân bằng cho $T_x=30$ N, $T_y=mg=40$ N. Vì hai thành phần vuông góc, $T=\sqrt{30^2+40^2}=50$ N. Không cộng trực tiếp 30 và 40.',
+            alternatives=[70, 40, 30], m=4, force=30)
+    numeric('atwood', '06',
+            'Hai vật 3 kg và 5 kg nối bằng dây nhẹ không dãn vắt qua ròng rọc lý tưởng không khối lượng, không ma sát. Thả hệ từ nghỉ, lấy g = 10 m/s². Độ lớn gia tốc của mỗi vật bằng bao nhiêu?',
+            2.5, 'm/s²', r'Xét cả hệ theo chiều chuyển động: $(m_2-m_1)g=(m_1+m_2)a$. Do đó $a=(5-3)10/(5+3)=2.5$ m/s². Vật nặng đi xuống, vật nhẹ đi lên.',
+            alternatives=[10, 6.25, 4], m1=3, m2=5)
+    numeric('linear_momentum', '07',
+            'Vật có khối lượng 0,6 kg chuyển động với tốc độ 36 km/h. Độ lớn động lượng của vật là bao nhiêu?',
+            6, 'kg·m/s', r'Đổi $36$ km/h $=10$ m/s. Động lượng có độ lớn $p=mv=0.6\cdot10=6$ kg·m/s. Động lượng là vectơ cùng hướng với vận tốc.',
+            alternatives=[21.6, 3, 60], m=0.6, speed=36)
+    numeric('wall_impulse', '07',
+            'Quả bóng 0,4 kg bay vuông góc vào tường với tốc độ 5 m/s, bật ngược lại với tốc độ 3 m/s. Thời gian tương tác 0,1 s. Bỏ qua xung lượng các lực khác trong va chạm. Độ lớn lực trung bình của tường bằng bao nhiêu?',
+            32, 'N', r'Chọn chiều bóng bay đến tường là dương: $v_i=5$, $v_f=-3$ m/s. $|\Delta p|=m|v_f-v_i|=0.4\cdot8=3.2$ N·s. Vì vậy $|\bar F|=|\Delta p|/\Delta t=32$ N.',
+            alternatives=[8, 3.2, 20], m=0.4, vi=5, vf=-3, dt=0.1)
+    numeric('inelastic_collision', '07',
+            'Vật 2 kg chuyển động trên đường ngang với vận tốc +4 m/s va chạm với vật 3 kg đứng yên. Hai vật dính nhau sau va chạm. Bỏ qua xung lượng ngoại lực theo phương ngang. Vận tốc chung là bao nhiêu?',
+            1.6, 'm/s', r'Bảo toàn động lượng: $m_1v_1+m_2v_2=(m_1+m_2)v$. Do đó $v=(2\cdot4+3\cdot0)/5=1.6$ m/s. Va chạm dính không bảo toàn động năng.',
+            alternatives=[4, 2.67, -1.6], m1=2, m2=3, v1=4, v2=0)
+    numeric('gun_recoil', '07',
+            'Súng khối lượng 8 kg, chưa kể đạn, ban đầu đứng yên trên mặt ngang không ma sát. Bắn viên đạn 20 g theo chiều dương với vận tốc 400 m/s so với mặt đất. Bỏ qua khối lượng khí thuốc. Vận tốc giật lùi của súng bằng bao nhiêu?',
+            -1, 'm/s', r'Động lượng ban đầu bằng không. $Mv+m v_d=0$, nên $v=-m v_d/M=-0.02\cdot400/8=-1$ m/s. Dấu âm biểu thị súng lùi ngược chiều viên đạn; vận tốc đạn đã cho so với mặt đất.',
+            alternatives=[1, -0.5, -2], mass=8, bullet=0.02, speed=400)
+    numeric('center_of_mass', '07',
+            'Hai chất điểm khối lượng 2 kg và 3 kg nằm trên trục Ox, tại các tọa độ lần lượt 1 m và 6 m. Tọa độ khối tâm của hệ bằng bao nhiêu?',
+            4, 'm', r'$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(2\cdot1+3\cdot6)/5=4$ m. Khối tâm nằm gần chất điểm nặng hơn, không phải trung điểm hình học 3,5 m.',
+            alternatives=[3.5, 5, 2], m1=2, m2=3, x1=1, x2=6)
+    value = math.sqrt(40)
+    numeric('rolling_cylinder', '03',
+            'Hình trụ đặc đồng chất lăn không trượt từ nghỉ xuống một dốc có độ chênh cao 3 m. Cho I = mR²/2 quanh trục đối xứng, bỏ qua hao phí và lấy g = 10 m/s². Tốc độ khối tâm ở chân dốc xấp xỉ bằng bao nhiêu?',
+            value, 'm/s', rf'Bảo toàn cơ năng với $v=\omega R$: $mgh=\frac12mv^2+\frac12I\omega^2=\frac34mv^2$. Suy ra $v=\sqrt{{4gh/3}}=\sqrt{{40}}\approx {fmt(value)}$ m/s. Cần tính cả động năng tịnh tiến và quay.',
+            alternatives=[math.sqrt(60), math.sqrt(30), 10], h=3)
+    numeric('angular_momentum_conservation', '03',
+            'Một hệ quay quanh trục cố định có tổng mômen ngoại lực đối với trục bằng không. Mômen quán tính giảm từ 4 xuống 2 kg·m², tốc độ góc ban đầu 3 rad/s. Tốc độ góc sau bằng bao nhiêu?',
+            6, 'rad/s', r'Bảo toàn mômen động lượng: $I_1\omega_1=I_2\omega_2$. Vậy $\omega_2=4\cdot3/2=6$ rad/s. Động năng quay không nhất thiết bảo toàn khi hệ thay đổi cấu hình.',
+            alternatives=[1.5, 3, 12], i1=4, i2=2, omega=3)
+    numeric('tangential_torque', '03',
+            'Tác dụng lực tiếp tuyến 18 N vào vành đĩa bán kính 0,4 m. Lực nằm trong mặt phẳng đĩa. Độ lớn mômen lực đối với trục qua tâm vuông góc mặt đĩa bằng bao nhiêu?',
+            7.2, 'N·m', r'Lực tiếp tuyến vuông góc với bán kính nên $\tau=RF\sin90^\circ=0.4\cdot18=7.2$ N·m. Dùng bán kính, không dùng đường kính.',
+            alternatives=[14.4, 45, 3.6], radius=0.4, force=18)
+    value = 0.6 * (300 * 2 * math.pi / 60) / 10
+    numeric('braking_torque', '03',
+            'Bánh đà có mômen quán tính 0,6 kg·m² quay với tốc độ 300 vòng/phút, sau đó bị hãm chậm dần đều và dừng trong 10 s. Độ lớn mômen lực hãm xấp xỉ bằng bao nhiêu?',
+            value, 'N·m', rf'Đổi $\omega_0=300\cdot2\pi/60=10\pi$ rad/s. $|\alpha|=\omega_0/10=\pi$ rad/s², nên $|\tau|=I|\alpha|=0.6\pi\approx {fmt(value)}$ N·m. Mômen hãm có chiều ngược với vận tốc góc.',
+            alternatives=[18, 0.6, 3.77], inertia=0.6, rpm=300, dt=10)
+    numeric('compression_heat', '05',
+            'Nén khí đẳng áp ở 200 kPa từ 30 lít xuống 10 lít. Trong quá trình này nội năng giảm 3000 J. Dùng Q = ΔU + A, với A là công khí thực hiện. Nhiệt lượng khí nhận vào theo dấu đại số bằng bao nhiêu?',
+            -7000, 'J', r'$A=p(V_2-V_1)=200000(0.010-0.030)=-4000$ J. $Q=\Delta U+A=-3000-4000=-7000$ J. Dấu âm nghĩa là khí tỏa 7000 J ra môi trường.',
+            alternatives=[7000, -1000, 1000], pressure=200000, vi=0.03, vf=0.01, du=-3000)
+    value = 2 * 1.5 * R * 150
+    numeric('isochoric_heat', '05',
+            'Nung nóng đẳng tích 2 mol khí lý tưởng đơn nguyên tử từ 300 K lên 450 K. Lấy R = 8,315 J/(mol·K), Cv = 3R/2. Nhiệt lượng khí nhận là bao nhiêu?',
+            value, 'J', rf'Đẳng tích nên $A=0$, $Q=\Delta U=nC_V\Delta T=2\cdot\frac32\cdot8.315\cdot150={fmt(value)}$ J. Không dùng $C_p=5R/2$ cho quá trình này.',
+            alternatives=[2 * 2.5 * R * 150, 2 * R * 150, value / 2], n=2, ti=300, tf=450)
+    numeric('calorimetry', '05',
+            'Cần cung cấp nhiệt lượng bao nhiêu để làm 0,5 kg nước tăng nhiệt độ từ 20 °C lên 50 °C? Cho nhiệt dung riêng không đổi c = 4200 J/(kg·K), không có chuyển thể hoặc thất thoát nhiệt.',
+            63, 'kJ', r'$Q=mc\Delta T=0.5\cdot4200\cdot(50-20)=63000$ J $=63$ kJ. Độ tăng nhiệt độ 30 °C cũng bằng 30 K; không cộng 273,15 vào độ chênh lệch.',
+            alternatives=[105, 42, 31.5], m=0.5, c=4200, ti=20, tf=50)
+    value = R * 300 * math.log(2)
+    numeric('isothermal_work', '05',
+            'Một mol khí lý tưởng giãn nở đẳng nhiệt thuận nghịch ở 300 K từ thể tích V lên 2V. Lấy R = 8,315 J/(mol·K). Công khí thực hiện xấp xỉ bằng bao nhiêu?',
+            value, 'J', rf'$A=\int p\,dV=nRT\ln(V_2/V_1)=1\cdot8.315\cdot300\ln2\approx {fmt(value)}$ J. Đẳng nhiệt của khí lý tưởng có $\Delta U=0$, vì vậy khí nhận lượng nhiệt $Q=A$.',
+            alternatives=[-value, R * 300, value * 2], n=1, temp=300, ratio=2)
+    value = 16 * (1 / 2) ** (1 / 1.4)
+    numeric('adiabatic_volume', '04',
+            'Khí O₂ lý tưởng được nén đoạn nhiệt thuận nghịch từ 1 atm, 16 lít đến áp suất 2 atm. Bỏ qua kích thích dao động, cho γ = 1,4. Thể tích cuối xấp xỉ bằng bao nhiêu?',
+            value, 'lít', rf'$p_1V_1^\gamma=p_2V_2^\gamma$, nên $V_2=V_1(p_1/p_2)^{{1/\gamma}}=16(1/2)^{{1/1.4}}\approx {fmt(value)}$ lít. Không dùng định luật Boyle của quá trình đẳng nhiệt.',
+            alternatives=[8, 32, 16], vi=16, pi=1, pf=2, gamma=1.4)
+    value = 0.4 * R * 300 / 100000 * 1000
+    numeric('ideal_gas_volume', '04',
+            'Bình chứa 0,4 mol khí lý tưởng ở 300 K và 100 kPa. Lấy R = 8,315 J/(mol·K). Thể tích khí bằng bao nhiêu lít?',
+            value, 'lít', rf'$V=nRT/p=0.4\cdot8.315\cdot300/100000={value / 1000:.6f}$ m³, nên $V\approx {fmt(value)}$ lít. Nhân 1000 khi đổi m³ sang lít.',
+            alternatives=[value / 2, value * 2, value * 10], n=0.4, temp=300, pressure=100000)
+    numeric('combined_gas_law', '04',
+            'Một lượng khí lý tưởng cố định chuyển từ trạng thái 300 K, 100 kPa, 10 lít sang trạng thái 150 kPa, 12 lít. Nhiệt độ cuối bằng bao nhiêu?',
+            540, 'K', r'$p_1V_1/T_1=p_2V_2/T_2$. Do đó $T_2=T_1p_2V_2/(p_1V_1)=300\cdot150\cdot12/(100\cdot10)=540$ K. Các áp suất và thể tích đã cùng đơn vị tương ứng.',
+            alternatives=[360, 450, 250], ti=300, pi=100, vi=10, pf=150, vf=12)
+    numeric('variable_force_work', '02',
+            'Vật dịch chuyển theo chiều dương trục Ox từ x = 0 đến x = 2 m dưới lực Fx = 3x², với Fx tính bằng N và x bằng m. Công lực này bằng bao nhiêu?',
+            8, 'J', r'Lực thay đổi theo vị trí nên $A=\int_0^2 3x^2\,dx=[x^3]_0^2=8$ J. Không lấy lực ở điểm cuối nhân toàn bộ độ dời.',
+            alternatives=[24, 12, 4], coefficient=3, xi=0, xf=2)
+    numeric('rebound_height', '02',
+            'Thả bóng từ độ cao 5 m xuống sàn. Sau mỗi lần va chạm, cơ năng của bóng ngay sau va chạm bằng 80% cơ năng ngay trước va chạm. Bỏ qua cản không khí. Độ cao cực đại sau lần nảy thứ hai bằng bao nhiêu?',
+            3.2, 'm', r'Ở các đỉnh quỹ đạo $E=mgh$, nên mỗi lần nảy độ cao nhân với 0,8. Sau hai lần: $h_2=5\cdot0.8^2=3.2$ m. Không lấy 80% của tốc độ vì dữ kiện là tỉ lệ năng lượng.',
+            alternatives=[4, 3, 2.56], h=5, retained=0.8, count=2)
+    numeric('average_acceleration', '01',
+            'Chất điểm chuyển động dọc Ox với vận tốc v = 2t² − 1 (m/s), t tính bằng giây. Gia tốc trung bình từ t = 0 đến t = 3 s bằng bao nhiêu?',
+            6, 'm/s²', r'$\bar a=(v(3)-v(0))/(3-0)=(17-(-1))/3=6$ m/s². Gia tốc tức thời $a=4t$ tại cuối khoảng là 12 m/s², khác gia tốc trung bình.',
+            alternatives=[12, 17, 18], coefficient=2, t1=0, t2=3)
+    assert len(rows) == 25
+    return rows
+
+
 def main():
-    exams = [create_exam(i) for i in range(3)]
+    exams = [create_exam(i) for i in range(3)] + [create_supplement()]
     banks = {chapter: [] for chapter in TITLES}
     for rows in exams:
         for row in rows:
@@ -278,7 +401,7 @@ def main():
             row['number'] = number
             row['id'] = f'{chapter}-{number}'
         lines = [f'# Bộ câu hỏi: {TITLES[chapter]}', '', f'**Tổng số câu:** {len(rows)}', '',
-                 'Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.',
+                 'Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.',
                  'Mọi số gần đúng được làm tròn đến hai chữ số thập phân.', '']
         for section, title in [(1, 'Phần I. Kiến thức nền tảng'), (2, 'Phần II. Bài tập vận dụng')]:
             lines += [f'## {title}', '']
@@ -296,6 +419,7 @@ def main():
         (ROOT / 'Cauhoi' / f'{chapter}-{SLUGS[chapter]}.md').write_text('\n'.join(lines), encoding='utf-8')
 
     presets = [dict(id=f'de-{i + 1:02}', title=f'Đề ôn số {i + 1:02}', duration=60,
+                    description='Theo 25 dạng đề mã 899' if i < 3 else 'Newton · Động lượng · Dạng mở rộng',
                     questionIds=[q['id'] for q in rows]) for i, rows in enumerate(exams)]
     (ROOT / 'src' / 'exams.json').write_text(json.dumps(presets, ensure_ascii=False, indent=2) + '\n')
     (ROOT / 'tests' / 'physics-cases.json').write_text(json.dumps([q for rows in exams for q in rows], ensure_ascii=False, indent=2) + '\n')
@@ -304,7 +428,7 @@ def main():
     for preset, rows in zip(presets, exams):
         lines = [f'# Vật lý 1 — {preset["title"]}', '',
                  '**Thời gian: 60 phút · 25 câu · Mỗi câu một phương án đúng.**', '',
-                 'Đề tự luyện biên soạn mới theo 25 dạng trong đề minh họa mã 899. Các đề dùng chung ngân hàng 75 câu, không phải thêm 75 câu khác.', '',
+                 (f'{preset["description"]}. Đề tự luyện biên soạn mới từ tài liệu trong `deon/`. Bốn đề dùng chung ngân hàng 100 câu.'), '',
                  'Lấy g = 10 m/s²; R = 8,315 J/(mol·K); 1 atm = 101325 Pa. Đổi °C sang K bằng cộng 273,15. Làm tròn kết quả đến hai chữ số thập phân.', '',
                  'Quy ước nhiệt động lực học: Q = ΔU + A, A là công khí thực hiện. Với khí lưỡng nguyên tử, bỏ qua kích thích dao động.', '']
         for number, row in enumerate(rows, 1):
@@ -317,7 +441,7 @@ def main():
         for number, row in enumerate(rows, 1):
             lines += [f'### Câu {number} — {"ABCD"[row["answer"]]}', '', row['explanation'], '']
         (target / f'{preset["id"]}.md').write_text('\n'.join(lines), encoding='utf-8')
-    print('Generated 75 questions across 5 topics and 3 fixed exams (25 questions / 60 minutes).')
+    print('Generated 100 questions across 7 topics and 4 fixed exams (25 questions / 60 minutes).')
 
 
 if __name__ == '__main__':

@@ -195,6 +195,22 @@
         "explanation": "Từ $x=3t$ suy ra $t=x/3$. Thay vào $y=12t-54t^3$ được $y=(12/3)x-(54/3^3)x^3$, tức $y=4x-2x^3$. Cần chia hệ số bậc ba cho $3^3$, không phải $3$.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "01-13",
+        "number": 13,
+        "section": 2,
+        "prompt": "Chất điểm chuyển động dọc Ox với vận tốc v = 2t² − 1 (m/s), t tính bằng giây. Gia tốc trung bình từ t = 0 đến t = 3 s bằng bao nhiêu?",
+        "options": [
+          "6 m/s²",
+          "12 m/s²",
+          "17 m/s²",
+          "18 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "$\\bar a=(v(3)-v(0))/(3-0)=(17-(-1))/3=6$ m/s². Gia tốc tức thời $a=4t$ tại cuối khoảng là 12 m/s², khác gia tốc trung bình.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -538,6 +554,38 @@
         "explanation": "$A=\\vec F\\cdot\\vec s=F_xs_x+F_ys_y=25\\cdot2+10\\cdot4=90$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "02-22",
+        "number": 22,
+        "section": 2,
+        "prompt": "Vật dịch chuyển theo chiều dương trục Ox từ x = 0 đến x = 2 m dưới lực Fx = 3x², với Fx tính bằng N và x bằng m. Công lực này bằng bao nhiêu?",
+        "options": [
+          "4 J",
+          "12 J",
+          "24 J",
+          "8 J"
+        ],
+        "answer": 3,
+        "explanation": "Lực thay đổi theo vị trí nên $A=\\int_0^2 3x^2\\,dx=[x^3]_0^2=8$ J. Không lấy lực ở điểm cuối nhân toàn bộ độ dời.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-23",
+        "number": 23,
+        "section": 2,
+        "prompt": "Thả bóng từ độ cao 5 m xuống sàn. Sau mỗi lần va chạm, cơ năng của bóng ngay sau va chạm bằng 80% cơ năng ngay trước va chạm. Bỏ qua cản không khí. Độ cao cực đại sau lần nảy thứ hai bằng bao nhiêu?",
+        "options": [
+          "3 m",
+          "3,2 m",
+          "4 m",
+          "2,56 m"
+        ],
+        "answer": 1,
+        "explanation": "Ở các đỉnh quỹ đạo $E=mgh$, nên mỗi lần nảy độ cao nhân với 0,8. Sau hai lần: $h_2=5\\cdot0.8^2=3.2$ m. Không lấy 80% của tốc độ vì dữ kiện là tỉ lệ năng lượng.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -833,6 +881,70 @@
         "explanation": "Vận tốc góc $\\omega=d\\theta/dt=8t-10$, nên $\\omega(1)=-2$ rad/s. Tốc độ góc là độ lớn $|\\omega|=2$ rad/s và luôn không âm.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "03-19",
+        "number": 19,
+        "section": 2,
+        "prompt": "Hình trụ đặc đồng chất lăn không trượt từ nghỉ xuống một dốc có độ chênh cao 3 m. Cho I = mR²/2 quanh trục đối xứng, bỏ qua hao phí và lấy g = 10 m/s². Tốc độ khối tâm ở chân dốc xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "10 m/s",
+          "7,75 m/s",
+          "5,48 m/s",
+          "6,32 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng với $v=\\omega R$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=\\frac34mv^2$. Suy ra $v=\\sqrt{4gh/3}=\\sqrt{40}\\approx 6,32$ m/s. Cần tính cả động năng tịnh tiến và quay.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-20",
+        "number": 20,
+        "section": 2,
+        "prompt": "Một hệ quay quanh trục cố định có tổng mômen ngoại lực đối với trục bằng không. Mômen quán tính giảm từ 4 xuống 2 kg·m², tốc độ góc ban đầu 3 rad/s. Tốc độ góc sau bằng bao nhiêu?",
+        "options": [
+          "6 rad/s",
+          "1,5 rad/s",
+          "12 rad/s",
+          "3 rad/s"
+        ],
+        "answer": 0,
+        "explanation": "Bảo toàn mômen động lượng: $I_1\\omega_1=I_2\\omega_2$. Vậy $\\omega_2=4\\cdot3/2=6$ rad/s. Động năng quay không nhất thiết bảo toàn khi hệ thay đổi cấu hình.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-21",
+        "number": 21,
+        "section": 2,
+        "prompt": "Tác dụng lực tiếp tuyến 18 N vào vành đĩa bán kính 0,4 m. Lực nằm trong mặt phẳng đĩa. Độ lớn mômen lực đối với trục qua tâm vuông góc mặt đĩa bằng bao nhiêu?",
+        "options": [
+          "7,2 N·m",
+          "3,6 N·m",
+          "14,4 N·m",
+          "45 N·m"
+        ],
+        "answer": 0,
+        "explanation": "Lực tiếp tuyến vuông góc với bán kính nên $\\tau=RF\\sin90^\\circ=0.4\\cdot18=7.2$ N·m. Dùng bán kính, không dùng đường kính.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-22",
+        "number": 22,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính 0,6 kg·m² quay với tốc độ 300 vòng/phút, sau đó bị hãm chậm dần đều và dừng trong 10 s. Độ lớn mômen lực hãm xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "18 N·m",
+          "1,88 N·m",
+          "0,6 N·m",
+          "3,77 N·m"
+        ],
+        "answer": 1,
+        "explanation": "Đổi $\\omega_0=300\\cdot2\\pi/60=10\\pi$ rad/s. $|\\alpha|=\\omega_0/10=\\pi$ rad/s², nên $|\\tau|=I|\\alpha|=0.6\\pi\\approx 1,88$ N·m. Mômen hãm có chiều ngược với vận tốc góc.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -982,6 +1094,54 @@
         ],
         "answer": 1,
         "explanation": "Đẳng nhiệt với lượng khí không đổi: $p_1V_1=p_2V_2$. Suy ra $p_2=p_1V_1/V_2=120\\cdot900/300=360$ kPa. Hai thể tích cùng đơn vị nên có thể lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-10",
+        "number": 10,
+        "section": 2,
+        "prompt": "Khí O₂ lý tưởng được nén đoạn nhiệt thuận nghịch từ 1 atm, 16 lít đến áp suất 2 atm. Bỏ qua kích thích dao động, cho γ = 1,4. Thể tích cuối xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "16 lít",
+          "32 lít",
+          "9,75 lít",
+          "8 lít"
+        ],
+        "answer": 2,
+        "explanation": "$p_1V_1^\\gamma=p_2V_2^\\gamma$, nên $V_2=V_1(p_1/p_2)^{1/\\gamma}=16(1/2)^{1/1.4}\\approx 9,75$ lít. Không dùng định luật Boyle của quá trình đẳng nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-11",
+        "number": 11,
+        "section": 2,
+        "prompt": "Bình chứa 0,4 mol khí lý tưởng ở 300 K và 100 kPa. Lấy R = 8,315 J/(mol·K). Thể tích khí bằng bao nhiêu lít?",
+        "options": [
+          "19,96 lít",
+          "4,99 lít",
+          "9,98 lít",
+          "99,78 lít"
+        ],
+        "answer": 2,
+        "explanation": "$V=nRT/p=0.4\\cdot8.315\\cdot300/100000=0.009978$ m³, nên $V\\approx 9,98$ lít. Nhân 1000 khi đổi m³ sang lít.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-12",
+        "number": 12,
+        "section": 2,
+        "prompt": "Một lượng khí lý tưởng cố định chuyển từ trạng thái 300 K, 100 kPa, 10 lít sang trạng thái 150 kPa, 12 lít. Nhiệt độ cuối bằng bao nhiêu?",
+        "options": [
+          "540 K",
+          "360 K",
+          "250 K",
+          "450 K"
+        ],
+        "answer": 0,
+        "explanation": "$p_1V_1/T_1=p_2V_2/T_2$. Do đó $T_2=T_1p_2V_2/(p_1V_1)=300\\cdot150\\cdot12/(100\\cdot10)=540$ K. Các áp suất và thể tích đã cùng đơn vị tương ứng.",
         "context": "",
         "related": []
       }
@@ -1229,6 +1389,260 @@
         ],
         "answer": 3,
         "explanation": "$Q=nC_p\\Delta T=1,5\\cdot\\frac72\\cdot8.315\\cdot(400-320)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-16",
+        "number": 16,
+        "section": 2,
+        "prompt": "Nén khí đẳng áp ở 200 kPa từ 30 lít xuống 10 lít. Trong quá trình này nội năng giảm 3000 J. Dùng Q = ΔU + A, với A là công khí thực hiện. Nhiệt lượng khí nhận vào theo dấu đại số bằng bao nhiêu?",
+        "options": [
+          "7000 J",
+          "-7000 J",
+          "1000 J",
+          "-1000 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=p(V_2-V_1)=200000(0.010-0.030)=-4000$ J. $Q=\\Delta U+A=-3000-4000=-7000$ J. Dấu âm nghĩa là khí tỏa 7000 J ra môi trường.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-17",
+        "number": 17,
+        "section": 2,
+        "prompt": "Nung nóng đẳng tích 2 mol khí lý tưởng đơn nguyên tử từ 300 K lên 450 K. Lấy R = 8,315 J/(mol·K), Cv = 3R/2. Nhiệt lượng khí nhận là bao nhiêu?",
+        "options": [
+          "3741,75 J",
+          "6236,25 J",
+          "2494,5 J",
+          "1870,88 J"
+        ],
+        "answer": 0,
+        "explanation": "Đẳng tích nên $A=0$, $Q=\\Delta U=nC_V\\Delta T=2\\cdot\\frac32\\cdot8.315\\cdot150=3741,75$ J. Không dùng $C_p=5R/2$ cho quá trình này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-18",
+        "number": 18,
+        "section": 2,
+        "prompt": "Cần cung cấp nhiệt lượng bao nhiêu để làm 0,5 kg nước tăng nhiệt độ từ 20 °C lên 50 °C? Cho nhiệt dung riêng không đổi c = 4200 J/(kg·K), không có chuyển thể hoặc thất thoát nhiệt.",
+        "options": [
+          "105 kJ",
+          "42 kJ",
+          "31,5 kJ",
+          "63 kJ"
+        ],
+        "answer": 3,
+        "explanation": "$Q=mc\\Delta T=0.5\\cdot4200\\cdot(50-20)=63000$ J $=63$ kJ. Độ tăng nhiệt độ 30 °C cũng bằng 30 K; không cộng 273,15 vào độ chênh lệch.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-19",
+        "number": 19,
+        "section": 2,
+        "prompt": "Một mol khí lý tưởng giãn nở đẳng nhiệt thuận nghịch ở 300 K từ thể tích V lên 2V. Lấy R = 8,315 J/(mol·K). Công khí thực hiện xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "-1729,06 J",
+          "3458,11 J",
+          "2494,5 J",
+          "1729,06 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=\\int p\\,dV=nRT\\ln(V_2/V_1)=1\\cdot8.315\\cdot300\\ln2\\approx 1729,06$ J. Đẳng nhiệt của khí lý tưởng có $\\Delta U=0$, vì vậy khí nhận lượng nhiệt $Q=A$.",
+        "context": "",
+        "related": []
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Định luật Newton và các lực cơ học",
+    "source": "Cauhoi/06-Dinh-luat-Newton.md",
+    "questions": [
+      {
+        "id": "06-1",
+        "number": 1,
+        "section": 1,
+        "prompt": "Trong hệ quy chiếu quán tính, một vật đang chuyển động có hợp lực bằng không. Kết luận nào đúng?",
+        "options": [
+          "Vật lập tức dừng lại.",
+          "Vật tiếp tục tăng tốc.",
+          "Vật luôn chuyển động tròn đều.",
+          "Vật tiếp tục chuyển động thẳng đều."
+        ],
+        "answer": 3,
+        "explanation": "Theo định luật I Newton, khi $\\sum\\vec F=0$ thì $\\vec a=0$. Vận tốc được giữ nguyên cả độ lớn lẫn hướng; vật đang chuyển động sẽ chuyển động thẳng đều.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-2",
+        "number": 2,
+        "section": 2,
+        "prompt": "Người khối lượng 60 kg đứng trong thang máy đang tăng tốc lên trên với gia tốc 2 m/s². Lấy g = 10 m/s². Áp lực người tác dụng lên sàn có độ lớn bao nhiêu?",
+        "options": [
+          "720 N",
+          "600 N",
+          "120 N",
+          "480 N"
+        ],
+        "answer": 0,
+        "explanation": "Chọn chiều dương hướng lên: $N-mg=ma$. Do đó $N=m(g+a)=60(10+2)=720$ N. Áp lực lên sàn và lực sàn đỡ người có cùng độ lớn theo định luật III Newton.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-3",
+        "number": 3,
+        "section": 2,
+        "prompt": "Kéo vali khối lượng 20 kg trên sàn ngang không ma sát bằng lực 50 N, chếch lên 30° so với phương ngang. Vali vẫn tiếp xúc sàn, lấy g = 10 m/s². Gia tốc của vali xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "1,25 m/s²",
+          "4,33 m/s²",
+          "2,17 m/s²",
+          "2,5 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Theo phương ngang, $ma=F\\cos30^\\circ$. Vậy $a=50\\cos30^\\circ/20\\approx 2,17$ m/s². Theo phương đứng $N=mg-F\\sin30^\\circ=175$ N nên giả thiết tiếp xúc sàn phù hợp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-4",
+        "number": 4,
+        "section": 2,
+        "prompt": "Một vật đang trượt xuống mặt phẳng nghiêng góc 30° so với phương ngang, hệ số ma sát trượt 0,2. Lấy g = 10 m/s². Gia tốc theo chiều xuống dốc xấp xỉ bằng bao nhiêu?",
+        "options": [
+          "3,27 m/s²",
+          "1,73 m/s²",
+          "5 m/s²",
+          "6,73 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "Chiếu lực dọc dốc: $ma=mg\\sin30^\\circ-\\mu mg\\cos30^\\circ$. Suy ra $a=10(0.5-0.2\\cos30^\\circ)\\approx 3,27$ m/s². Ma sát hướng lên dốc vì vật đang trượt xuống.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-5",
+        "number": 5,
+        "section": 2,
+        "prompt": "Vật khối lượng 4 kg treo bằng dây nhẹ. Một lực ngang 30 N giữ vật cân bằng, dây lệch so với phương thẳng đứng. Lấy g = 10 m/s². Lực căng dây bằng bao nhiêu?",
+        "options": [
+          "40 N",
+          "50 N",
+          "30 N",
+          "70 N"
+        ],
+        "answer": 1,
+        "explanation": "Cân bằng cho $T_x=30$ N, $T_y=mg=40$ N. Vì hai thành phần vuông góc, $T=\\sqrt{30^2+40^2}=50$ N. Không cộng trực tiếp 30 và 40.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-6",
+        "number": 6,
+        "section": 2,
+        "prompt": "Hai vật 3 kg và 5 kg nối bằng dây nhẹ không dãn vắt qua ròng rọc lý tưởng không khối lượng, không ma sát. Thả hệ từ nghỉ, lấy g = 10 m/s². Độ lớn gia tốc của mỗi vật bằng bao nhiêu?",
+        "options": [
+          "2,5 m/s²",
+          "10 m/s²",
+          "6,25 m/s²",
+          "4 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "Xét cả hệ theo chiều chuyển động: $(m_2-m_1)g=(m_1+m_2)a$. Do đó $a=(5-3)10/(5+3)=2.5$ m/s². Vật nặng đi xuống, vật nhẹ đi lên.",
+        "context": "",
+        "related": []
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Động lượng, va chạm và khối tâm",
+    "source": "Cauhoi/07-Dong-luong-va-cham.md",
+    "questions": [
+      {
+        "id": "07-1",
+        "number": 1,
+        "section": 2,
+        "prompt": "Vật có khối lượng 0,6 kg chuyển động với tốc độ 36 km/h. Độ lớn động lượng của vật là bao nhiêu?",
+        "options": [
+          "6 kg·m/s",
+          "21,6 kg·m/s",
+          "3 kg·m/s",
+          "60 kg·m/s"
+        ],
+        "answer": 0,
+        "explanation": "Đổi $36$ km/h $=10$ m/s. Động lượng có độ lớn $p=mv=0.6\\cdot10=6$ kg·m/s. Động lượng là vectơ cùng hướng với vận tốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-2",
+        "number": 2,
+        "section": 2,
+        "prompt": "Quả bóng 0,4 kg bay vuông góc vào tường với tốc độ 5 m/s, bật ngược lại với tốc độ 3 m/s. Thời gian tương tác 0,1 s. Bỏ qua xung lượng các lực khác trong va chạm. Độ lớn lực trung bình của tường bằng bao nhiêu?",
+        "options": [
+          "32 N",
+          "20 N",
+          "8 N",
+          "3,2 N"
+        ],
+        "answer": 0,
+        "explanation": "Chọn chiều bóng bay đến tường là dương: $v_i=5$, $v_f=-3$ m/s. $|\\Delta p|=m|v_f-v_i|=0.4\\cdot8=3.2$ N·s. Vì vậy $|\\bar F|=|\\Delta p|/\\Delta t=32$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-3",
+        "number": 3,
+        "section": 2,
+        "prompt": "Vật 2 kg chuyển động trên đường ngang với vận tốc +4 m/s va chạm với vật 3 kg đứng yên. Hai vật dính nhau sau va chạm. Bỏ qua xung lượng ngoại lực theo phương ngang. Vận tốc chung là bao nhiêu?",
+        "options": [
+          "2,67 m/s",
+          "4 m/s",
+          "-1,6 m/s",
+          "1,6 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn động lượng: $m_1v_1+m_2v_2=(m_1+m_2)v$. Do đó $v=(2\\cdot4+3\\cdot0)/5=1.6$ m/s. Va chạm dính không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-4",
+        "number": 4,
+        "section": 2,
+        "prompt": "Súng khối lượng 8 kg, chưa kể đạn, ban đầu đứng yên trên mặt ngang không ma sát. Bắn viên đạn 20 g theo chiều dương với vận tốc 400 m/s so với mặt đất. Bỏ qua khối lượng khí thuốc. Vận tốc giật lùi của súng bằng bao nhiêu?",
+        "options": [
+          "-0,5 m/s",
+          "1 m/s",
+          "-2 m/s",
+          "-1 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Động lượng ban đầu bằng không. $Mv+m v_d=0$, nên $v=-m v_d/M=-0.02\\cdot400/8=-1$ m/s. Dấu âm biểu thị súng lùi ngược chiều viên đạn; vận tốc đạn đã cho so với mặt đất.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-5",
+        "number": 5,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng 2 kg và 3 kg nằm trên trục Ox, tại các tọa độ lần lượt 1 m và 6 m. Tọa độ khối tâm của hệ bằng bao nhiêu?",
+        "options": [
+          "2 m",
+          "5 m",
+          "3,5 m",
+          "4 m"
+        ],
+        "answer": 3,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(2\\cdot1+3\\cdot6)/5=4$ m. Khối tâm nằm gần chất điểm nặng hơn, không phải trung điểm hình học 3,5 m.",
         "context": "",
         "related": []
       }

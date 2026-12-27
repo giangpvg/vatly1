@@ -1,8 +1,8 @@
 # Bộ câu hỏi: Công, năng lượng và lò xo
 
-**Tổng số câu:** 21
+**Tổng số câu:** 23
 
-Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
 
 ## Phần I. Kiến thức nền tảng
@@ -156,6 +156,20 @@ B. 90 J
 C. 40 J
 D. 50 J
 
+**Câu 22.** Vật dịch chuyển theo chiều dương trục Ox từ x = 0 đến x = 2 m dưới lực Fx = 3x², với Fx tính bằng N và x bằng m. Công lực này bằng bao nhiêu?
+
+A. 4 J
+B. 12 J
+C. 24 J
+D. 8 J
+
+**Câu 23.** Thả bóng từ độ cao 5 m xuống sàn. Sau mỗi lần va chạm, cơ năng của bóng ngay sau va chạm bằng 80% cơ năng ngay trước va chạm. Bỏ qua cản không khí. Độ cao cực đại sau lần nảy thứ hai bằng bao nhiêu?
+
+A. 3 m
+B. 3,2 m
+C. 4 m
+D. 2,56 m
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -181,6 +195,8 @@ D. 50 J
 | 19 | A |
 | 20 | B |
 | 21 | B |
+| 22 | D |
+| 23 | B |
 
 - **Câu 1 (A):** Với lực ma sát trượt có độ lớn không đổi trên mặt phẳng cố định, $A_{ms}=-\mu Ns$. Công phụ thuộc quãng đường $s$, vì vậy lực ma sát trượt không phải lực thế.
 
@@ -223,3 +239,7 @@ D. 50 J
 - **Câu 20 (B):** $U=\frac12kx^2=\frac12\cdot600\cdot0,02^2=0,12$ J $=120$ mJ. Thế năng đều không âm khi nén hoặc dãn.
 
 - **Câu 21 (B):** $A=\vec F\cdot\vec s=F_xs_x+F_ys_y=25\cdot2+10\cdot4=90$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.
+
+- **Câu 22 (D):** Lực thay đổi theo vị trí nên $A=\int_0^2 3x^2\,dx=[x^3]_0^2=8$ J. Không lấy lực ở điểm cuối nhân toàn bộ độ dời.
+
+- **Câu 23 (B):** Ở các đỉnh quỹ đạo $E=mgh$, nên mỗi lần nảy độ cao nhân với 0,8. Sau hai lần: $h_2=5\cdot0.8^2=3.2$ m. Không lấy 80% của tốc độ vì dữ kiện là tỉ lệ năng lượng.

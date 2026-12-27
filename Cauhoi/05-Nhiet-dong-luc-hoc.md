@@ -1,8 +1,8 @@
 # Bộ câu hỏi: Nguyên lý nhiệt động lực học
 
-**Tổng số câu:** 15
+**Tổng số câu:** 19
 
-Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
 
 ## Phần I. Kiến thức nền tảng
@@ -114,6 +114,34 @@ B. 6984,6 J
 C. 997,8 J
 D. 3492,3 J
 
+**Câu 16.** Nén khí đẳng áp ở 200 kPa từ 30 lít xuống 10 lít. Trong quá trình này nội năng giảm 3000 J. Dùng Q = ΔU + A, với A là công khí thực hiện. Nhiệt lượng khí nhận vào theo dấu đại số bằng bao nhiêu?
+
+A. 7000 J
+B. -7000 J
+C. 1000 J
+D. -1000 J
+
+**Câu 17.** Nung nóng đẳng tích 2 mol khí lý tưởng đơn nguyên tử từ 300 K lên 450 K. Lấy R = 8,315 J/(mol·K), Cv = 3R/2. Nhiệt lượng khí nhận là bao nhiêu?
+
+A. 3741,75 J
+B. 6236,25 J
+C. 2494,5 J
+D. 1870,88 J
+
+**Câu 18.** Cần cung cấp nhiệt lượng bao nhiêu để làm 0,5 kg nước tăng nhiệt độ từ 20 °C lên 50 °C? Cho nhiệt dung riêng không đổi c = 4200 J/(kg·K), không có chuyển thể hoặc thất thoát nhiệt.
+
+A. 105 kJ
+B. 42 kJ
+C. 31,5 kJ
+D. 63 kJ
+
+**Câu 19.** Một mol khí lý tưởng giãn nở đẳng nhiệt thuận nghịch ở 300 K từ thể tích V lên 2V. Lấy R = 8,315 J/(mol·K). Công khí thực hiện xấp xỉ bằng bao nhiêu?
+
+A. -1729,06 J
+B. 3458,11 J
+C. 2494,5 J
+D. 1729,06 J
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -133,6 +161,10 @@ D. 3492,3 J
 | 13 | C |
 | 14 | B |
 | 15 | D |
+| 16 | B |
+| 17 | A |
+| 18 | D |
+| 19 | D |
 
 - **Câu 1 (D):** Nội năng là hàm trạng thái. Với khí lý tưởng, $\Delta U=nC_V(T_2-T_1)$ chỉ phụ thuộc hai trạng thái. Nhiệt và công phụ thuộc quá trình.
 
@@ -163,3 +195,11 @@ D. 3492,3 J
 - **Câu 14 (B):** Công có ích $A=Q_n-Q_l=900-540=360$ J. Hiệu suất $\eta=A/Q_n=(900-540)/900=40\%$. Mẫu số là nhiệt nhận từ nguồn nóng.
 
 - **Câu 15 (D):** $Q=nC_p\Delta T=1,5\cdot\frac72\cdot8.315\cdot(400-320)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.
+
+- **Câu 16 (B):** $A=p(V_2-V_1)=200000(0.010-0.030)=-4000$ J. $Q=\Delta U+A=-3000-4000=-7000$ J. Dấu âm nghĩa là khí tỏa 7000 J ra môi trường.
+
+- **Câu 17 (A):** Đẳng tích nên $A=0$, $Q=\Delta U=nC_V\Delta T=2\cdot\frac32\cdot8.315\cdot150=3741,75$ J. Không dùng $C_p=5R/2$ cho quá trình này.
+
+- **Câu 18 (D):** $Q=mc\Delta T=0.5\cdot4200\cdot(50-20)=63000$ J $=63$ kJ. Độ tăng nhiệt độ 30 °C cũng bằng 30 K; không cộng 273,15 vào độ chênh lệch.
+
+- **Câu 19 (D):** $A=\int p\,dV=nRT\ln(V_2/V_1)=1\cdot8.315\cdot300\ln2\approx 1729,06$ J. Đẳng nhiệt của khí lý tưởng có $\Delta U=0$, vì vậy khí nhận lượng nhiệt $Q=A$.

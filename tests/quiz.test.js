@@ -12,12 +12,12 @@ const questions = banks.flatMap((bank) => bank.questions.map((q) => ({ ...q, cha
 const byId = new Map(questions.map((q) => [q.id, q]));
 const format = (value) => Number(value.toFixed(2)).toString().replace(".", ",");
 
-test("75 questions in five topics have unique IDs, four distinct choices and explanations", () => {
-  assert.equal(banks.length, 5);
-  assert.deepEqual(banks.map((bank) => bank.questions.length), [12, 21, 18, 9, 15]);
-  assert.equal(questions.length, 75);
-  assert.equal(byId.size, 75);
-  assert.equal(new Set(questions.map((q) => q.prompt)).size, 75);
+test("100 questions in seven topics have unique IDs, four distinct choices and explanations", () => {
+  assert.equal(banks.length, 7);
+  assert.deepEqual(banks.map((bank) => bank.questions.length), [13, 23, 22, 12, 19, 6, 5]);
+  assert.equal(questions.length, 100);
+  assert.equal(byId.size, 100);
+  assert.equal(new Set(questions.map((q) => q.prompt)).size, 100);
   for (const q of questions) {
     assert.equal(q.options.length, 4);
     assert.equal(new Set(q.options).size, 4);
@@ -30,7 +30,7 @@ test("75 questions in five topics have unique IDs, four distinct choices and exp
 
 test("each fixed exam preserves all 25 archetypes in reference order and lasts 60 minutes", () => {
   const used = [];
-  assert.equal(exams.length, 3);
+  assert.equal(exams.length, 4);
   for (const [index, exam] of exams.entries()) {
     assert.equal(exam.duration, 60);
     assert.equal(exam.questionIds.length, 25);
@@ -40,10 +40,10 @@ test("each fixed exam preserves all 25 archetypes in reference order and lasts 6
     assert.deepEqual(selected.map((q) => q.id), metadata.map((q) => q.id));
     assert.deepEqual(metadata.map((q) => q.sourceNumber), Array.from({ length: 25 }, (_, i) => i + 1));
     assert.equal(new Set(metadata.map((q) => q.kind)).size, 25);
-    assert.equal(new Set(selected.map((q) => q.chapterId)).size, 5);
+    assert.equal(new Set(selected.map((q) => q.chapterId)).size, index < 3 ? 5 : 7);
     used.push(...exam.questionIds);
   }
-  assert.equal(new Set(used).size, 75);
+  assert.equal(new Set(used).size, 100);
   assert.throws(() => getExamQuestions(questions, { questionIds: ["missing"] }));
 });
 
@@ -66,12 +66,36 @@ const calculations = {
   isobaric_heat: ({ n, t1, t2 }) => n * 2.5 * 8.315 * (t2 - t1) + n * 8.315 * (t2 - t1),
   instant_angular_speed: ({ a, b, t }) => Math.abs(2 * a * t - b),
   dot_product_work: ({ fx, fy, sx, sy }) => fx * sx + fy * sy,
+  elevator_normal: ({ m, a }) => m * 10 + m * a,
+  oblique_pull: ({ m, force, angle }) => (force / m) * Math.cos(angle * Math.PI / 180),
+  incline_friction: ({ angle, mu }) => 10 * Math.sin(angle * Math.PI / 180) - mu * 10 * Math.cos(angle * Math.PI / 180),
+  string_tension: ({ m, force }) => Math.hypot(m * 10, force),
+  atwood: ({ m1, m2 }) => 10 * (m2 - m1) / (m2 + m1),
+  linear_momentum: ({ m, speed }) => m * speed / 3.6,
+  wall_impulse: ({ m, vi, vf, dt }) => Math.abs(m * vf - m * vi) / dt,
+  inelastic_collision: ({ m1, m2, v1, v2 }) => (m1 * v1 + m2 * v2) / (m1 + m2),
+  gun_recoil: ({ mass, bullet, speed }) => -bullet * speed / mass,
+  center_of_mass: ({ m1, m2, x1, x2 }) => (m1 * x1 + m2 * x2) / (m1 + m2),
+  rolling_cylinder: ({ h }) => Math.sqrt(2 * 10 * h / (1 + 0.5)),
+  angular_momentum_conservation: ({ i1, i2, omega }) => i1 * omega / i2,
+  tangential_torque: ({ radius, force }) => radius * force,
+  braking_torque: ({ inertia, rpm, dt }) => inertia * rpm * Math.PI / (30 * dt),
+  compression_heat: ({ pressure, vi, vf, du }) => du + pressure * (vf - vi),
+  isochoric_heat: ({ n, ti, tf }) => n * 3 * 8.315 * (tf - ti) / 2,
+  calorimetry: ({ m, c, ti, tf }) => m * c * (tf - ti) / 1000,
+  isothermal_work: ({ n, temp, ratio }) => n * 8.315 * temp * Math.log(ratio),
+  adiabatic_volume: ({ vi, pi, pf, gamma }) => Math.pow(pi * vi ** gamma / pf, 1 / gamma),
+  ideal_gas_volume: ({ n, temp, pressure }) => 1000 * n * 8.315 * temp / pressure,
+  combined_gas_law: ({ ti, pi, vi, pf, vf }) => ti * (pf / pi) * (vf / vi),
+  variable_force_work: ({ coefficient, xi, xf }) => coefficient / 3 * (xf ** 3 - xi ** 3),
+  rebound_height: ({ h, retained, count }) => h * Math.pow(retained, count),
+  average_acceleration: ({ coefficient, t1, t2 }) => ((coefficient * t2 ** 2 - 1) - (coefficient * t1 ** 2 - 1)) / (t2 - t1),
 };
 
 for (const [kind, calculate] of Object.entries(calculations)) {
   test(`independent physics calculation: ${kind}`, () => {
     const examples = cases.filter((q) => q.kind === kind);
-    assert.equal(examples.length, 3);
+    assert.ok(examples.length === 1 || examples.length === 3);
     for (const sample of examples) {
       const { parameters, value, unit } = sample.verification;
       const expected = calculate(parameters);
@@ -111,7 +135,7 @@ test("conversion preserves prompts, choices and answer positions", () => {
   }
 });
 
-test("every formula in all 75 questions and explanations is valid KaTeX", () => {
+test("every formula in all 100 questions and explanations is valid KaTeX", () => {
   let count = 0;
   for (const q of questions) {
     for (const text of [q.prompt, ...q.options, q.explanation]) {

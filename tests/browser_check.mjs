@@ -37,8 +37,8 @@ try {
   };
   await open();
   assert.equal(await page.title(), "Vật lý 1 • Góc ôn tập");
-  assert.equal(await page.locator('.chapter-card').count(), 5);
-  assert.equal(await page.locator('.exam-card').count(), 3);
+  assert.equal(await page.locator('.chapter-card').count(), banks.length);
+  assert.equal(await page.locator('.exam-card').count(), exams.length);
   assert.equal((await page.request.get(new URL('de-minh-hoa.pdf', url).href)).status(), 200);
   await page.locator('#search').fill('nhiet');
   assert.equal(await page.locator('.chapter-card').count(), 1);
@@ -50,7 +50,8 @@ try {
 
   await page.locator('.chapter-card[data-chapter="02"]').click();
   let state = await stored();
-  assert.equal(state.session.ids.length, 21);
+  const energyCount = banks.find((bank) => bank.id === '02').questions.length;
+  assert.equal(state.session.ids.length, energyCount);
   assert.equal(state.session.mode, 'practice');
   const firstId = state.session.ids[0];
   const wrong = (questions.get(firstId).answer + 1) % 4;
@@ -72,9 +73,9 @@ try {
   await finish();
   state = await stored();
   assert.equal(state.history.at(-1).wrong, 1);
-  assert.equal(state.history.at(-1).skipped, 20);
+  assert.equal(state.history.at(-1).skipped, energyCount - 1);
   await page.locator('[data-action="retry"]').click();
-  assert.equal((await stored()).session.ids.length, 21);
+  assert.equal((await stored()).session.ids.length, energyCount);
   await page.locator('.nav-item[data-view="saved"]').click();
   assert.equal(await page.locator('.list-card').count(), 1);
   await page.locator('[data-action="single"]').click();
@@ -138,8 +139,18 @@ try {
   await page.locator('.score-ring').waitFor();
   assert.ok((await stored()).session.finished);
   assert.equal((await stored()).history.at(-1).skipped, 25);
+  await home();
+  await page.locator('[data-action="start-exam"][data-exam="de-04"]').click();
+  assert.deepEqual((await stored()).session.ids, exams[3].questionIds);
+  for (const [index, id] of exams[3].questionIds.entries()) {
+    await page.locator(`[data-action="jump"][data-index="${index}"]`).click();
+    await page.locator(`[data-action="answer"][data-answer="${questions.get(id).answer}"]`).click();
+    assert.equal(await page.locator('.katex-error').count(), 0);
+  }
+  await finish();
+  assert.equal((await stored()).history.at(-1).correct, 25);
   await page.locator('.nav-item[data-view="history"]').click();
-  assert.equal(await page.locator('.history-card').count(), 3);
+  assert.equal(await page.locator('.history-card').count(), 4);
   await home();
   for (const width of [320, 390, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 900 });
