@@ -13,12 +13,12 @@ const questions = banks.flatMap((bank) => bank.questions.map((q) => ({ ...q, cha
 const byId = new Map(questions.map((q) => [q.id, q]));
 const format = (value) => Number(value.toFixed(2)).toString().replace(".", ",");
 
-test("200 questions in seven topics have unique IDs, four distinct choices and explanations", () => {
+test("450 questions in seven topics have unique IDs, four distinct choices and explanations", () => {
   assert.equal(banks.length, 7);
-  assert.deepEqual(banks.map((bank) => bank.questions.length), [25, 39, 38, 24, 35, 22, 17]);
-  assert.equal(questions.length, 200);
-  assert.equal(byId.size, 200);
-  assert.equal(new Set(questions.map((q) => q.prompt)).size, 200);
+  assert.deepEqual(banks.map((bank) => bank.questions.length), [55, 79, 78, 54, 75, 62, 47]);
+  assert.equal(questions.length, 450);
+  assert.equal(byId.size, 450);
+  assert.equal(new Set(questions.map((q) => q.prompt)).size, 450);
   for (const q of questions) {
     assert.equal(q.options.length, 4);
     assert.equal(new Set(q.options).size, 4);
@@ -31,7 +31,7 @@ test("200 questions in seven topics have unique IDs, four distinct choices and e
 
 test("each fixed exam preserves all 25 archetypes in reference order and lasts 60 minutes", () => {
   const used = [];
-  assert.equal(exams.length, 8);
+  assert.equal(exams.length, 18);
   for (const [index, exam] of exams.entries()) {
     assert.equal(exam.duration, 60);
     assert.equal(exam.questionIds.length, 25);
@@ -44,7 +44,7 @@ test("each fixed exam preserves all 25 archetypes in reference order and lasts 6
     assert.equal(new Set(selected.map((q) => q.chapterId)).size, index < 3 ? 5 : 7);
     used.push(...exam.questionIds);
   }
-  assert.equal(new Set(used).size, 200);
+  assert.equal(new Set(used).size, 450);
   assert.throws(() => getExamQuestions(questions, { questionIds: ["missing"] }));
 });
 
@@ -136,7 +136,7 @@ test("conversion preserves prompts, choices and answer positions", () => {
   }
 });
 
-test("every formula in all 200 questions and explanations is valid KaTeX", () => {
+test("every formula in all 450 questions and explanations is valid KaTeX", () => {
   let count = 0;
   for (const q of questions) {
     for (const text of [q.prompt, ...q.options, q.explanation]) {
@@ -149,9 +149,9 @@ test("every formula in all 200 questions and explanations is valid KaTeX", () =>
   assert.ok(count > 0);
 });
 
-test("all 100 additional questions are calculation exercises with verified answer types", () => {
+test("all 350 additional questions are calculation exercises with verified answer types", () => {
   const added = cases.filter((q) => q.exam >= 5);
-  assert.equal(added.length, 100);
+  assert.equal(added.length, 350);
   for (const q of added) {
     assert.equal(q.section, 2);
     assert.equal(byId.get(q.id).section, 2);
@@ -161,11 +161,31 @@ test("all 100 additional questions are calculation exercises with verified answe
 
 test("all original question IDs and content remain identical for saved progress", () => {
   const legacy = read("./legacy-question-hashes.json");
-  assert.equal(Object.keys(legacy).length, 100);
+  assert.equal(Object.keys(legacy).length, 200);
   for (const [id, expected] of Object.entries(legacy)) {
     const { chapterId, ...question } = byId.get(id);
     const actual = createHash("sha256").update(JSON.stringify(question)).digest("hex");
     assert.equal(actual, expected, id);
+  }
+});
+
+test("ten new papers contain 250 exercises with new numerical premises", () => {
+  const added = cases.filter((q) => q.exam >= 9);
+  const signature = (q) => {
+    const parameters = q.verification.parameters || q.verification;
+    return JSON.stringify([q.kind, Object.entries(parameters).sort(([a], [b]) => a.localeCompare(b))]);
+  };
+  const seen = new Set(cases.filter((q) => q.exam < 9).map(signature));
+  assert.equal(added.length, 250);
+  assert.equal(exams.slice(8).length, 10);
+  for (const q of added) {
+    assert.equal(q.section, 2);
+    assert.ok(!seen.has(signature(q)), `${q.id}: repeated input data`);
+    seen.add(signature(q));
+  }
+  for (const exam of exams.slice(8)) {
+    const chapterCounts = banks.map((bank) => exam.questionIds.filter((id) => id.startsWith(`${bank.id}-`)).length);
+    assert.deepEqual(chapterCounts, [3, 4, 4, 3, 4, 4, 3]);
   }
 });
 

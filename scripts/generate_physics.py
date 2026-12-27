@@ -385,161 +385,536 @@ def create_supplement():
 
 
 def create_exercises(variant):
-    """Four additional papers containing calculation exercises only."""
+    """Fourteen practice papers containing calculation exercises only."""
     rows, add, numeric = question_builders(variant + 5)
-    x0, b, t = [(7, 0.6, 5), (3, 1.4, 4), (9, 0.5, 6), (8, 2, 3)][variant]
+    x0, b, t = [
+        (7, 0.6, 5),
+        (3, 1.4, 4),
+        (9, 0.5, 6),
+        (8, 2, 3),
+        (11, 0.4, 5),
+        (12, 0.7, 4),
+        (13, 0.9, 3),
+        (14, 1.1, 5),
+        (15, 1.3, 4),
+        (16, 1.6, 3),
+        (17, 1.8, 5),
+        (18, 2.2, 4),
+        (19, 2.4, 3),
+        (20, 2.6, 5),
+    ][variant]
     value = -b * t ** 2
     numeric('average_velocity', '01',
             rf'Một hạt chuyển động theo $x={x0}-{fmt(b)}t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến ${t}$ s.',
             value, 'm/s', rf'$x(0)={x0}$ m, $x({t})={fmt(x0 - b * t ** 3)}$ m. Vậy $\bar v=[x({t})-x(0)]/{t}={fmt(value)}$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.',
             alternatives=[-value, 3 * value, value / 2], x0=x0, b=b, t=t)
-    ax, by, cy = [(2, 8, 16), (4, 12, 128), (3, 15, 108), (5, 10, 125)][variant]
+    ax, by, cy = [
+        (2, 8, 16),
+        (4, 12, 128),
+        (3, 15, 108),
+        (5, 10, 125),
+        (2, 10, 24),
+        (3, 18, 54),
+        (4, 8, 192),
+        (5, 15, 250),
+        (6, 24, 864),
+        (7, 35, 686),
+        (8, 48, 512),
+        (9, 18, 2187),
+        (10, 30, 4000),
+        (11, 44, 1331),
+    ][variant]
     linear, cubic = by / ax, cy / ax ** 3
     answer = rf'$y={fmt(linear)}x-{fmt(cubic)}x^3$'
     add('trajectory', '01',
         rf'Tọa độ của hạt là $x={ax}t$, $y={by}t-{cy}t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.',
         answer, [rf'$y={by}x-{cy}x^3$', rf'$y={fmt(linear)}x+{fmt(cubic)}x^3$', rf'$y={fmt(linear)}x^2-{fmt(cubic)}x^3$'],
         rf'Từ $t=x/{ax}$, thay vào tọa độ y: $y={by}(x/{ax})-{cy}(x/{ax})^3$. Rút gọn được {answer}. Hệ số của $x^3$ là ${cy}/{ax}^3={fmt(cubic)}$.', ax=ax, by=by, cy=cy)
-    coefficient, t1, t2 = [(3, 1, 4), (4, 0, 2), (1.5, 2, 6), (2.5, 1, 3)][variant]
+    coefficient, t1, t2 = [
+        (3, 1, 4),
+        (4, 0, 2),
+        (1.5, 2, 6),
+        (2.5, 1, 3),
+        (0.5, 1, 5),
+        (1.2, 2, 4),
+        (1.8, 0, 5),
+        (2.2, 1, 4),
+        (2.8, 2, 5),
+        (3.2, 0, 3),
+        (3.5, 1, 5),
+        (4.5, 2, 4),
+        (5, 1, 3),
+        (6, 0, 4),
+    ][variant]
     value = coefficient * (t1 + t2)
     numeric('average_acceleration', '01',
             rf'Vận tốc một vật dọc Ox là $v={fmt(coefficient)}t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ ${t1}$ s đến ${t2}$ s bằng bao nhiêu?',
             value, 'm/s²', rf'$\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)={fmt(coefficient)}({t2}^2-{t1}^2)/({t2}-{t1})={fmt(value)}$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.',
             alternatives=[value / 2, value * 2, -value], coefficient=coefficient, t1=t1, t2=t2)
 
-    m, k, v = [(0.1, 40, 0.8), (0.36, 144, 1), (0.25, 25, 0.6), (0.49, 196, 1.6)][variant]
+    m, k, v = [
+        (0.1, 40, 0.8),
+        (0.36, 144, 1),
+        (0.25, 25, 0.6),
+        (0.49, 196, 1.6),
+        (0.04, 36, 1.5),
+        (0.09, 81, 1.8),
+        (0.16, 144, 2.1),
+        (0.25, 225, 2.4),
+        (0.36, 324, 2.7),
+        (0.49, 441, 3),
+        (0.64, 576, 3.3),
+        (0.81, 729, 3.6),
+        (1, 900, 3.9),
+        (1.21, 1089, 4.2),
+    ][variant]
     value = v * math.sqrt(m / k) * 100
     numeric('spring_amplitude', '02',
             rf'Vật ${fmt(m * 1000)}$ g gắn với lò xo ${k}$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ ${fmt(v)}$ m/s. Tính độ dãn cực đại của lò xo.',
             value, 'cm', rf'Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A={fmt(v)}\sqrt{{{fmt(m)}/{k}}}={fmt(value / 100)}$ m $={fmt(value)}$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.',
             alternatives=[value / 2, value * 2, value * 1.5], m=m, k=k, v=v)
-    k, xi, xf = [(600, 0.12, 0.08), (300, 0.14, 0.06), (1200, 0.06, 0.02), (250, 0.16, 0.08)][variant]
+    k, xi, xf = [
+        (600, 0.12, 0.08),
+        (300, 0.14, 0.06),
+        (1200, 0.06, 0.02),
+        (250, 0.16, 0.08),
+        (700, 0.1, 0.04),
+        (900, 0.12, 0.06),
+        (1100, 0.08, 0.02),
+        (450, 0.14, 0.08),
+        (650, 0.16, 0.1),
+        (750, 0.18, 0.12),
+        (850, 0.2, 0.14),
+        (950, 0.15, 0.05),
+        (1250, 0.12, 0.04),
+        (1500, 0.1, 0.06),
+    ][variant]
     value = k * (xi ** 2 - xf ** 2) / 2
     numeric('spring_work', '02',
             rf'Lò xo có k = ${k}$ N/m đang dãn ${fmt(xi * 100)}$ cm, sau đó co về độ dãn ${fmt(xf * 100)}$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.',
             value, 'J', rf'$A=U_i-U_f=\frac12\cdot{k}({fmt(xi)}^2-{fmt(xf)}^2)={fmt(value)}$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.',
             alternatives=[-value, value / 2, 2 * value], k=k, xi=xi, xf=xf)
-    coefficient, xi, xf = [(6, 1, 3), (3, 1, 4), (9, 0, 3), (12, 1, 2)][variant]
+    coefficient, xi, xf = [
+        (6, 1, 3),
+        (3, 1, 4),
+        (9, 0, 3),
+        (12, 1, 2),
+        (15, 0, 2),
+        (18, 1, 3),
+        (21, 0, 3),
+        (24, 1, 2),
+        (27, 2, 4),
+        (30, 1, 4),
+        (33, 0, 2),
+        (36, 2, 3),
+        (39, 1, 3),
+        (42, 0, 4),
+    ][variant]
     value = coefficient * (xf ** 3 - xi ** 3) / 3
     numeric('variable_force_work', '02',
             rf'Lực tác dụng dọc Ox có biểu thức $F_x={coefficient}x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = ${xi}$ m đến x = ${xf}$ m.',
             value, 'J', rf'$A=\int_{{{xi}}}^{{{xf}}}{coefficient}x^2\,dx=\frac{{{coefficient}}}{{3}}({xf}^3-{xi}^3)={fmt(value)}$ J. Công là tích phân theo vị trí vì lực không cố định.',
             alternatives=[value / 2, value * 3, -value], coefficient=coefficient, xi=xi, xf=xf)
-    m, h = [(0.15, 12), (0.8, 4), (0.35, 6), (1.2, 2.5)][variant]
+    m, h = [
+        (0.15, 12),
+        (0.8, 4),
+        (0.35, 6),
+        (1.2, 2.5),
+        (0.12, 15),
+        (0.18, 10),
+        (0.22, 8),
+        (0.28, 7),
+        (0.32, 6),
+        (0.45, 4),
+        (0.55, 3),
+        (0.65, 2),
+        (0.75, 5),
+        (0.9, 2.5),
+    ][variant]
     value = m * 10 * h
     numeric('free_fall_energy', '02',
             rf'Một vật ${fmt(m)}$ kg được thả từ nghỉ ở độ cao ${fmt(h)}$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.',
             value, 'J', rf'Ban đầu động năng bằng 0, nên $E=mgh={fmt(m)}\cdot10\cdot{fmt(h)}={fmt(value)}$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.',
             alternatives=[value / 2, 2 * value, value / 4], m=m, h=h)
 
-    inertia, omega = [(0.8, 30), (2.5, 16), (1.2, 25), (0.4, 40)][variant]
+    inertia, omega = [
+        (0.8, 30),
+        (2.5, 16),
+        (1.2, 25),
+        (0.4, 40),
+        (0.6, 18),
+        (1.8, 14),
+        (0.9, 24),
+        (2.2, 10),
+        (3.2, 12),
+        (0.75, 32),
+        (1.6, 22),
+        (2.8, 15),
+        (0.45, 36),
+        (3.5, 8),
+    ][variant]
     value = inertia * omega ** 2 / 2
     numeric('rotational_energy', '03',
             rf'Bánh đà có mômen quán tính ${fmt(inertia)}$ kg·m² quay quanh trục cố định với tốc độ góc ${omega}$ rad/s. Tính động năng quay của bánh đà.',
             value, 'J', rf'$K_q=I\omega^2/2={fmt(inertia)}\cdot{omega}^2/2={fmt(value)}$ J. Phải bình phương tốc độ góc và có hệ số 1/2.',
             alternatives=[2 * value, value / 2, inertia * omega], inertia=inertia, omega=omega)
-    mass, radius, alpha = [(6, 0.4, 5), (2, 0.3, 12), (8, 0.25, 6), (10, 0.2, 9)][variant]
+    mass, radius, alpha = [
+        (6, 0.4, 5),
+        (2, 0.3, 12),
+        (8, 0.25, 6),
+        (10, 0.2, 9),
+        (3, 0.2, 7),
+        (4, 0.3, 9),
+        (5, 0.4, 11),
+        (2, 0.5, 13),
+        (3, 0.6, 3),
+        (8, 0.1, 15),
+        (6, 0.2, 8),
+        (8, 0.3, 5),
+        (10, 0.4, 4),
+        (4, 0.5, 6),
+    ][variant]
     value = mass * radius ** 2 * alpha / 2
     numeric('torque', '03',
             rf'Đĩa đặc đồng chất khối lượng ${mass}$ kg, bán kính ${fmt(radius)}$ m có gia tốc góc ${alpha}$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.',
             value, 'N·m', rf'$I={mass}\cdot{fmt(radius)}^2/2={fmt(mass * radius ** 2 / 2)}$ kg·m². Mômen hợp lực $\tau=I\alpha={fmt(value)}$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.',
             alternatives=[value / 2, 2 * value, 4 * value], mass=mass, radius=radius, alpha=alpha)
-    a, b, theta0 = [(10, 4, 6), (12, 7, 4), (14, 3, 9), (16, 6, 5)][variant]
+    a, b, theta0 = [
+        (10, 4, 6),
+        (12, 7, 4),
+        (14, 3, 9),
+        (16, 6, 5),
+        (18, 5, 8),
+        (20, 8, 3),
+        (22, 9, 7),
+        (24, 4, 10),
+        (26, 6, 12),
+        (28, 11, 2),
+        (30, 7, 11),
+        (32, 13, 4),
+        (34, 10, 15),
+        (36, 12, 9),
+    ][variant]
     answer = rf'$\theta={a // 2}t^2-{b}t+{theta0}$ rad'
     add('angular_position', '03',
         rf'Con quay có $\omega_z={a}t-{b}$ (rad/s), với t tính bằng giây. Biết $\theta(0)={theta0}$ rad. Tìm tọa độ góc theo thời gian.',
         answer, [rf'$\theta={a}t^2-{b}t+{theta0}$ rad', rf'$\theta={a // 2}t^2+{b}t+{theta0}$ rad', rf'$\theta={a // 2}t^2-{b}t-{theta0}$ rad'],
         rf'$\theta(t)=\theta(0)+\int_0^t({a}u-{b})\,du={theta0}+{a // 2}t^2-{b}t$. Vì vậy {answer}. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.', a=a, b=b, theta0=theta0)
-    inertia, rpm, dt = [(0.5, 240, 8), (0.8, 180, 12), (1.2, 120, 6), (0.3, 600, 15)][variant]
+    inertia, rpm, dt = [
+        (0.5, 240, 8),
+        (0.8, 180, 12),
+        (1.2, 120, 6),
+        (0.3, 600, 15),
+        (1, 360, 5),
+        (0.4, 450, 9),
+        (0.9, 480, 10),
+        (1.5, 240, 12),
+        (0.7, 300, 15),
+        (2, 180, 6),
+        (0.25, 720, 8),
+        (0.8, 600, 20),
+        (1.6, 150, 16),
+        (1.1, 540, 18),
+    ][variant]
     value = inertia * rpm * 2 * math.pi / 60 / dt
     numeric('braking_torque', '03',
             rf'Bánh đà có I = ${fmt(inertia)}$ kg·m² đang quay ${rpm}$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau ${dt}$ s. Tính độ lớn mômen cản.',
             value, 'N·m', rf'Đổi $\omega_0={rpm}\cdot2\pi/60$ rad/s. Vì hãm đều, $|\alpha|=\omega_0/{dt}$. Vậy $|\tau|={fmt(inertia)}\cdot({rpm}\cdot2\pi/60)/{dt}\approx {fmt(value)}$ N·m.',
             alternatives=[2 * value, value / 2, 4 * value], inertia=inertia, rpm=rpm, dt=dt)
 
-    temp, vi, vf = [(400, 10, 20), (350, 12, 18), (450, 8, 24), (330, 15, 25)][variant]
+    temp, vi, vf = [
+        (400, 10, 20),
+        (350, 12, 18),
+        (450, 8, 24),
+        (330, 15, 25),
+        (310, 10, 15),
+        (340, 8, 20),
+        (370, 12, 30),
+        (380, 15, 20),
+        (410, 9, 18),
+        (420, 14, 28),
+        (440, 16, 24),
+        (460, 20, 30),
+        (480, 18, 36),
+        (500, 25, 40),
+    ][variant]
     value = temp * (vi / vf) ** 0.4
     numeric('adiabatic_temperature', '04',
             rf'Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ ${temp}$ K, ${vi}$ lít tới thể tích ${vf}$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.',
             value, 'K', rf'$T_1V_1^{{\gamma-1}}=T_2V_2^{{\gamma-1}}$. Vì vậy $T_2={temp}({vi}/{vf})^{{0.4}}\approx {fmt(value)}$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.',
             alternatives=[temp, temp * vi / vf, temp * vf / vi], temp=temp, vi=vi, vf=vf)
-    p1, v1, v2 = [(180000, 750, 250), (300000, 900, 300), (160000, 500, 200), (220000, 600, 150)][variant]
+    p1, v1, v2 = [
+        (180000, 750, 250),
+        (300000, 900, 300),
+        (160000, 500, 200),
+        (220000, 600, 150),
+        (140000, 800, 200),
+        (170000, 600, 300),
+        (190000, 900, 150),
+        (210000, 700, 350),
+        (230000, 1000, 250),
+        (260000, 1200, 400),
+        (280000, 450, 150),
+        (320000, 750, 300),
+        (350000, 600, 100),
+        (400000, 1400, 350),
+    ][variant]
     value = p1 * v1 / v2 / 1000
     numeric('isothermal_pressure', '04',
             rf'Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ ${v1}$ cm³ xuống ${v2}$ cm³. Áp suất ban đầu ${fmt(p1 / 1000)}$ kPa. Tính áp suất sau khi nén.',
             value, 'kPa', rf'Áp dụng $p_1V_1=p_2V_2$: $p_2={fmt(p1 / 1000)}\cdot{v1}/{v2}={fmt(value)}$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.',
             alternatives=[p1 / 1000, p1 * v2 / v1 / 1000, 2 * value], p1=p1, v1=v1, v2=v2)
-    ti, pi, vi, pf, vf = [(320, 120, 8, 180, 10), (280, 100, 15, 200, 9), (360, 150, 12, 100, 18), (300, 80, 20, 160, 15)][variant]
+    ti, pi, vi, pf, vf = [
+        (320, 120, 8, 180, 10),
+        (280, 100, 15, 200, 9),
+        (360, 150, 12, 100, 18),
+        (300, 80, 20, 160, 15),
+        (310, 100, 12, 150, 16),
+        (330, 110, 10, 220, 8),
+        (350, 140, 15, 210, 12),
+        (370, 160, 8, 200, 16),
+        (390, 180, 20, 120, 30),
+        (410, 200, 18, 250, 12),
+        (430, 150, 14, 300, 10),
+        (450, 120, 25, 180, 20),
+        (470, 240, 10, 160, 18),
+        (490, 210, 16, 280, 12),
+    ][variant]
     value = ti * pf * vf / (pi * vi)
     numeric('combined_gas_law', '04',
             rf'Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = ${ti}$ K, p = ${pi}$ kPa, V = ${vi}$ lít. Trạng thái sau: p = ${pf}$ kPa, V = ${vf}$ lít. Tìm nhiệt độ sau.',
             value, 'K', rf'$T_2=T_1p_2V_2/(p_1V_1)={ti}\cdot{pf}\cdot{vf}/({pi}\cdot{vi})={fmt(value)}$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.',
             alternatives=[value / 2, value * 2, value * 1.5], ti=ti, pi=pi, vi=vi, pf=pf, vf=vf)
 
-    hot, cold = [(900, 360), (1200, 420), (600, 240), (800, 200)][variant]
+    hot, cold = [
+        (900, 360),
+        (1200, 420),
+        (600, 240),
+        (800, 200),
+        (1050, 315),
+        (1100, 275),
+        (1300, 520),
+        (1400, 490),
+        (1600, 720),
+        (1500, 300),
+        (1800, 270),
+        (1200, 660),
+        (1700, 1020),
+        (2000, 1300),
+    ][variant]
     value = 100 * (1 - cold / hot)
     numeric('carnot', '05',
             rf'Máy nhiệt Carnot có nguồn nóng ${hot}$ K, nguồn lạnh ${cold}$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.',
             value, '%', rf'$\eta=1-T_l/T_n=1-{cold}/{hot}={fmt(value / 100)}$, tức ${fmt(value)}\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.',
             alternatives=[100 - value, value / 2, 100 * cold / (hot + cold)], hot=hot, cold=cold)
-    pressure, vi, vf, du = [(150000, 0.04, 0.02, -2000), (300000, 0.025, 0.015, -1500), (250000, 0.03, 0.01, -1000), (120000, 0.05, 0.02, -2400)][variant]
+    pressure, vi, vf, du = [
+        (150000, 0.04, 0.02, -2000),
+        (300000, 0.025, 0.015, -1500),
+        (250000, 0.03, 0.01, -1000),
+        (120000, 0.05, 0.02, -2400),
+        (180000, 0.05, 0.03, -1200),
+        (220000, 0.04, 0.025, -1800),
+        (280000, 0.03, 0.02, -2200),
+        (160000, 0.06, 0.035, -1600),
+        (240000, 0.045, 0.025, -1400),
+        (320000, 0.025, 0.01, -2000),
+        (140000, 0.07, 0.04, -2800),
+        (260000, 0.05, 0.03, -1800),
+        (200000, 0.08, 0.045, -3000),
+        (300000, 0.035, 0.015, -2500),
+    ][variant]
     value = du + pressure * (vf - vi)
     numeric('compression_heat', '05',
             rf'Một lượng khí bị nén đẳng áp ${fmt(pressure / 1000)}$ kPa từ ${fmt(vi * 1000)}$ lít xuống ${fmt(vf * 1000)}$ lít. Nội năng thay đổi ΔU = ${du}$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.',
             value, 'J', rf'$A=p(V_f-V_i)={fmt(pressure / 1000)}({fmt(vf * 1000)}-{fmt(vi * 1000)})={fmt(pressure * (vf - vi))}$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A={fmt(value)}$ J. Giá trị âm nghĩa là khí tỏa nhiệt.',
             alternatives=[-value, value / 2, value * 2], pressure=pressure, vi=vi, vf=vf, du=du)
-    n, ti, tf = [(1, 280, 400), (1.5, 300, 380), (3, 320, 420), (2.4, 250, 350)][variant]
+    n, ti, tf = [
+        (1, 280, 400),
+        (1.5, 300, 380),
+        (3, 320, 420),
+        (2.4, 250, 350),
+        (1, 260, 320),
+        (2, 290, 370),
+        (3, 310, 430),
+        (4, 330, 470),
+        (5, 350, 510),
+        (6, 280, 460),
+        (7, 300, 500),
+        (8, 320, 420),
+        (9, 340, 580),
+        (10, 360, 580),
+    ][variant]
     value = n * 1.5 * R * (tf - ti)
     numeric('isochoric_heat', '05',
             rf'Bình cứng chứa ${fmt(n)}$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ ${ti}$ K lên ${tf}$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.',
             value, 'J', rf'Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)={fmt(n)}\cdot1.5\cdot8.315\cdot({tf}-{ti})={fmt(value)}$ J. Toàn bộ nhiệt nhận làm tăng nội năng.',
             alternatives=[value / 1.5, value * 5 / 3, 2 * value], n=n, ti=ti, tf=tf)
-    m, c, ti, tf = [(0.8, 4200, 25, 75), (1.2, 4200, 15, 45), (0.6, 4200, 30, 80), (2, 4200, 20, 60)][variant]
+    m, c, ti, tf = [
+        (0.8, 4200, 25, 75),
+        (1.2, 4200, 15, 45),
+        (0.6, 4200, 30, 80),
+        (2, 4200, 20, 60),
+        (0.4, 4200, 15, 55),
+        (0.7, 4200, 20, 50),
+        (0.9, 4200, 25, 65),
+        (1.1, 4200, 30, 65),
+        (1.3, 4200, 10, 50),
+        (1.4, 4200, 15, 60),
+        (1.6, 4200, 20, 70),
+        (1.8, 4200, 25, 80),
+        (2.2, 4200, 30, 90),
+        (2.5, 4200, 40, 75),
+    ][variant]
     value = m * c * (tf - ti) / 1000
     numeric('calorimetry', '05',
             rf'Đun ${fmt(m)}$ kg nước từ ${ti}$ °C lên ${tf}$ °C. Cho c = ${c}$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.',
             value, 'kJ', rf'$Q=mc\Delta T={fmt(m)}\cdot{c}\cdot({tf}-{ti})={fmt(value * 1000)}$ J $={fmt(value)}$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.',
             alternatives=[value / 2, 2 * value, value * 1000], m=m, c=c, ti=ti, tf=tf)
 
-    m, a = [(50, 1.5), (70, 2), (45, 3), (80, 1)][variant]
+    m, a = [
+        (50, 1.5),
+        (70, 2),
+        (45, 3),
+        (80, 1),
+        (55, 1),
+        (65, 1.5),
+        (75, 2.5),
+        (85, 0.5),
+        (90, 3),
+        (40, 4),
+        (48, 2),
+        (52, 3.5),
+        (68, 1),
+        (72, 1.5),
+    ][variant]
     value = m * (10 + a)
     numeric('elevator_normal', '06',
             rf'Một người khối lượng ${m}$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên ${fmt(a)}$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.',
             value, 'N', rf'Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N={m}(10+{fmt(a)})={fmt(value)}$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.',
             alternatives=[m * 10, m * (10 - a), m * a], m=m, a=a)
-    angle, mu = [(30, 0.1), (45, 0.2), (60, 0.3), (30, 0.4)][variant]
+    angle, mu = [
+        (30, 0.1),
+        (45, 0.2),
+        (60, 0.3),
+        (30, 0.4),
+        (30, 0.15),
+        (45, 0.1),
+        (60, 0.2),
+        (35, 0.25),
+        (40, 0.3),
+        (50, 0.35),
+        (25, 0.1),
+        (55, 0.2),
+        (65, 0.3),
+        (70, 0.4),
+    ][variant]
     radians = math.radians(angle)
     value = 10 * (math.sin(radians) - mu * math.cos(radians))
     numeric('incline_friction', '06',
             rf'Vật trượt xuống dốc nghiêng ${angle}$° so với mặt ngang, hệ số ma sát trượt ${fmt(mu)}$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.',
             value, 'm/s²', rf'Phản lực $N=mg\cos{angle}^\circ$. Chiếu lực dọc dốc: $a=g(\sin{angle}^\circ-\mu\cos{angle}^\circ)\approx {fmt(value)}$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.',
             alternatives=[10 * math.sin(radians), 10 * (math.sin(radians) + mu * math.cos(radians)), value / 2], angle=angle, mu=mu)
-    m1, m2 = [(2, 6), (4, 6), (1.5, 4.5), (5, 7)][variant]
+    m1, m2 = [
+        (2, 6),
+        (4, 6),
+        (1.5, 4.5),
+        (5, 7),
+        (2, 3),
+        (3, 4),
+        (4, 5),
+        (6, 9),
+        (7, 11),
+        (8, 12),
+        (2.5, 3.5),
+        (3.5, 6.5),
+        (4.5, 7.5),
+        (6, 14),
+    ][variant]
     value = 10 * (m2 - m1) / (m1 + m2)
     numeric('atwood', '06',
             rf'Hệ Atwood có hai vật ${fmt(m1)}$ kg và ${fmt(m2)}$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.',
             value, 'm/s²', rf'Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10({fmt(m2)}-{fmt(m1)})/({fmt(m1)}+{fmt(m2)})={fmt(value)}$ m/s².',
             alternatives=[value / 2, value * 1.5, 10], m1=m1, m2=m2)
-    m, force = [(3, 40), (5, 120), (8, 60), (12, 50)][variant]
+    m, force = [
+        (3, 40),
+        (5, 120),
+        (8, 60),
+        (12, 50),
+        (6, 80),
+        (8, 150),
+        (9, 120),
+        (15, 80),
+        (7, 240),
+        (16, 120),
+        (20, 150),
+        (24, 70),
+        (28, 210),
+        (30, 160),
+    ][variant]
     value = math.hypot(m * 10, force)
     numeric('string_tension', '06',
             rf'Vật ${m}$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi ${force}$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.',
             value, 'N', rf'Thành phần lực căng theo phương đứng cân bằng trọng lực ${m * 10}$ N; thành phần ngang cân bằng lực ${force}$ N. Do đó $T=\sqrt{{{m * 10}^2+{force}^2}}={fmt(value)}$ N.',
             alternatives=[m * 10 + force, value / 2, 2 * value], m=m, force=force)
 
-    m, vi, vf, dt = [(0.2, 8, -4, 0.05), (0.5, 6, -2, 0.2), (0.3, 10, -5, 0.1), (0.6, 4, -3, 0.15)][variant]
+    m, vi, vf, dt = [
+        (0.2, 8, -4, 0.05),
+        (0.5, 6, -2, 0.2),
+        (0.3, 10, -5, 0.1),
+        (0.6, 4, -3, 0.15),
+        (0.25, 12, -4, 0.1),
+        (0.35, 9, -3, 0.15),
+        (0.45, 7, -5, 0.12),
+        (0.55, 8, -6, 0.2),
+        (0.65, 5, -2, 0.07),
+        (0.75, 6, -4, 0.25),
+        (0.85, 10, -2, 0.16),
+        (0.95, 11, -5, 0.08),
+        (1.1, 9, -6, 0.3),
+        (1.3, 8, -5, 0.26),
+    ][variant]
     value = m * abs(vf - vi) / dt
     numeric('wall_impulse', '07',
             rf'Bóng ${fmt(m)}$ kg va vuông góc vào tường với tốc độ ${vi}$ m/s và bật ngược với tốc độ ${abs(vf)}$ m/s. Tiếp xúc kéo dài ${fmt(dt)}$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.',
             value, 'N', rf'Chọn chiều ban đầu dương: $v_i={vi}$, $v_f={vf}$ m/s. $|\bar F|=m|v_f-v_i|/\Delta t={fmt(m)}|{vf}-{vi}|/{fmt(dt)}={fmt(value)}$ N. Phải cộng hai tốc độ khi bóng bật ngược.',
             alternatives=[m * abs(abs(vf) - vi) / dt, value * 0.75, 2 * value], m=m, vi=vi, vf=vf, dt=dt)
-    m1, m2, v1, v2 = [(1, 2, 6, 0), (3, 2, 5, 0), (4, 1, 3, 0), (2, 4, 9, 0)][variant]
+    m1, m2, v1, v2 = [
+        (1, 2, 6, 0),
+        (3, 2, 5, 0),
+        (4, 1, 3, 0),
+        (2, 4, 9, 0),
+        (2, 5, 7, 0),
+        (3, 4, 8, 0),
+        (5, 2, 4, 0),
+        (6, 3, 5, 0),
+        (4, 5, 6, 0),
+        (7, 2, 3, 0),
+        (3, 6, 10, 0),
+        (5, 5, 9, 0),
+        (8, 4, 7, 0),
+        (9, 3, 8, 0),
+    ][variant]
     value = (m1 * v1 + m2 * v2) / (m1 + m2)
     numeric('inelastic_collision', '07',
             rf'Xe ${m1}$ kg đang chạy theo chiều dương với ${v1}$ m/s đâm vào xe ${m2}$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.',
             value, 'm/s', rf'Bảo toàn động lượng: $({m1}+{m2})v={m1}\cdot{v1}+{m2}\cdot0$. Suy ra $v={fmt(value)}$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.',
             alternatives=[-value, value / 2, 2 * value], m1=m1, m2=m2, v1=v1, v2=v2)
-    m1, m2, x1, x2 = [(1, 3, 0, 8), (4, 2, 1, 7), (2, 5, -2, 5), (3, 1, 2, 10)][variant]
+    m1, m2, x1, x2 = [
+        (1, 3, 0, 8),
+        (4, 2, 1, 7),
+        (2, 5, -2, 5),
+        (3, 1, 2, 10),
+        (2, 3, 0, 10),
+        (3, 5, 1, 9),
+        (4, 1, 2, 12),
+        (5, 2, -1, 6),
+        (2, 7, 3, 12),
+        (6, 3, -2, 10),
+        (7, 1, 0, 16),
+        (3, 4, 2, 9),
+        (4, 5, -3, 6),
+        (5, 3, 1, 17),
+    ][variant]
     value = (m1 * x1 + m2 * x2) / (m1 + m2)
     numeric('center_of_mass', '07',
             rf'Hai chất điểm khối lượng ${m1}$ kg và ${m2}$ kg có tọa độ trên Ox lần lượt ${x1}$ m và ${x2}$ m. Tính tọa độ khối tâm của hệ.',
@@ -551,7 +926,7 @@ def create_exercises(variant):
 
 def main():
     exams = [create_exam(i) for i in range(3)] + [create_supplement()]
-    exams += [create_exercises(i) for i in range(4)]
+    exams += [create_exercises(i) for i in range(14)]
     total = sum(len(rows) for rows in exams)
     banks = {chapter: [] for chapter in TITLES}
     for rows in exams:

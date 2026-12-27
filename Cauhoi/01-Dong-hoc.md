@@ -1,6 +1,6 @@
 # Bộ câu hỏi: Động học chất điểm
 
-**Tổng số câu:** 25
+**Tổng số câu:** 55
 
 Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
@@ -184,6 +184,216 @@ B. 20 m/s²
 C. 5 m/s²
 D. -10 m/s²
 
+**Câu 26.** Một hạt chuyển động theo $x=11-0,4t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.
+
+A. -5 m/s
+B. -10 m/s
+C. 10 m/s
+D. -30 m/s
+
+**Câu 27.** Tọa độ của hạt là $x=2t$, $y=10t-24t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=5x+3x^3$
+B. $y=10x-24x^3$
+C. $y=5x-3x^3$
+D. $y=5x^2-3x^3$
+
+**Câu 28.** Vận tốc một vật dọc Ox là $v=0,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $5$ s bằng bao nhiêu?
+
+A. 3 m/s²
+B. 6 m/s²
+C. 1,5 m/s²
+D. -3 m/s²
+
+**Câu 29.** Một hạt chuyển động theo $x=12-0,7t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.
+
+A. -5,6 m/s
+B. -33,6 m/s
+C. -11,2 m/s
+D. 11,2 m/s
+
+**Câu 30.** Tọa độ của hạt là $x=3t$, $y=18t-54t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=18x-54x^3$
+B. $y=6x-2x^3$
+C. $y=6x^2-2x^3$
+D. $y=6x+2x^3$
+
+**Câu 31.** Vận tốc một vật dọc Ox là $v=1,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $4$ s bằng bao nhiêu?
+
+A. -7,2 m/s²
+B. 3,6 m/s²
+C. 14,4 m/s²
+D. 7,2 m/s²
+
+**Câu 32.** Một hạt chuyển động theo $x=13-0,9t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.
+
+A. -4,05 m/s
+B. -24,3 m/s
+C. -8,1 m/s
+D. 8,1 m/s
+
+**Câu 33.** Tọa độ của hạt là $x=4t$, $y=8t-192t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=2x+3x^3$
+B. $y=2x^2-3x^3$
+C. $y=8x-192x^3$
+D. $y=2x-3x^3$
+
+**Câu 34.** Vận tốc một vật dọc Ox là $v=1,8t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $5$ s bằng bao nhiêu?
+
+A. -9 m/s²
+B. 18 m/s²
+C. 4,5 m/s²
+D. 9 m/s²
+
+**Câu 35.** Một hạt chuyển động theo $x=14-1,1t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.
+
+A. -82,5 m/s
+B. -13,75 m/s
+C. 27,5 m/s
+D. -27,5 m/s
+
+**Câu 36.** Tọa độ của hạt là $x=5t$, $y=15t-250t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=3x+2x^3$
+B. $y=15x-250x^3$
+C. $y=3x-2x^3$
+D. $y=3x^2-2x^3$
+
+**Câu 37.** Vận tốc một vật dọc Ox là $v=2,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $4$ s bằng bao nhiêu?
+
+A. 22 m/s²
+B. -11 m/s²
+C. 5,5 m/s²
+D. 11 m/s²
+
+**Câu 38.** Một hạt chuyển động theo $x=15-1,3t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.
+
+A. 20,8 m/s
+B. -20,8 m/s
+C. -62,4 m/s
+D. -10,4 m/s
+
+**Câu 39.** Tọa độ của hạt là $x=6t$, $y=24t-864t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=4x^2-4x^3$
+B. $y=4x-4x^3$
+C. $y=24x-864x^3$
+D. $y=4x+4x^3$
+
+**Câu 40.** Vận tốc một vật dọc Ox là $v=2,8t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $5$ s bằng bao nhiêu?
+
+A. 9,8 m/s²
+B. 19,6 m/s²
+C. -19,6 m/s²
+D. 39,2 m/s²
+
+**Câu 41.** Một hạt chuyển động theo $x=16-1,6t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.
+
+A. 14,4 m/s
+B. -43,2 m/s
+C. -7,2 m/s
+D. -14,4 m/s
+
+**Câu 42.** Tọa độ của hạt là $x=7t$, $y=35t-686t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=5x^2-2x^3$
+B. $y=35x-686x^3$
+C. $y=5x-2x^3$
+D. $y=5x+2x^3$
+
+**Câu 43.** Vận tốc một vật dọc Ox là $v=3,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $3$ s bằng bao nhiêu?
+
+A. 19,2 m/s²
+B. 9,6 m/s²
+C. -9,6 m/s²
+D. 4,8 m/s²
+
+**Câu 44.** Một hạt chuyển động theo $x=17-1,8t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.
+
+A. -135 m/s
+B. -45 m/s
+C. -22,5 m/s
+D. 45 m/s
+
+**Câu 45.** Tọa độ của hạt là $x=8t$, $y=48t-512t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=6x-1x^3$
+B. $y=6x+1x^3$
+C. $y=48x-512x^3$
+D. $y=6x^2-1x^3$
+
+**Câu 46.** Vận tốc một vật dọc Ox là $v=3,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $5$ s bằng bao nhiêu?
+
+A. -21 m/s²
+B. 10,5 m/s²
+C. 21 m/s²
+D. 42 m/s²
+
+**Câu 47.** Một hạt chuyển động theo $x=18-2,2t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.
+
+A. -17,6 m/s
+B. -35,2 m/s
+C. 35,2 m/s
+D. -105,6 m/s
+
+**Câu 48.** Tọa độ của hạt là $x=9t$, $y=18t-2187t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=2x+3x^3$
+B. $y=18x-2187x^3$
+C. $y=2x^2-3x^3$
+D. $y=2x-3x^3$
+
+**Câu 49.** Vận tốc một vật dọc Ox là $v=4,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $4$ s bằng bao nhiêu?
+
+A. 13,5 m/s²
+B. -27 m/s²
+C. 54 m/s²
+D. 27 m/s²
+
+**Câu 50.** Một hạt chuyển động theo $x=19-2,4t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.
+
+A. 21,6 m/s
+B. -21,6 m/s
+C. -10,8 m/s
+D. -64,8 m/s
+
+**Câu 51.** Tọa độ của hạt là $x=10t$, $y=30t-4000t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=3x+4x^3$
+B. $y=30x-4000x^3$
+C. $y=3x^2-4x^3$
+D. $y=3x-4x^3$
+
+**Câu 52.** Vận tốc một vật dọc Ox là $v=5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $3$ s bằng bao nhiêu?
+
+A. 40 m/s²
+B. 20 m/s²
+C. -20 m/s²
+D. 10 m/s²
+
+**Câu 53.** Một hạt chuyển động theo $x=20-2,6t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.
+
+A. -195 m/s
+B. -32,5 m/s
+C. 65 m/s
+D. -65 m/s
+
+**Câu 54.** Tọa độ của hạt là $x=11t$, $y=44t-1331t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.
+
+A. $y=4x+1x^3$
+B. $y=44x-1331x^3$
+C. $y=4x-1x^3$
+D. $y=4x^2-1x^3$
+
+**Câu 55.** Vận tốc một vật dọc Ox là $v=6t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $4$ s bằng bao nhiêu?
+
+A. -24 m/s²
+B. 12 m/s²
+C. 48 m/s²
+D. 24 m/s²
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -213,6 +423,36 @@ D. -10 m/s²
 | 23 | C |
 | 24 | D |
 | 25 | A |
+| 26 | B |
+| 27 | C |
+| 28 | A |
+| 29 | C |
+| 30 | B |
+| 31 | D |
+| 32 | C |
+| 33 | D |
+| 34 | D |
+| 35 | D |
+| 36 | C |
+| 37 | D |
+| 38 | B |
+| 39 | B |
+| 40 | B |
+| 41 | D |
+| 42 | C |
+| 43 | B |
+| 44 | B |
+| 45 | A |
+| 46 | C |
+| 47 | B |
+| 48 | D |
+| 49 | D |
+| 50 | B |
+| 51 | D |
+| 52 | B |
+| 53 | D |
+| 54 | C |
+| 55 | D |
 
 - **Câu 1 (A):** Gia tốc pháp tuyến $a_n=v^2/\rho$ vuông góc với vận tốc và làm thay đổi hướng vận tốc. Gia tốc tiếp tuyến làm thay đổi tốc độ.
 
@@ -263,3 +503,63 @@ D. -10 m/s²
 - **Câu 24 (D):** Từ $t=x/5$, thay vào tọa độ y: $y=10(x/5)-125(x/5)^3$. Rút gọn được $y=2x-1x^3$. Hệ số của $x^3$ là $125/5^3=1$.
 
 - **Câu 25 (A):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,5(3^2-1^2)/(3-1)=10$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 26 (B):** $x(0)=11$ m, $x(5)=-39$ m. Vậy $\bar v=[x(5)-x(0)]/5=-10$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 27 (C):** Từ $t=x/2$, thay vào tọa độ y: $y=10(x/2)-24(x/2)^3$. Rút gọn được $y=5x-3x^3$. Hệ số của $x^3$ là $24/2^3=3$.
+
+- **Câu 28 (A):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=0,5(5^2-1^2)/(5-1)=3$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 29 (C):** $x(0)=12$ m, $x(4)=-32,8$ m. Vậy $\bar v=[x(4)-x(0)]/4=-11,2$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 30 (B):** Từ $t=x/3$, thay vào tọa độ y: $y=18(x/3)-54(x/3)^3$. Rút gọn được $y=6x-2x^3$. Hệ số của $x^3$ là $54/3^3=2$.
+
+- **Câu 31 (D):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=1,2(4^2-2^2)/(4-2)=7,2$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 32 (C):** $x(0)=13$ m, $x(3)=-11,3$ m. Vậy $\bar v=[x(3)-x(0)]/3=-8,1$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 33 (D):** Từ $t=x/4$, thay vào tọa độ y: $y=8(x/4)-192(x/4)^3$. Rút gọn được $y=2x-3x^3$. Hệ số của $x^3$ là $192/4^3=3$.
+
+- **Câu 34 (D):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=1,8(5^2-0^2)/(5-0)=9$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 35 (D):** $x(0)=14$ m, $x(5)=-123,5$ m. Vậy $\bar v=[x(5)-x(0)]/5=-27,5$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 36 (C):** Từ $t=x/5$, thay vào tọa độ y: $y=15(x/5)-250(x/5)^3$. Rút gọn được $y=3x-2x^3$. Hệ số của $x^3$ là $250/5^3=2$.
+
+- **Câu 37 (D):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,2(4^2-1^2)/(4-1)=11$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 38 (B):** $x(0)=15$ m, $x(4)=-68,2$ m. Vậy $\bar v=[x(4)-x(0)]/4=-20,8$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 39 (B):** Từ $t=x/6$, thay vào tọa độ y: $y=24(x/6)-864(x/6)^3$. Rút gọn được $y=4x-4x^3$. Hệ số của $x^3$ là $864/6^3=4$.
+
+- **Câu 40 (B):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,8(5^2-2^2)/(5-2)=19,6$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 41 (D):** $x(0)=16$ m, $x(3)=-27,2$ m. Vậy $\bar v=[x(3)-x(0)]/3=-14,4$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 42 (C):** Từ $t=x/7$, thay vào tọa độ y: $y=35(x/7)-686(x/7)^3$. Rút gọn được $y=5x-2x^3$. Hệ số của $x^3$ là $686/7^3=2$.
+
+- **Câu 43 (B):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=3,2(3^2-0^2)/(3-0)=9,6$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 44 (B):** $x(0)=17$ m, $x(5)=-208$ m. Vậy $\bar v=[x(5)-x(0)]/5=-45$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 45 (A):** Từ $t=x/8$, thay vào tọa độ y: $y=48(x/8)-512(x/8)^3$. Rút gọn được $y=6x-1x^3$. Hệ số của $x^3$ là $512/8^3=1$.
+
+- **Câu 46 (C):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=3,5(5^2-1^2)/(5-1)=21$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 47 (B):** $x(0)=18$ m, $x(4)=-122,8$ m. Vậy $\bar v=[x(4)-x(0)]/4=-35,2$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 48 (D):** Từ $t=x/9$, thay vào tọa độ y: $y=18(x/9)-2187(x/9)^3$. Rút gọn được $y=2x-3x^3$. Hệ số của $x^3$ là $2187/9^3=3$.
+
+- **Câu 49 (D):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=4,5(4^2-2^2)/(4-2)=27$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 50 (B):** $x(0)=19$ m, $x(3)=-45,8$ m. Vậy $\bar v=[x(3)-x(0)]/3=-21,6$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 51 (D):** Từ $t=x/10$, thay vào tọa độ y: $y=30(x/10)-4000(x/10)^3$. Rút gọn được $y=3x-4x^3$. Hệ số của $x^3$ là $4000/10^3=4$.
+
+- **Câu 52 (B):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=5(3^2-1^2)/(3-1)=20$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.
+
+- **Câu 53 (D):** $x(0)=20$ m, $x(5)=-305$ m. Vậy $\bar v=[x(5)-x(0)]/5=-65$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.
+
+- **Câu 54 (C):** Từ $t=x/11$, thay vào tọa độ y: $y=44(x/11)-1331(x/11)^3$. Rút gọn được $y=4x-1x^3$. Hệ số của $x^3$ là $1331/11^3=1$.
+
+- **Câu 55 (D):** $\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=6(4^2-0^2)/(4-0)=24$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.

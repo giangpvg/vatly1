@@ -1,6 +1,6 @@
 # Bộ câu hỏi: Công, năng lượng và lò xo
 
-**Tổng số câu:** 39
+**Tổng số câu:** 79
 
 Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
@@ -282,6 +282,286 @@ B. 7,5 J
 C. 30 J
 D. 15 J
 
+**Câu 40.** Vật $40$ g gắn với lò xo $36$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $1,5$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 10 cm
+B. 2,5 cm
+C. 5 cm
+D. 7,5 cm
+
+**Câu 41.** Lò xo có k = $700$ N/m đang dãn $10$ cm, sau đó co về độ dãn $4$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 1,47 J
+B. 2,94 J
+C. -2,94 J
+D. 5,88 J
+
+**Câu 42.** Lực tác dụng dọc Ox có biểu thức $F_x=15x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $2$ m.
+
+A. -40 J
+B. 40 J
+C. 120 J
+D. 20 J
+
+**Câu 43.** Một vật $0,12$ kg được thả từ nghỉ ở độ cao $15$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 36 J
+B. 9 J
+C. 4,5 J
+D. 18 J
+
+**Câu 44.** Vật $90$ g gắn với lò xo $81$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $1,8$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 6 cm
+B. 12 cm
+C. 3 cm
+D. 9 cm
+
+**Câu 45.** Lò xo có k = $900$ N/m đang dãn $12$ cm, sau đó co về độ dãn $6$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 4,86 J
+B. -4,86 J
+C. 9,72 J
+D. 2,43 J
+
+**Câu 46.** Lực tác dụng dọc Ox có biểu thức $F_x=18x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $3$ m.
+
+A. -156 J
+B. 156 J
+C. 78 J
+D. 468 J
+
+**Câu 47.** Một vật $0,18$ kg được thả từ nghỉ ở độ cao $10$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 9 J
+B. 18 J
+C. 4,5 J
+D. 36 J
+
+**Câu 48.** Vật $160$ g gắn với lò xo $144$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,1$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 14 cm
+B. 3,5 cm
+C. 10,5 cm
+D. 7 cm
+
+**Câu 49.** Lò xo có k = $1100$ N/m đang dãn $8$ cm, sau đó co về độ dãn $2$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 1,65 J
+B. 3,3 J
+C. 6,6 J
+D. -3,3 J
+
+**Câu 50.** Lực tác dụng dọc Ox có biểu thức $F_x=21x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $3$ m.
+
+A. 567 J
+B. 189 J
+C. 94,5 J
+D. -189 J
+
+**Câu 51.** Một vật $0,22$ kg được thả từ nghỉ ở độ cao $8$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 8,8 J
+B. 4,4 J
+C. 35,2 J
+D. 17,6 J
+
+**Câu 52.** Vật $250$ g gắn với lò xo $225$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,4$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 12 cm
+B. 4 cm
+C. 16 cm
+D. 8 cm
+
+**Câu 53.** Lò xo có k = $450$ N/m đang dãn $14$ cm, sau đó co về độ dãn $8$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. -2,97 J
+B. 5,94 J
+C. 1,49 J
+D. 2,97 J
+
+**Câu 54.** Lực tác dụng dọc Ox có biểu thức $F_x=24x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $2$ m.
+
+A. 28 J
+B. -56 J
+C. 168 J
+D. 56 J
+
+**Câu 55.** Một vật $0,28$ kg được thả từ nghỉ ở độ cao $7$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 9,8 J
+B. 39,2 J
+C. 19,6 J
+D. 4,9 J
+
+**Câu 56.** Vật $360$ g gắn với lò xo $324$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,7$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 4,5 cm
+B. 9 cm
+C. 13,5 cm
+D. 18 cm
+
+**Câu 57.** Lò xo có k = $650$ N/m đang dãn $16$ cm, sau đó co về độ dãn $10$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 10,14 J
+B. -5,07 J
+C. 2,53 J
+D. 5,07 J
+
+**Câu 58.** Lực tác dụng dọc Ox có biểu thức $F_x=27x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $2$ m đến x = $4$ m.
+
+A. -504 J
+B. 504 J
+C. 1512 J
+D. 252 J
+
+**Câu 59.** Một vật $0,32$ kg được thả từ nghỉ ở độ cao $6$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 19,2 J
+B. 4,8 J
+C. 38,4 J
+D. 9,6 J
+
+**Câu 60.** Vật $490$ g gắn với lò xo $441$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 5 cm
+B. 20 cm
+C. 15 cm
+D. 10 cm
+
+**Câu 61.** Lò xo có k = $750$ N/m đang dãn $18$ cm, sau đó co về độ dãn $12$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 6,75 J
+B. -6,75 J
+C. 13,5 J
+D. 3,37 J
+
+**Câu 62.** Lực tác dụng dọc Ox có biểu thức $F_x=30x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $4$ m.
+
+A. 1890 J
+B. 315 J
+C. -630 J
+D. 630 J
+
+**Câu 63.** Một vật $0,45$ kg được thả từ nghỉ ở độ cao $4$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 4,5 J
+B. 9 J
+C. 36 J
+D. 18 J
+
+**Câu 64.** Vật $640$ g gắn với lò xo $576$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,3$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 5,5 cm
+B. 16,5 cm
+C. 22 cm
+D. 11 cm
+
+**Câu 65.** Lò xo có k = $850$ N/m đang dãn $20$ cm, sau đó co về độ dãn $14$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 4,34 J
+B. -8,67 J
+C. 17,34 J
+D. 8,67 J
+
+**Câu 66.** Lực tác dụng dọc Ox có biểu thức $F_x=33x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $2$ m.
+
+A. 88 J
+B. -88 J
+C. 44 J
+D. 264 J
+
+**Câu 67.** Một vật $0,55$ kg được thả từ nghỉ ở độ cao $3$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 16,5 J
+B. 33 J
+C. 4,12 J
+D. 8,25 J
+
+**Câu 68.** Vật $810$ g gắn với lò xo $729$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,6$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 18 cm
+B. 24 cm
+C. 6 cm
+D. 12 cm
+
+**Câu 69.** Lò xo có k = $950$ N/m đang dãn $15$ cm, sau đó co về độ dãn $5$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 19 J
+B. -9,5 J
+C. 4,75 J
+D. 9,5 J
+
+**Câu 70.** Lực tác dụng dọc Ox có biểu thức $F_x=36x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $2$ m đến x = $3$ m.
+
+A. 114 J
+B. 228 J
+C. 684 J
+D. -228 J
+
+**Câu 71.** Một vật $0,65$ kg được thả từ nghỉ ở độ cao $2$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 13 J
+B. 26 J
+C. 3,25 J
+D. 6,5 J
+
+**Câu 72.** Vật $1000$ g gắn với lò xo $900$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,9$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 19,5 cm
+B. 13 cm
+C. 26 cm
+D. 6,5 cm
+
+**Câu 73.** Lò xo có k = $1250$ N/m đang dãn $12$ cm, sau đó co về độ dãn $4$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 8 J
+B. -8 J
+C. 16 J
+D. 4 J
+
+**Câu 74.** Lực tác dụng dọc Ox có biểu thức $F_x=39x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $3$ m.
+
+A. 169 J
+B. 1014 J
+C. -338 J
+D. 338 J
+
+**Câu 75.** Một vật $0,75$ kg được thả từ nghỉ ở độ cao $5$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 9,38 J
+B. 37,5 J
+C. 18,75 J
+D. 75 J
+
+**Câu 76.** Vật $1210$ g gắn với lò xo $1089$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $4,2$ m/s. Tính độ dãn cực đại của lò xo.
+
+A. 21 cm
+B. 7 cm
+C. 28 cm
+D. 14 cm
+
+**Câu 77.** Lò xo có k = $1500$ N/m đang dãn $10$ cm, sau đó co về độ dãn $6$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.
+
+A. 4,8 J
+B. 9,6 J
+C. -4,8 J
+D. 2,4 J
+
+**Câu 78.** Lực tác dụng dọc Ox có biểu thức $F_x=42x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $4$ m.
+
+A. 2688 J
+B. -896 J
+C. 448 J
+D. 896 J
+
+**Câu 79.** Một vật $0,9$ kg được thả từ nghỉ ở độ cao $2,5$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.
+
+A. 5,62 J
+B. 45 J
+C. 11,25 J
+D. 22,5 J
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -325,6 +605,46 @@ D. 15 J
 | 37 | D |
 | 38 | D |
 | 39 | C |
+| 40 | C |
+| 41 | B |
+| 42 | B |
+| 43 | D |
+| 44 | A |
+| 45 | A |
+| 46 | B |
+| 47 | B |
+| 48 | D |
+| 49 | B |
+| 50 | B |
+| 51 | D |
+| 52 | D |
+| 53 | D |
+| 54 | D |
+| 55 | C |
+| 56 | B |
+| 57 | D |
+| 58 | B |
+| 59 | A |
+| 60 | D |
+| 61 | A |
+| 62 | D |
+| 63 | D |
+| 64 | D |
+| 65 | D |
+| 66 | A |
+| 67 | A |
+| 68 | D |
+| 69 | D |
+| 70 | B |
+| 71 | A |
+| 72 | B |
+| 73 | A |
+| 74 | D |
+| 75 | B |
+| 76 | D |
+| 77 | A |
+| 78 | D |
+| 79 | D |
 
 - **Câu 1 (A):** Với lực ma sát trượt có độ lớn không đổi trên mặt phẳng cố định, $A_{ms}=-\mu Ns$. Công phụ thuộc quãng đường $s$, vì vậy lực ma sát trượt không phải lực thế.
 
@@ -403,3 +723,83 @@ D. 15 J
 - **Câu 38 (D):** $A=\int_{1}^{2}12x^2\,dx=\frac{12}{3}(2^3-1^3)=28$ J. Công là tích phân theo vị trí vì lực không cố định.
 
 - **Câu 39 (C):** Ban đầu động năng bằng 0, nên $E=mgh=1,2\cdot10\cdot2,5=30$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 40 (C):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=1,5\sqrt{0,04/36}=0,05$ m $=5$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 41 (B):** $A=U_i-U_f=\frac12\cdot700(0,1^2-0,04^2)=2,94$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 42 (B):** $A=\int_{0}^{2}15x^2\,dx=\frac{15}{3}(2^3-0^3)=40$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 43 (D):** Ban đầu động năng bằng 0, nên $E=mgh=0,12\cdot10\cdot15=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 44 (A):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=1,8\sqrt{0,09/81}=0,06$ m $=6$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 45 (A):** $A=U_i-U_f=\frac12\cdot900(0,12^2-0,06^2)=4,86$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 46 (B):** $A=\int_{1}^{3}18x^2\,dx=\frac{18}{3}(3^3-1^3)=156$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 47 (B):** Ban đầu động năng bằng 0, nên $E=mgh=0,18\cdot10\cdot10=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 48 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,1\sqrt{0,16/144}=0,07$ m $=7$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 49 (B):** $A=U_i-U_f=\frac12\cdot1100(0,08^2-0,02^2)=3,3$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 50 (B):** $A=\int_{0}^{3}21x^2\,dx=\frac{21}{3}(3^3-0^3)=189$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 51 (D):** Ban đầu động năng bằng 0, nên $E=mgh=0,22\cdot10\cdot8=17,6$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 52 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,4\sqrt{0,25/225}=0,08$ m $=8$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 53 (D):** $A=U_i-U_f=\frac12\cdot450(0,14^2-0,08^2)=2,97$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 54 (D):** $A=\int_{1}^{2}24x^2\,dx=\frac{24}{3}(2^3-1^3)=56$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 55 (C):** Ban đầu động năng bằng 0, nên $E=mgh=0,28\cdot10\cdot7=19,6$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 56 (B):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,7\sqrt{0,36/324}=0,09$ m $=9$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 57 (D):** $A=U_i-U_f=\frac12\cdot650(0,16^2-0,1^2)=5,07$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 58 (B):** $A=\int_{2}^{4}27x^2\,dx=\frac{27}{3}(4^3-2^3)=504$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 59 (A):** Ban đầu động năng bằng 0, nên $E=mgh=0,32\cdot10\cdot6=19,2$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 60 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3\sqrt{0,49/441}=0,1$ m $=10$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 61 (A):** $A=U_i-U_f=\frac12\cdot750(0,18^2-0,12^2)=6,75$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 62 (D):** $A=\int_{1}^{4}30x^2\,dx=\frac{30}{3}(4^3-1^3)=630$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 63 (D):** Ban đầu động năng bằng 0, nên $E=mgh=0,45\cdot10\cdot4=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 64 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,3\sqrt{0,64/576}=0,11$ m $=11$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 65 (D):** $A=U_i-U_f=\frac12\cdot850(0,2^2-0,14^2)=8,67$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 66 (A):** $A=\int_{0}^{2}33x^2\,dx=\frac{33}{3}(2^3-0^3)=88$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 67 (A):** Ban đầu động năng bằng 0, nên $E=mgh=0,55\cdot10\cdot3=16,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 68 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,6\sqrt{0,81/729}=0,12$ m $=12$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 69 (D):** $A=U_i-U_f=\frac12\cdot950(0,15^2-0,05^2)=9,5$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 70 (B):** $A=\int_{2}^{3}36x^2\,dx=\frac{36}{3}(3^3-2^3)=228$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 71 (A):** Ban đầu động năng bằng 0, nên $E=mgh=0,65\cdot10\cdot2=13$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 72 (B):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,9\sqrt{1/900}=0,13$ m $=13$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 73 (A):** $A=U_i-U_f=\frac12\cdot1250(0,12^2-0,04^2)=8$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 74 (D):** $A=\int_{1}^{3}39x^2\,dx=\frac{39}{3}(3^3-1^3)=338$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 75 (B):** Ban đầu động năng bằng 0, nên $E=mgh=0,75\cdot10\cdot5=37,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.
+
+- **Câu 76 (D):** Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=4,2\sqrt{1,21/1089}=0,14$ m $=14$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.
+
+- **Câu 77 (A):** $A=U_i-U_f=\frac12\cdot1500(0,1^2-0,06^2)=4,8$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.
+
+- **Câu 78 (D):** $A=\int_{0}^{4}42x^2\,dx=\frac{42}{3}(4^3-0^3)=896$ J. Công là tích phân theo vị trí vì lực không cố định.
+
+- **Câu 79 (D):** Ban đầu động năng bằng 0, nên $E=mgh=0,9\cdot10\cdot2,5=22,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.

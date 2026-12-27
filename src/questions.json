@@ -403,6 +403,486 @@
         "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,5(3^2-1^2)/(3-1)=10$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "01-26",
+        "number": 26,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=11-0,4t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.",
+        "options": [
+          "-5 m/s",
+          "-10 m/s",
+          "10 m/s",
+          "-30 m/s"
+        ],
+        "answer": 1,
+        "explanation": "$x(0)=11$ m, $x(5)=-39$ m. Vậy $\\bar v=[x(5)-x(0)]/5=-10$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-27",
+        "number": 27,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=2t$, $y=10t-24t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=5x+3x^3$",
+          "$y=10x-24x^3$",
+          "$y=5x-3x^3$",
+          "$y=5x^2-3x^3$"
+        ],
+        "answer": 2,
+        "explanation": "Từ $t=x/2$, thay vào tọa độ y: $y=10(x/2)-24(x/2)^3$. Rút gọn được $y=5x-3x^3$. Hệ số của $x^3$ là $24/2^3=3$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-28",
+        "number": 28,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=0,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $5$ s bằng bao nhiêu?",
+        "options": [
+          "3 m/s²",
+          "6 m/s²",
+          "1,5 m/s²",
+          "-3 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=0,5(5^2-1^2)/(5-1)=3$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-29",
+        "number": 29,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=12-0,7t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.",
+        "options": [
+          "-5,6 m/s",
+          "-33,6 m/s",
+          "-11,2 m/s",
+          "11,2 m/s"
+        ],
+        "answer": 2,
+        "explanation": "$x(0)=12$ m, $x(4)=-32,8$ m. Vậy $\\bar v=[x(4)-x(0)]/4=-11,2$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-30",
+        "number": 30,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=3t$, $y=18t-54t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=18x-54x^3$",
+          "$y=6x-2x^3$",
+          "$y=6x^2-2x^3$",
+          "$y=6x+2x^3$"
+        ],
+        "answer": 1,
+        "explanation": "Từ $t=x/3$, thay vào tọa độ y: $y=18(x/3)-54(x/3)^3$. Rút gọn được $y=6x-2x^3$. Hệ số của $x^3$ là $54/3^3=2$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-31",
+        "number": 31,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=1,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $4$ s bằng bao nhiêu?",
+        "options": [
+          "-7,2 m/s²",
+          "3,6 m/s²",
+          "14,4 m/s²",
+          "7,2 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=1,2(4^2-2^2)/(4-2)=7,2$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-32",
+        "number": 32,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=13-0,9t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.",
+        "options": [
+          "-4,05 m/s",
+          "-24,3 m/s",
+          "-8,1 m/s",
+          "8,1 m/s"
+        ],
+        "answer": 2,
+        "explanation": "$x(0)=13$ m, $x(3)=-11,3$ m. Vậy $\\bar v=[x(3)-x(0)]/3=-8,1$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-33",
+        "number": 33,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=4t$, $y=8t-192t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=2x+3x^3$",
+          "$y=2x^2-3x^3$",
+          "$y=8x-192x^3$",
+          "$y=2x-3x^3$"
+        ],
+        "answer": 3,
+        "explanation": "Từ $t=x/4$, thay vào tọa độ y: $y=8(x/4)-192(x/4)^3$. Rút gọn được $y=2x-3x^3$. Hệ số của $x^3$ là $192/4^3=3$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-34",
+        "number": 34,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=1,8t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $5$ s bằng bao nhiêu?",
+        "options": [
+          "-9 m/s²",
+          "18 m/s²",
+          "4,5 m/s²",
+          "9 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=1,8(5^2-0^2)/(5-0)=9$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-35",
+        "number": 35,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=14-1,1t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.",
+        "options": [
+          "-82,5 m/s",
+          "-13,75 m/s",
+          "27,5 m/s",
+          "-27,5 m/s"
+        ],
+        "answer": 3,
+        "explanation": "$x(0)=14$ m, $x(5)=-123,5$ m. Vậy $\\bar v=[x(5)-x(0)]/5=-27,5$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-36",
+        "number": 36,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=5t$, $y=15t-250t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=3x+2x^3$",
+          "$y=15x-250x^3$",
+          "$y=3x-2x^3$",
+          "$y=3x^2-2x^3$"
+        ],
+        "answer": 2,
+        "explanation": "Từ $t=x/5$, thay vào tọa độ y: $y=15(x/5)-250(x/5)^3$. Rút gọn được $y=3x-2x^3$. Hệ số của $x^3$ là $250/5^3=2$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-37",
+        "number": 37,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=2,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $4$ s bằng bao nhiêu?",
+        "options": [
+          "22 m/s²",
+          "-11 m/s²",
+          "5,5 m/s²",
+          "11 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,2(4^2-1^2)/(4-1)=11$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-38",
+        "number": 38,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=15-1,3t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.",
+        "options": [
+          "20,8 m/s",
+          "-20,8 m/s",
+          "-62,4 m/s",
+          "-10,4 m/s"
+        ],
+        "answer": 1,
+        "explanation": "$x(0)=15$ m, $x(4)=-68,2$ m. Vậy $\\bar v=[x(4)-x(0)]/4=-20,8$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=6t$, $y=24t-864t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=4x^2-4x^3$",
+          "$y=4x-4x^3$",
+          "$y=24x-864x^3$",
+          "$y=4x+4x^3$"
+        ],
+        "answer": 1,
+        "explanation": "Từ $t=x/6$, thay vào tọa độ y: $y=24(x/6)-864(x/6)^3$. Rút gọn được $y=4x-4x^3$. Hệ số của $x^3$ là $864/6^3=4$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=2,8t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $5$ s bằng bao nhiêu?",
+        "options": [
+          "9,8 m/s²",
+          "19,6 m/s²",
+          "-19,6 m/s²",
+          "39,2 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=2,8(5^2-2^2)/(5-2)=19,6$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=16-1,6t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.",
+        "options": [
+          "14,4 m/s",
+          "-43,2 m/s",
+          "-7,2 m/s",
+          "-14,4 m/s"
+        ],
+        "answer": 3,
+        "explanation": "$x(0)=16$ m, $x(3)=-27,2$ m. Vậy $\\bar v=[x(3)-x(0)]/3=-14,4$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=7t$, $y=35t-686t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=5x^2-2x^3$",
+          "$y=35x-686x^3$",
+          "$y=5x-2x^3$",
+          "$y=5x+2x^3$"
+        ],
+        "answer": 2,
+        "explanation": "Từ $t=x/7$, thay vào tọa độ y: $y=35(x/7)-686(x/7)^3$. Rút gọn được $y=5x-2x^3$. Hệ số của $x^3$ là $686/7^3=2$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=3,2t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $3$ s bằng bao nhiêu?",
+        "options": [
+          "19,2 m/s²",
+          "9,6 m/s²",
+          "-9,6 m/s²",
+          "4,8 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=3,2(3^2-0^2)/(3-0)=9,6$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=17-1,8t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.",
+        "options": [
+          "-135 m/s",
+          "-45 m/s",
+          "-22,5 m/s",
+          "45 m/s"
+        ],
+        "answer": 1,
+        "explanation": "$x(0)=17$ m, $x(5)=-208$ m. Vậy $\\bar v=[x(5)-x(0)]/5=-45$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=8t$, $y=48t-512t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=6x-1x^3$",
+          "$y=6x+1x^3$",
+          "$y=48x-512x^3$",
+          "$y=6x^2-1x^3$"
+        ],
+        "answer": 0,
+        "explanation": "Từ $t=x/8$, thay vào tọa độ y: $y=48(x/8)-512(x/8)^3$. Rút gọn được $y=6x-1x^3$. Hệ số của $x^3$ là $512/8^3=1$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=3,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $5$ s bằng bao nhiêu?",
+        "options": [
+          "-21 m/s²",
+          "10,5 m/s²",
+          "21 m/s²",
+          "42 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=3,5(5^2-1^2)/(5-1)=21$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=18-2,2t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $4$ s.",
+        "options": [
+          "-17,6 m/s",
+          "-35,2 m/s",
+          "35,2 m/s",
+          "-105,6 m/s"
+        ],
+        "answer": 1,
+        "explanation": "$x(0)=18$ m, $x(4)=-122,8$ m. Vậy $\\bar v=[x(4)-x(0)]/4=-35,2$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=9t$, $y=18t-2187t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=2x+3x^3$",
+          "$y=18x-2187x^3$",
+          "$y=2x^2-3x^3$",
+          "$y=2x-3x^3$"
+        ],
+        "answer": 3,
+        "explanation": "Từ $t=x/9$, thay vào tọa độ y: $y=18(x/9)-2187(x/9)^3$. Rút gọn được $y=2x-3x^3$. Hệ số của $x^3$ là $2187/9^3=3$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=4,5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $2$ s đến $4$ s bằng bao nhiêu?",
+        "options": [
+          "13,5 m/s²",
+          "-27 m/s²",
+          "54 m/s²",
+          "27 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=4,5(4^2-2^2)/(4-2)=27$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=19-2,4t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $3$ s.",
+        "options": [
+          "21,6 m/s",
+          "-21,6 m/s",
+          "-10,8 m/s",
+          "-64,8 m/s"
+        ],
+        "answer": 1,
+        "explanation": "$x(0)=19$ m, $x(3)=-45,8$ m. Vậy $\\bar v=[x(3)-x(0)]/3=-21,6$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=10t$, $y=30t-4000t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=3x+4x^3$",
+          "$y=30x-4000x^3$",
+          "$y=3x^2-4x^3$",
+          "$y=3x-4x^3$"
+        ],
+        "answer": 3,
+        "explanation": "Từ $t=x/10$, thay vào tọa độ y: $y=30(x/10)-4000(x/10)^3$. Rút gọn được $y=3x-4x^3$. Hệ số của $x^3$ là $4000/10^3=4$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=5t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $1$ s đến $3$ s bằng bao nhiêu?",
+        "options": [
+          "40 m/s²",
+          "20 m/s²",
+          "-20 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=5(3^2-1^2)/(3-1)=20$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Một hạt chuyển động theo $x=20-2,6t^3$ (m, s). Tính vận tốc trung bình trong khoảng từ 0 đến $5$ s.",
+        "options": [
+          "-195 m/s",
+          "-32,5 m/s",
+          "65 m/s",
+          "-65 m/s"
+        ],
+        "answer": 3,
+        "explanation": "$x(0)=20$ m, $x(5)=-305$ m. Vậy $\\bar v=[x(5)-x(0)]/5=-65$ m/s. Dấu âm thể hiện độ dời ngược chiều dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Tọa độ của hạt là $x=11t$, $y=44t-1331t^3$ (cm, s). Loại tham số thời gian để tìm phương trình quỹ đạo, với x và y tính bằng cm.",
+        "options": [
+          "$y=4x+1x^3$",
+          "$y=44x-1331x^3$",
+          "$y=4x-1x^3$",
+          "$y=4x^2-1x^3$"
+        ],
+        "answer": 2,
+        "explanation": "Từ $t=x/11$, thay vào tọa độ y: $y=44(x/11)-1331(x/11)^3$. Rút gọn được $y=4x-1x^3$. Hệ số của $x^3$ là $1331/11^3=1$.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "01-55",
+        "number": 55,
+        "section": 2,
+        "prompt": "Vận tốc một vật dọc Ox là $v=6t^2-1$ (m/s), t tính bằng giây. Gia tốc trung bình từ $0$ s đến $4$ s bằng bao nhiêu?",
+        "options": [
+          "-24 m/s²",
+          "12 m/s²",
+          "48 m/s²",
+          "24 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "$\\bar a=[v(t_2)-v(t_1)]/(t_2-t_1)=6(4^2-0^2)/(4-0)=24$ m/s². Hằng số trong vận tốc triệt tiêu khi lấy hiệu.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -1034,6 +1514,646 @@
         "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=1,2\\cdot10\\cdot2,5=30$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "02-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Vật $40$ g gắn với lò xo $36$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $1,5$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "10 cm",
+          "2,5 cm",
+          "5 cm",
+          "7,5 cm"
+        ],
+        "answer": 2,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=1,5\\sqrt{0,04/36}=0,05$ m $=5$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Lò xo có k = $700$ N/m đang dãn $10$ cm, sau đó co về độ dãn $4$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "1,47 J",
+          "2,94 J",
+          "-2,94 J",
+          "5,88 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot700(0,1^2-0,04^2)=2,94$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=15x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $2$ m.",
+        "options": [
+          "-40 J",
+          "40 J",
+          "120 J",
+          "20 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=\\int_{0}^{2}15x^2\\,dx=\\frac{15}{3}(2^3-0^3)=40$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Một vật $0,12$ kg được thả từ nghỉ ở độ cao $15$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "36 J",
+          "9 J",
+          "4,5 J",
+          "18 J"
+        ],
+        "answer": 3,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,12\\cdot10\\cdot15=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Vật $90$ g gắn với lò xo $81$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $1,8$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "6 cm",
+          "12 cm",
+          "3 cm",
+          "9 cm"
+        ],
+        "answer": 0,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=1,8\\sqrt{0,09/81}=0,06$ m $=6$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Lò xo có k = $900$ N/m đang dãn $12$ cm, sau đó co về độ dãn $6$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "4,86 J",
+          "-4,86 J",
+          "9,72 J",
+          "2,43 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot900(0,12^2-0,06^2)=4,86$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=18x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $3$ m.",
+        "options": [
+          "-156 J",
+          "156 J",
+          "78 J",
+          "468 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=\\int_{1}^{3}18x^2\\,dx=\\frac{18}{3}(3^3-1^3)=156$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Một vật $0,18$ kg được thả từ nghỉ ở độ cao $10$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "9 J",
+          "18 J",
+          "4,5 J",
+          "36 J"
+        ],
+        "answer": 1,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,18\\cdot10\\cdot10=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Vật $160$ g gắn với lò xo $144$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,1$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "14 cm",
+          "3,5 cm",
+          "10,5 cm",
+          "7 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,1\\sqrt{0,16/144}=0,07$ m $=7$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Lò xo có k = $1100$ N/m đang dãn $8$ cm, sau đó co về độ dãn $2$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "1,65 J",
+          "3,3 J",
+          "6,6 J",
+          "-3,3 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot1100(0,08^2-0,02^2)=3,3$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=21x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $3$ m.",
+        "options": [
+          "567 J",
+          "189 J",
+          "94,5 J",
+          "-189 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=\\int_{0}^{3}21x^2\\,dx=\\frac{21}{3}(3^3-0^3)=189$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Một vật $0,22$ kg được thả từ nghỉ ở độ cao $8$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "8,8 J",
+          "4,4 J",
+          "35,2 J",
+          "17,6 J"
+        ],
+        "answer": 3,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,22\\cdot10\\cdot8=17,6$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Vật $250$ g gắn với lò xo $225$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,4$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "12 cm",
+          "4 cm",
+          "16 cm",
+          "8 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,4\\sqrt{0,25/225}=0,08$ m $=8$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Lò xo có k = $450$ N/m đang dãn $14$ cm, sau đó co về độ dãn $8$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "-2,97 J",
+          "5,94 J",
+          "1,49 J",
+          "2,97 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot450(0,14^2-0,08^2)=2,97$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=24x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $2$ m.",
+        "options": [
+          "28 J",
+          "-56 J",
+          "168 J",
+          "56 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=\\int_{1}^{2}24x^2\\,dx=\\frac{24}{3}(2^3-1^3)=56$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-55",
+        "number": 55,
+        "section": 2,
+        "prompt": "Một vật $0,28$ kg được thả từ nghỉ ở độ cao $7$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "9,8 J",
+          "39,2 J",
+          "19,6 J",
+          "4,9 J"
+        ],
+        "answer": 2,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,28\\cdot10\\cdot7=19,6$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-56",
+        "number": 56,
+        "section": 2,
+        "prompt": "Vật $360$ g gắn với lò xo $324$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $2,7$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "4,5 cm",
+          "9 cm",
+          "13,5 cm",
+          "18 cm"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=2,7\\sqrt{0,36/324}=0,09$ m $=9$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-57",
+        "number": 57,
+        "section": 2,
+        "prompt": "Lò xo có k = $650$ N/m đang dãn $16$ cm, sau đó co về độ dãn $10$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "10,14 J",
+          "-5,07 J",
+          "2,53 J",
+          "5,07 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot650(0,16^2-0,1^2)=5,07$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-58",
+        "number": 58,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=27x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $2$ m đến x = $4$ m.",
+        "options": [
+          "-504 J",
+          "504 J",
+          "1512 J",
+          "252 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=\\int_{2}^{4}27x^2\\,dx=\\frac{27}{3}(4^3-2^3)=504$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-59",
+        "number": 59,
+        "section": 2,
+        "prompt": "Một vật $0,32$ kg được thả từ nghỉ ở độ cao $6$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "19,2 J",
+          "4,8 J",
+          "38,4 J",
+          "9,6 J"
+        ],
+        "answer": 0,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,32\\cdot10\\cdot6=19,2$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-60",
+        "number": 60,
+        "section": 2,
+        "prompt": "Vật $490$ g gắn với lò xo $441$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "5 cm",
+          "20 cm",
+          "15 cm",
+          "10 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3\\sqrt{0,49/441}=0,1$ m $=10$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-61",
+        "number": 61,
+        "section": 2,
+        "prompt": "Lò xo có k = $750$ N/m đang dãn $18$ cm, sau đó co về độ dãn $12$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "6,75 J",
+          "-6,75 J",
+          "13,5 J",
+          "3,37 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot750(0,18^2-0,12^2)=6,75$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-62",
+        "number": 62,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=30x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $4$ m.",
+        "options": [
+          "1890 J",
+          "315 J",
+          "-630 J",
+          "630 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=\\int_{1}^{4}30x^2\\,dx=\\frac{30}{3}(4^3-1^3)=630$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-63",
+        "number": 63,
+        "section": 2,
+        "prompt": "Một vật $0,45$ kg được thả từ nghỉ ở độ cao $4$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "4,5 J",
+          "9 J",
+          "36 J",
+          "18 J"
+        ],
+        "answer": 3,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,45\\cdot10\\cdot4=18$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-64",
+        "number": 64,
+        "section": 2,
+        "prompt": "Vật $640$ g gắn với lò xo $576$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,3$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "5,5 cm",
+          "16,5 cm",
+          "22 cm",
+          "11 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,3\\sqrt{0,64/576}=0,11$ m $=11$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-65",
+        "number": 65,
+        "section": 2,
+        "prompt": "Lò xo có k = $850$ N/m đang dãn $20$ cm, sau đó co về độ dãn $14$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "4,34 J",
+          "-8,67 J",
+          "17,34 J",
+          "8,67 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot850(0,2^2-0,14^2)=8,67$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-66",
+        "number": 66,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=33x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $2$ m.",
+        "options": [
+          "88 J",
+          "-88 J",
+          "44 J",
+          "264 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=\\int_{0}^{2}33x^2\\,dx=\\frac{33}{3}(2^3-0^3)=88$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-67",
+        "number": 67,
+        "section": 2,
+        "prompt": "Một vật $0,55$ kg được thả từ nghỉ ở độ cao $3$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "16,5 J",
+          "33 J",
+          "4,12 J",
+          "8,25 J"
+        ],
+        "answer": 0,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,55\\cdot10\\cdot3=16,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-68",
+        "number": 68,
+        "section": 2,
+        "prompt": "Vật $810$ g gắn với lò xo $729$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,6$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "18 cm",
+          "24 cm",
+          "6 cm",
+          "12 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,6\\sqrt{0,81/729}=0,12$ m $=12$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-69",
+        "number": 69,
+        "section": 2,
+        "prompt": "Lò xo có k = $950$ N/m đang dãn $15$ cm, sau đó co về độ dãn $5$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "19 J",
+          "-9,5 J",
+          "4,75 J",
+          "9,5 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot950(0,15^2-0,05^2)=9,5$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-70",
+        "number": 70,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=36x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $2$ m đến x = $3$ m.",
+        "options": [
+          "114 J",
+          "228 J",
+          "684 J",
+          "-228 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=\\int_{2}^{3}36x^2\\,dx=\\frac{36}{3}(3^3-2^3)=228$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-71",
+        "number": 71,
+        "section": 2,
+        "prompt": "Một vật $0,65$ kg được thả từ nghỉ ở độ cao $2$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "13 J",
+          "26 J",
+          "3,25 J",
+          "6,5 J"
+        ],
+        "answer": 0,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,65\\cdot10\\cdot2=13$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-72",
+        "number": 72,
+        "section": 2,
+        "prompt": "Vật $1000$ g gắn với lò xo $900$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $3,9$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "19,5 cm",
+          "13 cm",
+          "26 cm",
+          "6,5 cm"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=3,9\\sqrt{1/900}=0,13$ m $=13$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-73",
+        "number": 73,
+        "section": 2,
+        "prompt": "Lò xo có k = $1250$ N/m đang dãn $12$ cm, sau đó co về độ dãn $4$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "8 J",
+          "-8 J",
+          "16 J",
+          "4 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot1250(0,12^2-0,04^2)=8$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-74",
+        "number": 74,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=39x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $1$ m đến x = $3$ m.",
+        "options": [
+          "169 J",
+          "1014 J",
+          "-338 J",
+          "338 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=\\int_{1}^{3}39x^2\\,dx=\\frac{39}{3}(3^3-1^3)=338$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-75",
+        "number": 75,
+        "section": 2,
+        "prompt": "Một vật $0,75$ kg được thả từ nghỉ ở độ cao $5$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "9,38 J",
+          "37,5 J",
+          "18,75 J",
+          "75 J"
+        ],
+        "answer": 1,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,75\\cdot10\\cdot5=37,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-76",
+        "number": 76,
+        "section": 2,
+        "prompt": "Vật $1210$ g gắn với lò xo $1089$ N/m trên mặt ngang không ma sát. Khi qua vị trí lò xo không biến dạng, vật có tốc độ $4,2$ m/s. Tính độ dãn cực đại của lò xo.",
+        "options": [
+          "21 cm",
+          "7 cm",
+          "28 cm",
+          "14 cm"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn cơ năng: $mv_0^2/2=kA^2/2$. Suy ra $A=4,2\\sqrt{1,21/1089}=0,14$ m $=14$ cm. Đây là khoảng cách cực đại đến vị trí cân bằng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-77",
+        "number": 77,
+        "section": 2,
+        "prompt": "Lò xo có k = $1500$ N/m đang dãn $10$ cm, sau đó co về độ dãn $6$ cm. Tính công của lực đàn hồi trong sự dịch chuyển này.",
+        "options": [
+          "4,8 J",
+          "9,6 J",
+          "-4,8 J",
+          "2,4 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=U_i-U_f=\\frac12\\cdot1500(0,1^2-0,06^2)=4,8$ J. Độ dãn được đổi sang mét trước khi bình phương; thế năng giảm nên công dương.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-78",
+        "number": 78,
+        "section": 2,
+        "prompt": "Lực tác dụng dọc Ox có biểu thức $F_x=42x^2$ (N), x đo bằng m. Tính công khi điểm đặt lực dịch chuyển từ x = $0$ m đến x = $4$ m.",
+        "options": [
+          "2688 J",
+          "-896 J",
+          "448 J",
+          "896 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=\\int_{0}^{4}42x^2\\,dx=\\frac{42}{3}(4^3-0^3)=896$ J. Công là tích phân theo vị trí vì lực không cố định.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "02-79",
+        "number": 79,
+        "section": 2,
+        "prompt": "Một vật $0,9$ kg được thả từ nghỉ ở độ cao $2,5$ m. Chọn mốc thế năng tại đất, bỏ qua sức cản, g = 10 m/s². Tính cơ năng khi vật đi qua độ cao bằng nửa độ cao thả.",
+        "options": [
+          "5,62 J",
+          "45 J",
+          "11,25 J",
+          "22,5 J"
+        ],
+        "answer": 3,
+        "explanation": "Ban đầu động năng bằng 0, nên $E=mgh=0,9\\cdot10\\cdot2,5=22,5$ J. Trong quá trình rơi, cơ năng bảo toàn. Khi qua h/2, tổng động năng và thế năng vẫn bằng giá trị này.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -1649,6 +2769,646 @@
         "explanation": "Đổi $\\omega_0=600\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/15$. Vậy $|\\tau|=0,3\\cdot(600\\cdot2\\pi/60)/15\\approx 1,26$ N·m.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "03-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $0,6$ kg·m² quay quanh trục cố định với tốc độ góc $18$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "97,2 J",
+          "194,4 J",
+          "48,6 J",
+          "10,8 J"
+        ],
+        "answer": 0,
+        "explanation": "$K_q=I\\omega^2/2=0,6\\cdot18^2/2=97,2$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $3$ kg, bán kính $0,2$ m có gia tốc góc $7$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "1,68 N·m",
+          "0,42 N·m",
+          "0,84 N·m",
+          "0,21 N·m"
+        ],
+        "answer": 1,
+        "explanation": "$I=3\\cdot0,2^2/2=0,06$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,42$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=18t-5$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=8$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=9t^2-5t-8$ rad",
+          "$\\theta=18t^2-5t+8$ rad",
+          "$\\theta=9t^2-5t+8$ rad",
+          "$\\theta=9t^2+5t+8$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(18u-5)\\,du=8+9t^2-5t$. Vì vậy $\\theta=9t^2-5t+8$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Bánh đà có I = $1$ kg·m² đang quay $360$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $5$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "30,16 N·m",
+          "15,08 N·m",
+          "3,77 N·m",
+          "7,54 N·m"
+        ],
+        "answer": 3,
+        "explanation": "Đổi $\\omega_0=360\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/5$. Vậy $|\\tau|=1\\cdot(360\\cdot2\\pi/60)/5\\approx 7,54$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $1,8$ kg·m² quay quanh trục cố định với tốc độ góc $14$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "25,2 J",
+          "352,8 J",
+          "88,2 J",
+          "176,4 J"
+        ],
+        "answer": 3,
+        "explanation": "$K_q=I\\omega^2/2=1,8\\cdot14^2/2=176,4$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $4$ kg, bán kính $0,3$ m có gia tốc góc $9$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "6,48 N·m",
+          "1,62 N·m",
+          "3,24 N·m",
+          "0,81 N·m"
+        ],
+        "answer": 1,
+        "explanation": "$I=4\\cdot0,3^2/2=0,18$ kg·m². Mômen hợp lực $\\tau=I\\alpha=1,62$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=20t-8$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=3$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=20t^2-8t+3$ rad",
+          "$\\theta=10t^2+8t+3$ rad",
+          "$\\theta=10t^2-8t-3$ rad",
+          "$\\theta=10t^2-8t+3$ rad"
+        ],
+        "answer": 3,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(20u-8)\\,du=3+10t^2-8t$. Vì vậy $\\theta=10t^2-8t+3$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Bánh đà có I = $0,4$ kg·m² đang quay $450$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $9$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "4,19 N·m",
+          "2,09 N·m",
+          "8,38 N·m",
+          "1,05 N·m"
+        ],
+        "answer": 1,
+        "explanation": "Đổi $\\omega_0=450\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/9$. Vậy $|\\tau|=0,4\\cdot(450\\cdot2\\pi/60)/9\\approx 2,09$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $0,9$ kg·m² quay quanh trục cố định với tốc độ góc $24$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "129,6 J",
+          "259,2 J",
+          "21,6 J",
+          "518,4 J"
+        ],
+        "answer": 1,
+        "explanation": "$K_q=I\\omega^2/2=0,9\\cdot24^2/2=259,2$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $5$ kg, bán kính $0,4$ m có gia tốc góc $11$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "8,8 N·m",
+          "17,6 N·m",
+          "4,4 N·m",
+          "2,2 N·m"
+        ],
+        "answer": 2,
+        "explanation": "$I=5\\cdot0,4^2/2=0,4$ kg·m². Mômen hợp lực $\\tau=I\\alpha=4,4$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=22t-9$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=7$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=11t^2-9t+7$ rad",
+          "$\\theta=11t^2-9t-7$ rad",
+          "$\\theta=11t^2+9t+7$ rad",
+          "$\\theta=22t^2-9t+7$ rad"
+        ],
+        "answer": 0,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(22u-9)\\,du=7+11t^2-9t$. Vì vậy $\\theta=11t^2-9t+7$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Bánh đà có I = $0,9$ kg·m² đang quay $480$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $10$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "9,05 N·m",
+          "18,1 N·m",
+          "4,52 N·m",
+          "2,26 N·m"
+        ],
+        "answer": 2,
+        "explanation": "Đổi $\\omega_0=480\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/10$. Vậy $|\\tau|=0,9\\cdot(480\\cdot2\\pi/60)/10\\approx 4,52$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $2,2$ kg·m² quay quanh trục cố định với tốc độ góc $10$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "220 J",
+          "55 J",
+          "110 J",
+          "22 J"
+        ],
+        "answer": 2,
+        "explanation": "$K_q=I\\omega^2/2=2,2\\cdot10^2/2=110$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $2$ kg, bán kính $0,5$ m có gia tốc góc $13$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "13 N·m",
+          "3,25 N·m",
+          "6,5 N·m",
+          "1,62 N·m"
+        ],
+        "answer": 1,
+        "explanation": "$I=2\\cdot0,5^2/2=0,25$ kg·m². Mômen hợp lực $\\tau=I\\alpha=3,25$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=24t-4$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=10$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=12t^2-4t+10$ rad",
+          "$\\theta=12t^2-4t-10$ rad",
+          "$\\theta=12t^2+4t+10$ rad",
+          "$\\theta=24t^2-4t+10$ rad"
+        ],
+        "answer": 0,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(24u-4)\\,du=10+12t^2-4t$. Vì vậy $\\theta=12t^2-4t+10$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Bánh đà có I = $1,5$ kg·m² đang quay $240$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $12$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "6,28 N·m",
+          "3,14 N·m",
+          "12,57 N·m",
+          "1,57 N·m"
+        ],
+        "answer": 1,
+        "explanation": "Đổi $\\omega_0=240\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/12$. Vậy $|\\tau|=1,5\\cdot(240\\cdot2\\pi/60)/12\\approx 3,14$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-55",
+        "number": 55,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $3,2$ kg·m² quay quanh trục cố định với tốc độ góc $12$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "460,8 J",
+          "230,4 J",
+          "115,2 J",
+          "38,4 J"
+        ],
+        "answer": 1,
+        "explanation": "$K_q=I\\omega^2/2=3,2\\cdot12^2/2=230,4$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-56",
+        "number": 56,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $3$ kg, bán kính $0,6$ m có gia tốc góc $3$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "0,81 N·m",
+          "6,48 N·m",
+          "3,24 N·m",
+          "1,62 N·m"
+        ],
+        "answer": 3,
+        "explanation": "$I=3\\cdot0,6^2/2=0,54$ kg·m². Mômen hợp lực $\\tau=I\\alpha=1,62$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-57",
+        "number": 57,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=26t-6$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=12$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=13t^2-6t-12$ rad",
+          "$\\theta=26t^2-6t+12$ rad",
+          "$\\theta=13t^2-6t+12$ rad",
+          "$\\theta=13t^2+6t+12$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(26u-6)\\,du=12+13t^2-6t$. Vì vậy $\\theta=13t^2-6t+12$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-58",
+        "number": 58,
+        "section": 2,
+        "prompt": "Bánh đà có I = $0,7$ kg·m² đang quay $300$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $15$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "1,47 N·m",
+          "2,93 N·m",
+          "0,73 N·m",
+          "5,86 N·m"
+        ],
+        "answer": 0,
+        "explanation": "Đổi $\\omega_0=300\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/15$. Vậy $|\\tau|=0,7\\cdot(300\\cdot2\\pi/60)/15\\approx 1,47$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-59",
+        "number": 59,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $0,75$ kg·m² quay quanh trục cố định với tốc độ góc $32$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "384 J",
+          "768 J",
+          "192 J",
+          "24 J"
+        ],
+        "answer": 0,
+        "explanation": "$K_q=I\\omega^2/2=0,75\\cdot32^2/2=384$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-60",
+        "number": 60,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $8$ kg, bán kính $0,1$ m có gia tốc góc $15$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "2,4 N·m",
+          "0,6 N·m",
+          "0,3 N·m",
+          "1,2 N·m"
+        ],
+        "answer": 1,
+        "explanation": "$I=8\\cdot0,1^2/2=0,04$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,6$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-61",
+        "number": 61,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=28t-11$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=2$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=28t^2-11t+2$ rad",
+          "$\\theta=14t^2+11t+2$ rad",
+          "$\\theta=14t^2-11t-2$ rad",
+          "$\\theta=14t^2-11t+2$ rad"
+        ],
+        "answer": 3,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(28u-11)\\,du=2+14t^2-11t$. Vì vậy $\\theta=14t^2-11t+2$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-62",
+        "number": 62,
+        "section": 2,
+        "prompt": "Bánh đà có I = $2$ kg·m² đang quay $180$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $6$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "25,13 N·m",
+          "12,57 N·m",
+          "3,14 N·m",
+          "6,28 N·m"
+        ],
+        "answer": 3,
+        "explanation": "Đổi $\\omega_0=180\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/6$. Vậy $|\\tau|=2\\cdot(180\\cdot2\\pi/60)/6\\approx 6,28$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-63",
+        "number": 63,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $1,6$ kg·m² quay quanh trục cố định với tốc độ góc $22$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "774,4 J",
+          "193,6 J",
+          "387,2 J",
+          "35,2 J"
+        ],
+        "answer": 2,
+        "explanation": "$K_q=I\\omega^2/2=1,6\\cdot22^2/2=387,2$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-64",
+        "number": 64,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $6$ kg, bán kính $0,2$ m có gia tốc góc $8$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "0,96 N·m",
+          "0,48 N·m",
+          "3,84 N·m",
+          "1,92 N·m"
+        ],
+        "answer": 0,
+        "explanation": "$I=6\\cdot0,2^2/2=0,12$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,96$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-65",
+        "number": 65,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=30t-7$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=11$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=30t^2-7t+11$ rad",
+          "$\\theta=15t^2+7t+11$ rad",
+          "$\\theta=15t^2-7t+11$ rad",
+          "$\\theta=15t^2-7t-11$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(30u-7)\\,du=11+15t^2-7t$. Vì vậy $\\theta=15t^2-7t+11$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-66",
+        "number": 66,
+        "section": 2,
+        "prompt": "Bánh đà có I = $0,25$ kg·m² đang quay $720$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $8$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "2,36 N·m",
+          "9,42 N·m",
+          "4,71 N·m",
+          "1,18 N·m"
+        ],
+        "answer": 0,
+        "explanation": "Đổi $\\omega_0=720\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/8$. Vậy $|\\tau|=0,25\\cdot(720\\cdot2\\pi/60)/8\\approx 2,36$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-67",
+        "number": 67,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $2,8$ kg·m² quay quanh trục cố định với tốc độ góc $15$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "315 J",
+          "630 J",
+          "157,5 J",
+          "42 J"
+        ],
+        "answer": 0,
+        "explanation": "$K_q=I\\omega^2/2=2,8\\cdot15^2/2=315$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-68",
+        "number": 68,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $8$ kg, bán kính $0,3$ m có gia tốc góc $5$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "1,8 N·m",
+          "3,6 N·m",
+          "0,9 N·m",
+          "7,2 N·m"
+        ],
+        "answer": 0,
+        "explanation": "$I=8\\cdot0,3^2/2=0,36$ kg·m². Mômen hợp lực $\\tau=I\\alpha=1,8$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-69",
+        "number": 69,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=32t-13$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=4$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=16t^2+13t+4$ rad",
+          "$\\theta=32t^2-13t+4$ rad",
+          "$\\theta=16t^2-13t+4$ rad",
+          "$\\theta=16t^2-13t-4$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(32u-13)\\,du=4+16t^2-13t$. Vì vậy $\\theta=16t^2-13t+4$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-70",
+        "number": 70,
+        "section": 2,
+        "prompt": "Bánh đà có I = $0,8$ kg·m² đang quay $600$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $20$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "2,51 N·m",
+          "5,03 N·m",
+          "1,26 N·m",
+          "10,05 N·m"
+        ],
+        "answer": 0,
+        "explanation": "Đổi $\\omega_0=600\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/20$. Vậy $|\\tau|=0,8\\cdot(600\\cdot2\\pi/60)/20\\approx 2,51$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-71",
+        "number": 71,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $0,45$ kg·m² quay quanh trục cố định với tốc độ góc $36$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "145,8 J",
+          "291,6 J",
+          "583,2 J",
+          "16,2 J"
+        ],
+        "answer": 1,
+        "explanation": "$K_q=I\\omega^2/2=0,45\\cdot36^2/2=291,6$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-72",
+        "number": 72,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $10$ kg, bán kính $0,4$ m có gia tốc góc $4$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "12,8 N·m",
+          "6,4 N·m",
+          "1,6 N·m",
+          "3,2 N·m"
+        ],
+        "answer": 3,
+        "explanation": "$I=10\\cdot0,4^2/2=0,8$ kg·m². Mômen hợp lực $\\tau=I\\alpha=3,2$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-73",
+        "number": 73,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=34t-10$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=15$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=17t^2-10t-15$ rad",
+          "$\\theta=17t^2+10t+15$ rad",
+          "$\\theta=17t^2-10t+15$ rad",
+          "$\\theta=34t^2-10t+15$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(34u-10)\\,du=15+17t^2-10t$. Vì vậy $\\theta=17t^2-10t+15$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-74",
+        "number": 74,
+        "section": 2,
+        "prompt": "Bánh đà có I = $1,6$ kg·m² đang quay $150$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $16$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "3,14 N·m",
+          "0,79 N·m",
+          "1,57 N·m",
+          "6,28 N·m"
+        ],
+        "answer": 2,
+        "explanation": "Đổi $\\omega_0=150\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/16$. Vậy $|\\tau|=1,6\\cdot(150\\cdot2\\pi/60)/16\\approx 1,57$ N·m.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-75",
+        "number": 75,
+        "section": 2,
+        "prompt": "Bánh đà có mômen quán tính $3,5$ kg·m² quay quanh trục cố định với tốc độ góc $8$ rad/s. Tính động năng quay của bánh đà.",
+        "options": [
+          "224 J",
+          "112 J",
+          "56 J",
+          "28 J"
+        ],
+        "answer": 1,
+        "explanation": "$K_q=I\\omega^2/2=3,5\\cdot8^2/2=112$ J. Phải bình phương tốc độ góc và có hệ số 1/2.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-76",
+        "number": 76,
+        "section": 2,
+        "prompt": "Đĩa đặc đồng chất khối lượng $4$ kg, bán kính $0,5$ m có gia tốc góc $6$ rad/s² quanh trục đối xứng cố định. Cho $I=MR^2/2$. Tính độ lớn mômen hợp lực.",
+        "options": [
+          "12 N·m",
+          "3 N·m",
+          "6 N·m",
+          "1,5 N·m"
+        ],
+        "answer": 1,
+        "explanation": "$I=4\\cdot0,5^2/2=0,5$ kg·m². Mômen hợp lực $\\tau=I\\alpha=3$ N·m. Chỉ dùng mômen quán tính đối với đúng trục đã cho.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-77",
+        "number": 77,
+        "section": 2,
+        "prompt": "Con quay có $\\omega_z=36t-12$ (rad/s), với t tính bằng giây. Biết $\\theta(0)=9$ rad. Tìm tọa độ góc theo thời gian.",
+        "options": [
+          "$\\theta=18t^2-12t-9$ rad",
+          "$\\theta=36t^2-12t+9$ rad",
+          "$\\theta=18t^2-12t+9$ rad",
+          "$\\theta=18t^2+12t+9$ rad"
+        ],
+        "answer": 2,
+        "explanation": "$\\theta(t)=\\theta(0)+\\int_0^t(36u-12)\\,du=9+18t^2-12t$. Vì vậy $\\theta=18t^2-12t+9$ rad. Đạo hàm lại cho đúng vận tốc góc và giá trị tại t = 0 khớp điều kiện đầu.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "03-78",
+        "number": 78,
+        "section": 2,
+        "prompt": "Bánh đà có I = $1,1$ kg·m² đang quay $540$ vòng/phút. Mômen cản không đổi làm bánh đà dừng sau $18$ s. Tính độ lớn mômen cản.",
+        "options": [
+          "13,82 N·m",
+          "1,73 N·m",
+          "6,91 N·m",
+          "3,46 N·m"
+        ],
+        "answer": 3,
+        "explanation": "Đổi $\\omega_0=540\\cdot2\\pi/60$ rad/s. Vì hãm đều, $|\\alpha|=\\omega_0/18$. Vậy $|\\tau|=1,1\\cdot(540\\cdot2\\pi/60)/18\\approx 3,46$ N·m.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -2038,6 +3798,486 @@
         ],
         "answer": 1,
         "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=300\\cdot160\\cdot15/(80\\cdot20)=450$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-25",
+        "number": 25,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $310$ K, $10$ lít tới thể tích $15$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "310 K",
+          "263,59 K",
+          "206,67 K",
+          "465 K"
+        ],
+        "answer": 1,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=310(10/15)^{0.4}\\approx 263,59$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-26",
+        "number": 26,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $800$ cm³ xuống $200$ cm³. Áp suất ban đầu $140$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "35 kPa",
+          "560 kPa",
+          "140 kPa",
+          "1120 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=140\\cdot800/200=560$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-27",
+        "number": 27,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $310$ K, p = $100$ kPa, V = $12$ lít. Trạng thái sau: p = $150$ kPa, V = $16$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "310 K",
+          "1240 K",
+          "620 K",
+          "930 K"
+        ],
+        "answer": 2,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=310\\cdot150\\cdot16/(100\\cdot12)=620$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-28",
+        "number": 28,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $340$ K, $8$ lít tới thể tích $20$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "340 K",
+          "850 K",
+          "136 K",
+          "235,67 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=340(8/20)^{0.4}\\approx 235,67$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-29",
+        "number": 29,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $600$ cm³ xuống $300$ cm³. Áp suất ban đầu $170$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "170 kPa",
+          "340 kPa",
+          "680 kPa",
+          "85 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=170\\cdot600/300=340$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-30",
+        "number": 30,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $330$ K, p = $110$ kPa, V = $10$ lít. Trạng thái sau: p = $220$ kPa, V = $8$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "528 K",
+          "792 K",
+          "264 K",
+          "1056 K"
+        ],
+        "answer": 0,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=330\\cdot220\\cdot8/(110\\cdot10)=528$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-31",
+        "number": 31,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $370$ K, $12$ lít tới thể tích $30$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "148 K",
+          "925 K",
+          "370 K",
+          "256,46 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=370(12/30)^{0.4}\\approx 256,46$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-32",
+        "number": 32,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $900$ cm³ xuống $150$ cm³. Áp suất ban đầu $190$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "190 kPa",
+          "1140 kPa",
+          "2280 kPa",
+          "31,67 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=190\\cdot900/150=1140$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-33",
+        "number": 33,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $350$ K, p = $140$ kPa, V = $15$ lít. Trạng thái sau: p = $210$ kPa, V = $12$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "630 K",
+          "210 K",
+          "840 K",
+          "420 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=350\\cdot210\\cdot12/(140\\cdot15)=420$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-34",
+        "number": 34,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $380$ K, $15$ lít tới thể tích $20$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "338,69 K",
+          "285 K",
+          "506,67 K",
+          "380 K"
+        ],
+        "answer": 0,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=380(15/20)^{0.4}\\approx 338,69$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-35",
+        "number": 35,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $700$ cm³ xuống $350$ cm³. Áp suất ban đầu $210$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "105 kPa",
+          "420 kPa",
+          "840 kPa",
+          "210 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=210\\cdot700/350=420$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-36",
+        "number": 36,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $370$ K, p = $160$ kPa, V = $8$ lít. Trạng thái sau: p = $200$ kPa, V = $16$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "1387,5 K",
+          "1850 K",
+          "462,5 K",
+          "925 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=370\\cdot200\\cdot16/(160\\cdot8)=925$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-37",
+        "number": 37,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $410$ K, $9$ lít tới thể tích $18$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "205 K",
+          "410 K",
+          "820 K",
+          "310,72 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=410(9/18)^{0.4}\\approx 310,72$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-38",
+        "number": 38,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $1000$ cm³ xuống $250$ cm³. Áp suất ban đầu $230$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "920 kPa",
+          "1840 kPa",
+          "230 kPa",
+          "57,5 kPa"
+        ],
+        "answer": 0,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=230\\cdot1000/250=920$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $390$ K, p = $180$ kPa, V = $20$ lít. Trạng thái sau: p = $120$ kPa, V = $30$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "585 K",
+          "780 K",
+          "195 K",
+          "390 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=390\\cdot120\\cdot30/(180\\cdot20)=390$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $420$ K, $14$ lít tới thể tích $28$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "840 K",
+          "210 K",
+          "420 K",
+          "318,3 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=420(14/28)^{0.4}\\approx 318,3$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $1200$ cm³ xuống $400$ cm³. Áp suất ban đầu $260$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "1560 kPa",
+          "260 kPa",
+          "86,67 kPa",
+          "780 kPa"
+        ],
+        "answer": 3,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=260\\cdot1200/400=780$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $410$ K, p = $200$ kPa, V = $18$ lít. Trạng thái sau: p = $250$ kPa, V = $12$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "683,33 K",
+          "512,5 K",
+          "341,67 K",
+          "170,83 K"
+        ],
+        "answer": 2,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=410\\cdot250\\cdot12/(200\\cdot18)=341,67$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $440$ K, $16$ lít tới thể tích $24$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "374,12 K",
+          "440 K",
+          "660 K",
+          "293,33 K"
+        ],
+        "answer": 0,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=440(16/24)^{0.4}\\approx 374,12$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $450$ cm³ xuống $150$ cm³. Áp suất ban đầu $280$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "840 kPa",
+          "93,33 kPa",
+          "1680 kPa",
+          "280 kPa"
+        ],
+        "answer": 0,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=280\\cdot450/150=840$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $430$ K, p = $150$ kPa, V = $14$ lít. Trạng thái sau: p = $300$ kPa, V = $10$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "1228,57 K",
+          "307,14 K",
+          "614,29 K",
+          "921,43 K"
+        ],
+        "answer": 2,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=430\\cdot300\\cdot10/(150\\cdot14)=614,29$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $460$ K, $20$ lít tới thể tích $30$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "460 K",
+          "690 K",
+          "306,67 K",
+          "391,13 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=460(20/30)^{0.4}\\approx 391,13$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $750$ cm³ xuống $300$ cm³. Áp suất ban đầu $320$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "320 kPa",
+          "1600 kPa",
+          "128 kPa",
+          "800 kPa"
+        ],
+        "answer": 3,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=320\\cdot750/300=800$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $450$ K, p = $120$ kPa, V = $25$ lít. Trạng thái sau: p = $180$ kPa, V = $20$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "810 K",
+          "540 K",
+          "270 K",
+          "1080 K"
+        ],
+        "answer": 1,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=450\\cdot180\\cdot20/(120\\cdot25)=540$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $480$ K, $18$ lít tới thể tích $36$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "363,77 K",
+          "480 K",
+          "960 K",
+          "240 K"
+        ],
+        "answer": 0,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=480(18/36)^{0.4}\\approx 363,77$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $600$ cm³ xuống $100$ cm³. Áp suất ban đầu $350$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "350 kPa",
+          "2100 kPa",
+          "58,33 kPa",
+          "4200 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=350\\cdot600/100=2100$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $470$ K, p = $240$ kPa, V = $10$ lít. Trạng thái sau: p = $160$ kPa, V = $18$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "846 K",
+          "1128 K",
+          "282 K",
+          "564 K"
+        ],
+        "answer": 3,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=470\\cdot160\\cdot18/(240\\cdot10)=564$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $500$ K, $25$ lít tới thể tích $40$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.",
+        "options": [
+          "312,5 K",
+          "414,31 K",
+          "500 K",
+          "800 K"
+        ],
+        "answer": 1,
+        "explanation": "$T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$. Vì vậy $T_2=500(25/40)^{0.4}\\approx 414,31$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $1400$ cm³ xuống $350$ cm³. Áp suất ban đầu $400$ kPa. Tính áp suất sau khi nén.",
+        "options": [
+          "100 kPa",
+          "1600 kPa",
+          "400 kPa",
+          "3200 kPa"
+        ],
+        "answer": 1,
+        "explanation": "Áp dụng $p_1V_1=p_2V_2$: $p_2=400\\cdot1400/350=1600$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "04-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $490$ K, p = $210$ kPa, V = $16$ lít. Trạng thái sau: p = $280$ kPa, V = $12$ lít. Tìm nhiệt độ sau.",
+        "options": [
+          "490 K",
+          "735 K",
+          "980 K",
+          "245 K"
+        ],
+        "answer": 0,
+        "explanation": "$T_2=T_1p_2V_2/(p_1V_1)=490\\cdot280\\cdot12/(210\\cdot16)=490$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.",
         "context": "",
         "related": []
       }
@@ -2607,6 +4847,646 @@
         "explanation": "$Q=mc\\Delta T=2\\cdot4200\\cdot(60-20)=336000$ J $=336$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "05-36",
+        "number": 36,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1050$ K, nguồn lạnh $315$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "30 %",
+          "23,08 %",
+          "70 %",
+          "35 %"
+        ],
+        "answer": 2,
+        "explanation": "$\\eta=1-T_l/T_n=1-315/1050=0,7$, tức $70\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-37",
+        "number": 37,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $180$ kPa từ $50$ lít xuống $30$ lít. Nội năng thay đổi ΔU = $-1200$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-2400 J",
+          "4800 J",
+          "-4800 J",
+          "-9600 J"
+        ],
+        "answer": 2,
+        "explanation": "$A=p(V_f-V_i)=180(30-50)=-3600$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-4800$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-38",
+        "number": 38,
+        "section": 2,
+        "prompt": "Bình cứng chứa $1$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $260$ K lên $320$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "1496,7 J",
+          "748,35 J",
+          "1247,25 J",
+          "498,9 J"
+        ],
+        "answer": 1,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=1\\cdot1.5\\cdot8.315\\cdot(320-260)=748,35$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Đun $0,4$ kg nước từ $15$ °C lên $55$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "33,6 kJ",
+          "67200 kJ",
+          "134,4 kJ",
+          "67,2 kJ"
+        ],
+        "answer": 3,
+        "explanation": "$Q=mc\\Delta T=0,4\\cdot4200\\cdot(55-15)=67200$ J $=67,2$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1100$ K, nguồn lạnh $275$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "75 %",
+          "25 %",
+          "37,5 %",
+          "20 %"
+        ],
+        "answer": 0,
+        "explanation": "$\\eta=1-T_l/T_n=1-275/1100=0,75$, tức $75\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $220$ kPa từ $40$ lít xuống $25$ lít. Nội năng thay đổi ΔU = $-1800$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-5100 J",
+          "-2550 J",
+          "-10200 J",
+          "5100 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=p(V_f-V_i)=220(25-40)=-3300$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-5100$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Bình cứng chứa $2$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $290$ K lên $370$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "1330,4 J",
+          "3326 J",
+          "3991,2 J",
+          "1995,6 J"
+        ],
+        "answer": 3,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2\\cdot1.5\\cdot8.315\\cdot(370-290)=1995,6$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Đun $0,7$ kg nước từ $20$ °C lên $50$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "88200 kJ",
+          "44,1 kJ",
+          "88,2 kJ",
+          "176,4 kJ"
+        ],
+        "answer": 2,
+        "explanation": "$Q=mc\\Delta T=0,7\\cdot4200\\cdot(50-20)=88200$ J $=88,2$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1300$ K, nguồn lạnh $520$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "40 %",
+          "30 %",
+          "60 %",
+          "28,57 %"
+        ],
+        "answer": 2,
+        "explanation": "$\\eta=1-T_l/T_n=1-520/1300=0,6$, tức $60\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $280$ kPa từ $30$ lít xuống $20$ lít. Nội năng thay đổi ΔU = $-2200$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-2500 J",
+          "5000 J",
+          "-10000 J",
+          "-5000 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=p(V_f-V_i)=280(20-30)=-2800$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-5000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Bình cứng chứa $3$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $310$ K lên $430$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "7483,5 J",
+          "8980,2 J",
+          "2993,4 J",
+          "4490,1 J"
+        ],
+        "answer": 3,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=3\\cdot1.5\\cdot8.315\\cdot(430-310)=4490,1$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Đun $0,9$ kg nước từ $25$ °C lên $65$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "75,6 kJ",
+          "302,4 kJ",
+          "151200 kJ",
+          "151,2 kJ"
+        ],
+        "answer": 3,
+        "explanation": "$Q=mc\\Delta T=0,9\\cdot4200\\cdot(65-25)=151200$ J $=151,2$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1400$ K, nguồn lạnh $490$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "32,5 %",
+          "35 %",
+          "65 %",
+          "25,93 %"
+        ],
+        "answer": 2,
+        "explanation": "$\\eta=1-T_l/T_n=1-490/1400=0,65$, tức $65\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $160$ kPa từ $60$ lít xuống $35$ lít. Nội năng thay đổi ΔU = $-1600$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-5600 J",
+          "5600 J",
+          "-11200 J",
+          "-2800 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=p(V_f-V_i)=160(35-60)=-4000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-5600$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Bình cứng chứa $4$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $330$ K lên $470$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "4656,4 J",
+          "13969,2 J",
+          "11641 J",
+          "6984,6 J"
+        ],
+        "answer": 3,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=4\\cdot1.5\\cdot8.315\\cdot(470-330)=6984,6$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Đun $1,1$ kg nước từ $30$ °C lên $65$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "161,7 kJ",
+          "80,85 kJ",
+          "323,4 kJ",
+          "161700 kJ"
+        ],
+        "answer": 0,
+        "explanation": "$Q=mc\\Delta T=1,1\\cdot4200\\cdot(65-30)=161700$ J $=161,7$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1600$ K, nguồn lạnh $720$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "31,03 %",
+          "27,5 %",
+          "45 %",
+          "55 %"
+        ],
+        "answer": 3,
+        "explanation": "$\\eta=1-T_l/T_n=1-720/1600=0,55$, tức $55\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $240$ kPa từ $45$ lít xuống $25$ lít. Nội năng thay đổi ΔU = $-1400$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-3100 J",
+          "-12400 J",
+          "-6200 J",
+          "6200 J"
+        ],
+        "answer": 2,
+        "explanation": "$A=p(V_f-V_i)=240(25-45)=-4800$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-6200$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Bình cứng chứa $5$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $350$ K lên $510$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "9978 J",
+          "6652 J",
+          "19956 J",
+          "16630 J"
+        ],
+        "answer": 0,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=5\\cdot1.5\\cdot8.315\\cdot(510-350)=9978$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-55",
+        "number": 55,
+        "section": 2,
+        "prompt": "Đun $1,3$ kg nước từ $10$ °C lên $50$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "218400 kJ",
+          "218,4 kJ",
+          "436,8 kJ",
+          "109,2 kJ"
+        ],
+        "answer": 1,
+        "explanation": "$Q=mc\\Delta T=1,3\\cdot4200\\cdot(50-10)=218400$ J $=218,4$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-56",
+        "number": 56,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1500$ K, nguồn lạnh $300$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "80 %",
+          "20 %",
+          "16,67 %",
+          "40 %"
+        ],
+        "answer": 0,
+        "explanation": "$\\eta=1-T_l/T_n=1-300/1500=0,8$, tức $80\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-57",
+        "number": 57,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $320$ kPa từ $25$ lít xuống $10$ lít. Nội năng thay đổi ΔU = $-2000$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-6800 J",
+          "6800 J",
+          "-13600 J",
+          "-3400 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=p(V_f-V_i)=320(10-25)=-4800$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-6800$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-58",
+        "number": 58,
+        "section": 2,
+        "prompt": "Bình cứng chứa $6$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $280$ K lên $460$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "26940,6 J",
+          "13470,3 J",
+          "22450,5 J",
+          "8980,2 J"
+        ],
+        "answer": 1,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=6\\cdot1.5\\cdot8.315\\cdot(460-280)=13470,3$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-59",
+        "number": 59,
+        "section": 2,
+        "prompt": "Đun $1,4$ kg nước từ $15$ °C lên $60$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "264600 kJ",
+          "132,3 kJ",
+          "264,6 kJ",
+          "529,2 kJ"
+        ],
+        "answer": 2,
+        "explanation": "$Q=mc\\Delta T=1,4\\cdot4200\\cdot(60-15)=264600$ J $=264,6$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-60",
+        "number": 60,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1800$ K, nguồn lạnh $270$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "42,5 %",
+          "85 %",
+          "15 %",
+          "13,04 %"
+        ],
+        "answer": 1,
+        "explanation": "$\\eta=1-T_l/T_n=1-270/1800=0,85$, tức $85\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-61",
+        "number": 61,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $140$ kPa từ $70$ lít xuống $40$ lít. Nội năng thay đổi ΔU = $-2800$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-3500 J",
+          "-14000 J",
+          "-7000 J",
+          "7000 J"
+        ],
+        "answer": 2,
+        "explanation": "$A=p(V_f-V_i)=140(40-70)=-4200$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-7000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-62",
+        "number": 62,
+        "section": 2,
+        "prompt": "Bình cứng chứa $7$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $300$ K lên $500$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "11641 J",
+          "34923 J",
+          "17461,5 J",
+          "29102,5 J"
+        ],
+        "answer": 2,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=7\\cdot1.5\\cdot8.315\\cdot(500-300)=17461,5$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-63",
+        "number": 63,
+        "section": 2,
+        "prompt": "Đun $1,6$ kg nước từ $20$ °C lên $70$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "336 kJ",
+          "168 kJ",
+          "672 kJ",
+          "336000 kJ"
+        ],
+        "answer": 0,
+        "explanation": "$Q=mc\\Delta T=1,6\\cdot4200\\cdot(70-20)=336000$ J $=336$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-64",
+        "number": 64,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1200$ K, nguồn lạnh $660$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "55 %",
+          "45 %",
+          "22,5 %",
+          "35,48 %"
+        ],
+        "answer": 1,
+        "explanation": "$\\eta=1-T_l/T_n=1-660/1200=0,45$, tức $45\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-65",
+        "number": 65,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $260$ kPa từ $50$ lít xuống $30$ lít. Nội năng thay đổi ΔU = $-1800$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-7000 J",
+          "-14000 J",
+          "-3500 J",
+          "7000 J"
+        ],
+        "answer": 0,
+        "explanation": "$A=p(V_f-V_i)=260(30-50)=-5200$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-7000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-66",
+        "number": 66,
+        "section": 2,
+        "prompt": "Bình cứng chứa $8$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $320$ K lên $420$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "19956 J",
+          "16630 J",
+          "9978 J",
+          "6652 J"
+        ],
+        "answer": 2,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=8\\cdot1.5\\cdot8.315\\cdot(420-320)=9978$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-67",
+        "number": 67,
+        "section": 2,
+        "prompt": "Đun $1,8$ kg nước từ $25$ °C lên $80$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "415800 kJ",
+          "415,8 kJ",
+          "207,9 kJ",
+          "831,6 kJ"
+        ],
+        "answer": 1,
+        "explanation": "$Q=mc\\Delta T=1,8\\cdot4200\\cdot(80-25)=415800$ J $=415,8$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-68",
+        "number": 68,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $1700$ K, nguồn lạnh $1020$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "37,5 %",
+          "60 %",
+          "40 %",
+          "20 %"
+        ],
+        "answer": 2,
+        "explanation": "$\\eta=1-T_l/T_n=1-1020/1700=0,4$, tức $40\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-69",
+        "number": 69,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $200$ kPa từ $80$ lít xuống $45$ lít. Nội năng thay đổi ΔU = $-3000$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "10000 J",
+          "-20000 J",
+          "-5000 J",
+          "-10000 J"
+        ],
+        "answer": 3,
+        "explanation": "$A=p(V_f-V_i)=200(45-80)=-7000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-10000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-70",
+        "number": 70,
+        "section": 2,
+        "prompt": "Bình cứng chứa $9$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $340$ K lên $580$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "44901 J",
+          "53881,2 J",
+          "26940,6 J",
+          "17960,4 J"
+        ],
+        "answer": 2,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=9\\cdot1.5\\cdot8.315\\cdot(580-340)=26940,6$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-71",
+        "number": 71,
+        "section": 2,
+        "prompt": "Đun $2,2$ kg nước từ $30$ °C lên $90$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "554,4 kJ",
+          "554400 kJ",
+          "277,2 kJ",
+          "1108,8 kJ"
+        ],
+        "answer": 0,
+        "explanation": "$Q=mc\\Delta T=2,2\\cdot4200\\cdot(90-30)=554400$ J $=554,4$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-72",
+        "number": 72,
+        "section": 2,
+        "prompt": "Máy nhiệt Carnot có nguồn nóng $2000$ K, nguồn lạnh $1300$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.",
+        "options": [
+          "39,39 %",
+          "35 %",
+          "65 %",
+          "17,5 %"
+        ],
+        "answer": 1,
+        "explanation": "$\\eta=1-T_l/T_n=1-1300/2000=0,35$, tức $35\\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-73",
+        "number": 73,
+        "section": 2,
+        "prompt": "Một lượng khí bị nén đẳng áp $300$ kPa từ $35$ lít xuống $15$ lít. Nội năng thay đổi ΔU = $-2500$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.",
+        "options": [
+          "-4250 J",
+          "-8500 J",
+          "-17000 J",
+          "8500 J"
+        ],
+        "answer": 1,
+        "explanation": "$A=p(V_f-V_i)=300(15-35)=-6000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\\Delta U+A=-8500$ J. Giá trị âm nghĩa là khí tỏa nhiệt.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-74",
+        "number": 74,
+        "section": 2,
+        "prompt": "Bình cứng chứa $10$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $360$ K lên $580$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+        "options": [
+          "54879 J",
+          "27439,5 J",
+          "18293 J",
+          "45732,5 J"
+        ],
+        "answer": 1,
+        "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=10\\cdot1.5\\cdot8.315\\cdot(580-360)=27439,5$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "05-75",
+        "number": 75,
+        "section": 2,
+        "prompt": "Đun $2,5$ kg nước từ $40$ °C lên $75$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.",
+        "options": [
+          "183,75 kJ",
+          "367,5 kJ",
+          "735 kJ",
+          "367500 kJ"
+        ],
+        "answer": 1,
+        "explanation": "$Q=mc\\Delta T=2,5\\cdot4200\\cdot(75-40)=367500$ J $=367,5$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -2966,6 +5846,646 @@
         "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $120$ N; thành phần ngang cân bằng lực $50$ N. Do đó $T=\\sqrt{120^2+50^2}=130$ N.",
         "context": "",
         "related": []
+      },
+      {
+        "id": "06-23",
+        "number": 23,
+        "section": 2,
+        "prompt": "Một người khối lượng $55$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $1$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "55 N",
+          "495 N",
+          "605 N",
+          "550 N"
+        ],
+        "answer": 2,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=55(10+1)=605$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-24",
+        "number": 24,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $30$° so với mặt ngang, hệ số ma sát trượt $0,15$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "5 m/s²",
+          "3,7 m/s²",
+          "6,3 m/s²",
+          "1,85 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "Phản lực $N=mg\\cos30^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin30^\\circ-\\mu\\cos30^\\circ)\\approx 3,7$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-25",
+        "number": 25,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $2$ kg và $3$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "3 m/s²",
+          "1 m/s²",
+          "2 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(3-2)/(2+3)=2$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-26",
+        "number": 26,
+        "section": 2,
+        "prompt": "Vật $6$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $80$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "100 N",
+          "200 N",
+          "140 N",
+          "50 N"
+        ],
+        "answer": 0,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $60$ N; thành phần ngang cân bằng lực $80$ N. Do đó $T=\\sqrt{60^2+80^2}=100$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-27",
+        "number": 27,
+        "section": 2,
+        "prompt": "Một người khối lượng $65$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $1,5$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "747,5 N",
+          "650 N",
+          "552,5 N",
+          "97,5 N"
+        ],
+        "answer": 0,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=65(10+1,5)=747,5$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-28",
+        "number": 28,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $45$° so với mặt ngang, hệ số ma sát trượt $0,1$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "7,78 m/s²",
+          "6,36 m/s²",
+          "3,18 m/s²",
+          "7,07 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "Phản lực $N=mg\\cos45^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin45^\\circ-\\mu\\cos45^\\circ)\\approx 6,36$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-29",
+        "number": 29,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $3$ kg và $4$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "2,14 m/s²",
+          "0,71 m/s²",
+          "1,43 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(4-3)/(3+4)=1,43$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-30",
+        "number": 30,
+        "section": 2,
+        "prompt": "Vật $8$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $150$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "85 N",
+          "340 N",
+          "170 N",
+          "230 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $80$ N; thành phần ngang cân bằng lực $150$ N. Do đó $T=\\sqrt{80^2+150^2}=170$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-31",
+        "number": 31,
+        "section": 2,
+        "prompt": "Một người khối lượng $75$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $2,5$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "187,5 N",
+          "562,5 N",
+          "937,5 N",
+          "750 N"
+        ],
+        "answer": 2,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=75(10+2,5)=937,5$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-32",
+        "number": 32,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $60$° so với mặt ngang, hệ số ma sát trượt $0,2$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "8,66 m/s²",
+          "3,83 m/s²",
+          "9,66 m/s²",
+          "7,66 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Phản lực $N=mg\\cos60^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin60^\\circ-\\mu\\cos60^\\circ)\\approx 7,66$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-33",
+        "number": 33,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $4$ kg và $5$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "10 m/s²",
+          "0,56 m/s²",
+          "1,11 m/s²",
+          "1,67 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(5-4)/(4+5)=1,11$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-34",
+        "number": 34,
+        "section": 2,
+        "prompt": "Vật $9$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $120$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "75 N",
+          "210 N",
+          "150 N",
+          "300 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $90$ N; thành phần ngang cân bằng lực $120$ N. Do đó $T=\\sqrt{90^2+120^2}=150$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-35",
+        "number": 35,
+        "section": 2,
+        "prompt": "Một người khối lượng $85$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $0,5$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "892,5 N",
+          "807,5 N",
+          "42,5 N",
+          "850 N"
+        ],
+        "answer": 0,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=85(10+0,5)=892,5$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-36",
+        "number": 36,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $35$° so với mặt ngang, hệ số ma sát trượt $0,25$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "7,78 m/s²",
+          "1,84 m/s²",
+          "3,69 m/s²",
+          "5,74 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Phản lực $N=mg\\cos35^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin35^\\circ-\\mu\\cos35^\\circ)\\approx 3,69$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-37",
+        "number": 37,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $6$ kg và $9$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "3 m/s²",
+          "10 m/s²",
+          "2 m/s²",
+          "1 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(9-6)/(6+9)=2$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-38",
+        "number": 38,
+        "section": 2,
+        "prompt": "Vật $15$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $80$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "170 N",
+          "340 N",
+          "85 N",
+          "230 N"
+        ],
+        "answer": 0,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $150$ N; thành phần ngang cân bằng lực $80$ N. Do đó $T=\\sqrt{150^2+80^2}=170$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Một người khối lượng $90$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $3$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "1170 N",
+          "630 N",
+          "270 N",
+          "900 N"
+        ],
+        "answer": 0,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=90(10+3)=1170$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $40$° so với mặt ngang, hệ số ma sát trượt $0,3$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "8,73 m/s²",
+          "4,13 m/s²",
+          "6,43 m/s²",
+          "2,06 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "Phản lực $N=mg\\cos40^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin40^\\circ-\\mu\\cos40^\\circ)\\approx 4,13$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $7$ kg và $11$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "3,33 m/s²",
+          "2,22 m/s²",
+          "10 m/s²",
+          "1,11 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(11-7)/(7+11)=2,22$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Vật $7$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $240$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "310 N",
+          "125 N",
+          "250 N",
+          "500 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $70$ N; thành phần ngang cân bằng lực $240$ N. Do đó $T=\\sqrt{70^2+240^2}=250$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Một người khối lượng $40$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $4$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "240 N",
+          "560 N",
+          "160 N",
+          "400 N"
+        ],
+        "answer": 1,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=40(10+4)=560$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $50$° so với mặt ngang, hệ số ma sát trượt $0,35$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "2,71 m/s²",
+          "9,91 m/s²",
+          "7,66 m/s²",
+          "5,41 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Phản lực $N=mg\\cos50^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin50^\\circ-\\mu\\cos50^\\circ)\\approx 5,41$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $8$ kg và $12$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "1 m/s²",
+          "3 m/s²",
+          "10 m/s²",
+          "2 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(12-8)/(8+12)=2$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Vật $16$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $120$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "100 N",
+          "280 N",
+          "200 N",
+          "400 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $160$ N; thành phần ngang cân bằng lực $120$ N. Do đó $T=\\sqrt{160^2+120^2}=200$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Một người khối lượng $48$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $2$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "480 N",
+          "384 N",
+          "576 N",
+          "96 N"
+        ],
+        "answer": 2,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=48(10+2)=576$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-48",
+        "number": 48,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $25$° so với mặt ngang, hệ số ma sát trượt $0,1$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "5,13 m/s²",
+          "1,66 m/s²",
+          "4,23 m/s²",
+          "3,32 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Phản lực $N=mg\\cos25^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin25^\\circ-\\mu\\cos25^\\circ)\\approx 3,32$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-49",
+        "number": 49,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $2,5$ kg và $3,5$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "0,83 m/s²",
+          "2,5 m/s²",
+          "10 m/s²",
+          "1,67 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(3,5-2,5)/(2,5+3,5)=1,67$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-50",
+        "number": 50,
+        "section": 2,
+        "prompt": "Vật $20$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $150$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "250 N",
+          "125 N",
+          "350 N",
+          "500 N"
+        ],
+        "answer": 0,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $200$ N; thành phần ngang cân bằng lực $150$ N. Do đó $T=\\sqrt{200^2+150^2}=250$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-51",
+        "number": 51,
+        "section": 2,
+        "prompt": "Một người khối lượng $52$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $3,5$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "182 N",
+          "338 N",
+          "520 N",
+          "702 N"
+        ],
+        "answer": 3,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=52(10+3,5)=702$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-52",
+        "number": 52,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $55$° so với mặt ngang, hệ số ma sát trượt $0,2$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "7,04 m/s²",
+          "9,34 m/s²",
+          "3,52 m/s²",
+          "8,19 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "Phản lực $N=mg\\cos55^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin55^\\circ-\\mu\\cos55^\\circ)\\approx 7,04$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-53",
+        "number": 53,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $3,5$ kg và $6,5$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "1,5 m/s²",
+          "4,5 m/s²",
+          "10 m/s²",
+          "3 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(6,5-3,5)/(3,5+6,5)=3$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-54",
+        "number": 54,
+        "section": 2,
+        "prompt": "Vật $24$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $70$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "310 N",
+          "250 N",
+          "500 N",
+          "125 N"
+        ],
+        "answer": 1,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $240$ N; thành phần ngang cân bằng lực $70$ N. Do đó $T=\\sqrt{240^2+70^2}=250$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-55",
+        "number": 55,
+        "section": 2,
+        "prompt": "Một người khối lượng $68$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $1$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "748 N",
+          "612 N",
+          "68 N",
+          "680 N"
+        ],
+        "answer": 0,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=68(10+1)=748$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-56",
+        "number": 56,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $65$° so với mặt ngang, hệ số ma sát trượt $0,3$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "10,33 m/s²",
+          "9,06 m/s²",
+          "7,8 m/s²",
+          "3,9 m/s²"
+        ],
+        "answer": 2,
+        "explanation": "Phản lực $N=mg\\cos65^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin65^\\circ-\\mu\\cos65^\\circ)\\approx 7,8$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-57",
+        "number": 57,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $4,5$ kg và $7,5$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "10 m/s²",
+          "3,75 m/s²",
+          "1,25 m/s²",
+          "2,5 m/s²"
+        ],
+        "answer": 3,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(7,5-4,5)/(4,5+7,5)=2,5$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-58",
+        "number": 58,
+        "section": 2,
+        "prompt": "Vật $28$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $210$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "490 N",
+          "175 N",
+          "350 N",
+          "700 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $280$ N; thành phần ngang cân bằng lực $210$ N. Do đó $T=\\sqrt{280^2+210^2}=350$ N.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-59",
+        "number": 59,
+        "section": 2,
+        "prompt": "Một người khối lượng $72$ kg đứng yên tương đối với thang máy đang có gia tốc hướng lên $1,5$ m/s². Lấy g = 10 m/s². Tính độ lớn phản lực sàn tác dụng lên người.",
+        "options": [
+          "720 N",
+          "612 N",
+          "108 N",
+          "828 N"
+        ],
+        "answer": 3,
+        "explanation": "Chiếu định luật II Newton theo chiều lên: $N-mg=ma$. Vậy $N=72(10+1,5)=828$ N. Phản lực lớn hơn trọng lượng vì gia tốc hướng lên.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-60",
+        "number": 60,
+        "section": 2,
+        "prompt": "Vật trượt xuống dốc nghiêng $70$° so với mặt ngang, hệ số ma sát trượt $0,4$. Lấy g = 10 m/s². Tính gia tốc dọc dốc, chiều dương xuống dốc.",
+        "options": [
+          "9,4 m/s²",
+          "8,03 m/s²",
+          "10,77 m/s²",
+          "4,01 m/s²"
+        ],
+        "answer": 1,
+        "explanation": "Phản lực $N=mg\\cos70^\\circ$. Chiếu lực dọc dốc: $a=g(\\sin70^\\circ-\\mu\\cos70^\\circ)\\approx 8,03$ m/s². Trọng lực kéo xuống dốc, ma sát cản lên dốc.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-61",
+        "number": 61,
+        "section": 2,
+        "prompt": "Hệ Atwood có hai vật $6$ kg và $14$ kg treo hai đầu dây nhẹ, không dãn qua ròng rọc không khối lượng, không ma sát. Lấy g = 10 m/s². Tính độ lớn gia tốc sau khi thả.",
+        "options": [
+          "4 m/s²",
+          "6 m/s²",
+          "2 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 0,
+        "explanation": "Với $m_2>m_1$: $m_2g-T=m_2a$, $T-m_1g=m_1a$. Cộng lại: $a=10(14-6)/(6+14)=4$ m/s².",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "06-62",
+        "number": 62,
+        "section": 2,
+        "prompt": "Vật $30$ kg treo trên dây nhẹ và chịu thêm lực ngang không đổi $160$ N. Vật ở trạng thái cân bằng, lấy g = 10 m/s². Tính lực căng dây.",
+        "options": [
+          "170 N",
+          "460 N",
+          "340 N",
+          "680 N"
+        ],
+        "answer": 2,
+        "explanation": "Thành phần lực căng theo phương đứng cân bằng trọng lực $300$ N; thành phần ngang cân bằng lực $160$ N. Do đó $T=\\sqrt{300^2+160^2}=340$ N.",
+        "context": "",
+        "related": []
       }
     ]
   },
@@ -3243,6 +6763,486 @@
         ],
         "answer": 1,
         "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(3\\cdot(2)+1\\cdot10)/(3+1)=4$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-18",
+        "number": 18,
+        "section": 2,
+        "prompt": "Bóng $0,25$ kg va vuông góc vào tường với tốc độ $12$ m/s và bật ngược với tốc độ $4$ m/s. Tiếp xúc kéo dài $0,1$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "40 N",
+          "30 N",
+          "80 N",
+          "20 N"
+        ],
+        "answer": 0,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=12$, $v_f=-4$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,25|-4-12|/0,1=40$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-19",
+        "number": 19,
+        "section": 2,
+        "prompt": "Xe $2$ kg đang chạy theo chiều dương với $7$ m/s đâm vào xe $5$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "2 m/s",
+          "1 m/s",
+          "-2 m/s",
+          "4 m/s"
+        ],
+        "answer": 0,
+        "explanation": "Bảo toàn động lượng: $(2+5)v=2\\cdot7+5\\cdot0$. Suy ra $v=2$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-20",
+        "number": 20,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $2$ kg và $3$ kg có tọa độ trên Ox lần lượt $0$ m và $10$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "5 m",
+          "6 m",
+          "10 m",
+          "4 m"
+        ],
+        "answer": 1,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(2\\cdot(0)+3\\cdot10)/(2+3)=6$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-21",
+        "number": 21,
+        "section": 2,
+        "prompt": "Bóng $0,35$ kg va vuông góc vào tường với tốc độ $9$ m/s và bật ngược với tốc độ $3$ m/s. Tiếp xúc kéo dài $0,15$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "28 N",
+          "14 N",
+          "56 N",
+          "21 N"
+        ],
+        "answer": 0,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=9$, $v_f=-3$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,35|-3-9|/0,15=28$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-22",
+        "number": 22,
+        "section": 2,
+        "prompt": "Xe $3$ kg đang chạy theo chiều dương với $8$ m/s đâm vào xe $4$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "-3,43 m/s",
+          "3,43 m/s",
+          "6,86 m/s",
+          "1,71 m/s"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn động lượng: $(3+4)v=3\\cdot8+4\\cdot0$. Suy ra $v=3,43$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-23",
+        "number": 23,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $3$ kg và $5$ kg có tọa độ trên Ox lần lượt $1$ m và $9$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "10 m",
+          "6 m",
+          "5 m",
+          "4 m"
+        ],
+        "answer": 1,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(3\\cdot(1)+5\\cdot9)/(3+5)=6$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-24",
+        "number": 24,
+        "section": 2,
+        "prompt": "Bóng $0,45$ kg va vuông góc vào tường với tốc độ $7$ m/s và bật ngược với tốc độ $5$ m/s. Tiếp xúc kéo dài $0,12$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "33,75 N",
+          "90 N",
+          "7,5 N",
+          "45 N"
+        ],
+        "answer": 3,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=7$, $v_f=-5$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,45|-5-7|/0,12=45$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-25",
+        "number": 25,
+        "section": 2,
+        "prompt": "Xe $5$ kg đang chạy theo chiều dương với $4$ m/s đâm vào xe $2$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "-2,86 m/s",
+          "1,43 m/s",
+          "5,71 m/s",
+          "2,86 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn động lượng: $(5+2)v=5\\cdot4+2\\cdot0$. Suy ra $v=2,86$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-26",
+        "number": 26,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $4$ kg và $1$ kg có tọa độ trên Ox lần lượt $2$ m và $12$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "4 m",
+          "7 m",
+          "10 m",
+          "14 m"
+        ],
+        "answer": 0,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(4\\cdot(2)+1\\cdot12)/(4+1)=4$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-27",
+        "number": 27,
+        "section": 2,
+        "prompt": "Bóng $0,55$ kg va vuông góc vào tường với tốc độ $8$ m/s và bật ngược với tốc độ $6$ m/s. Tiếp xúc kéo dài $0,2$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "38,5 N",
+          "5,5 N",
+          "28,88 N",
+          "77 N"
+        ],
+        "answer": 0,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=8$, $v_f=-6$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,55|-6-8|/0,2=38,5$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-28",
+        "number": 28,
+        "section": 2,
+        "prompt": "Xe $6$ kg đang chạy theo chiều dương với $5$ m/s đâm vào xe $3$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "3,33 m/s",
+          "6,67 m/s",
+          "-3,33 m/s",
+          "1,67 m/s"
+        ],
+        "answer": 0,
+        "explanation": "Bảo toàn động lượng: $(6+3)v=6\\cdot5+3\\cdot0$. Suy ra $v=3,33$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-29",
+        "number": 29,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $5$ kg và $2$ kg có tọa độ trên Ox lần lượt $-1$ m và $6$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "1 m",
+          "2,5 m",
+          "4 m",
+          "7 m"
+        ],
+        "answer": 0,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(5\\cdot(-1)+2\\cdot6)/(5+2)=1$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-30",
+        "number": 30,
+        "section": 2,
+        "prompt": "Bóng $0,65$ kg va vuông góc vào tường với tốc độ $5$ m/s và bật ngược với tốc độ $2$ m/s. Tiếp xúc kéo dài $0,07$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "48,75 N",
+          "130 N",
+          "65 N",
+          "27,86 N"
+        ],
+        "answer": 2,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=5$, $v_f=-2$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,65|-2-5|/0,07=65$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-31",
+        "number": 31,
+        "section": 2,
+        "prompt": "Xe $4$ kg đang chạy theo chiều dương với $6$ m/s đâm vào xe $5$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "1,33 m/s",
+          "2,67 m/s",
+          "-2,67 m/s",
+          "5,33 m/s"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn động lượng: $(4+5)v=4\\cdot6+5\\cdot0$. Suy ra $v=2,67$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-32",
+        "number": 32,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $2$ kg và $7$ kg có tọa độ trên Ox lần lượt $3$ m và $12$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "5 m",
+          "7,5 m",
+          "10 m",
+          "15 m"
+        ],
+        "answer": 2,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(2\\cdot(3)+7\\cdot12)/(2+7)=10$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-33",
+        "number": 33,
+        "section": 2,
+        "prompt": "Bóng $0,75$ kg va vuông góc vào tường với tốc độ $6$ m/s và bật ngược với tốc độ $4$ m/s. Tiếp xúc kéo dài $0,25$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "6 N",
+          "30 N",
+          "22,5 N",
+          "60 N"
+        ],
+        "answer": 1,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=6$, $v_f=-4$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,75|-4-6|/0,25=30$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-34",
+        "number": 34,
+        "section": 2,
+        "prompt": "Xe $7$ kg đang chạy theo chiều dương với $3$ m/s đâm vào xe $2$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "1,17 m/s",
+          "2,33 m/s",
+          "4,67 m/s",
+          "-2,33 m/s"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn động lượng: $(7+2)v=7\\cdot3+2\\cdot0$. Suy ra $v=2,33$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-35",
+        "number": 35,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $6$ kg và $3$ kg có tọa độ trên Ox lần lượt $-2$ m và $10$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "12 m",
+          "4 m",
+          "2 m",
+          "6 m"
+        ],
+        "answer": 2,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(6\\cdot(-2)+3\\cdot10)/(6+3)=2$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-36",
+        "number": 36,
+        "section": 2,
+        "prompt": "Bóng $0,85$ kg va vuông góc vào tường với tốc độ $10$ m/s và bật ngược với tốc độ $2$ m/s. Tiếp xúc kéo dài $0,16$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "127,5 N",
+          "63,75 N",
+          "42,5 N",
+          "47,81 N"
+        ],
+        "answer": 1,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=10$, $v_f=-2$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,85|-2-10|/0,16=63,75$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-37",
+        "number": 37,
+        "section": 2,
+        "prompt": "Xe $3$ kg đang chạy theo chiều dương với $10$ m/s đâm vào xe $6$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "6,67 m/s",
+          "1,67 m/s",
+          "-3,33 m/s",
+          "3,33 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Bảo toàn động lượng: $(3+6)v=3\\cdot10+6\\cdot0$. Suy ra $v=3,33$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-38",
+        "number": 38,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $7$ kg và $1$ kg có tọa độ trên Ox lần lượt $0$ m và $16$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "8 m",
+          "14 m",
+          "2 m",
+          "16 m"
+        ],
+        "answer": 2,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(7\\cdot(0)+1\\cdot16)/(7+1)=2$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-39",
+        "number": 39,
+        "section": 2,
+        "prompt": "Bóng $0,95$ kg va vuông góc vào tường với tốc độ $11$ m/s và bật ngược với tốc độ $5$ m/s. Tiếp xúc kéo dài $0,08$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "71,25 N",
+          "142,5 N",
+          "380 N",
+          "190 N"
+        ],
+        "answer": 3,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=11$, $v_f=-5$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=0,95|-5-11|/0,08=190$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-40",
+        "number": 40,
+        "section": 2,
+        "prompt": "Xe $5$ kg đang chạy theo chiều dương với $9$ m/s đâm vào xe $5$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "-4,5 m/s",
+          "4,5 m/s",
+          "2,25 m/s",
+          "9 m/s"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn động lượng: $(5+5)v=5\\cdot9+5\\cdot0$. Suy ra $v=4,5$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-41",
+        "number": 41,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $3$ kg và $4$ kg có tọa độ trên Ox lần lượt $2$ m và $9$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "11 m",
+          "5 m",
+          "6 m",
+          "5,5 m"
+        ],
+        "answer": 2,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(3\\cdot(2)+4\\cdot9)/(3+4)=6$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-42",
+        "number": 42,
+        "section": 2,
+        "prompt": "Bóng $1,1$ kg va vuông góc vào tường với tốc độ $9$ m/s và bật ngược với tốc độ $6$ m/s. Tiếp xúc kéo dài $0,3$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "11 N",
+          "110 N",
+          "55 N",
+          "41,25 N"
+        ],
+        "answer": 2,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=9$, $v_f=-6$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=1,1|-6-9|/0,3=55$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-43",
+        "number": 43,
+        "section": 2,
+        "prompt": "Xe $8$ kg đang chạy theo chiều dương với $7$ m/s đâm vào xe $4$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "9,33 m/s",
+          "-4,67 m/s",
+          "4,67 m/s",
+          "2,33 m/s"
+        ],
+        "answer": 2,
+        "explanation": "Bảo toàn động lượng: $(8+4)v=8\\cdot7+4\\cdot0$. Suy ra $v=4,67$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-44",
+        "number": 44,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $4$ kg và $5$ kg có tọa độ trên Ox lần lượt $-3$ m và $6$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "9 m",
+          "1 m",
+          "1,5 m",
+          "2 m"
+        ],
+        "answer": 3,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(4\\cdot(-3)+5\\cdot6)/(4+5)=2$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-45",
+        "number": 45,
+        "section": 2,
+        "prompt": "Bóng $1,3$ kg va vuông góc vào tường với tốc độ $8$ m/s và bật ngược với tốc độ $5$ m/s. Tiếp xúc kéo dài $0,26$ s; bỏ qua xung lượng lực khác. Tính độ lớn lực trung bình của tường.",
+        "options": [
+          "48,75 N",
+          "65 N",
+          "15 N",
+          "130 N"
+        ],
+        "answer": 1,
+        "explanation": "Chọn chiều ban đầu dương: $v_i=8$, $v_f=-5$ m/s. $|\\bar F|=m|v_f-v_i|/\\Delta t=1,3|-5-8|/0,26=65$ N. Phải cộng hai tốc độ khi bóng bật ngược.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-46",
+        "number": 46,
+        "section": 2,
+        "prompt": "Xe $9$ kg đang chạy theo chiều dương với $8$ m/s đâm vào xe $3$ kg đứng yên và dính vào nhau. Bỏ qua xung lượng ngoại lực theo phương chuyển động. Tính vận tốc hai xe sau va chạm.",
+        "options": [
+          "12 m/s",
+          "6 m/s",
+          "-6 m/s",
+          "3 m/s"
+        ],
+        "answer": 1,
+        "explanation": "Bảo toàn động lượng: $(9+3)v=9\\cdot8+3\\cdot0$. Suy ra $v=6$ m/s, cùng chiều xe ban đầu. Va chạm dính bảo toàn động lượng nhưng không bảo toàn động năng.",
+        "context": "",
+        "related": []
+      },
+      {
+        "id": "07-47",
+        "number": 47,
+        "section": 2,
+        "prompt": "Hai chất điểm khối lượng $5$ kg và $3$ kg có tọa độ trên Ox lần lượt $1$ m và $17$ m. Tính tọa độ khối tâm của hệ.",
+        "options": [
+          "11 m",
+          "9 m",
+          "18 m",
+          "7 m"
+        ],
+        "answer": 3,
+        "explanation": "$x_C=(m_1x_1+m_2x_2)/(m_1+m_2)=(5\\cdot(1)+3\\cdot17)/(5+3)=7$ m. Tọa độ là trung bình có trọng số theo khối lượng.",
         "context": "",
         "related": []
       }
