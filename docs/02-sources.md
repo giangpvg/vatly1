@@ -14,4 +14,4 @@ Các PDF có một số lỗi gõ, công thức trích xuất vỡ hoặc lựa 
 
 ## Giới hạn
 
-Ngân hàng là 100 câu đại diện cho các nhóm dạng đã chọn, không phải bản chép toàn bộ câu hỏi của năm PDF hoặc xác nhận bao phủ mọi nội dung thi. Chưa có đầy đủ slide của học phần. Nguồn có phần thiếu sẽ được giữ nguyên trong `deon/`; không tái tạo phần không đọc được.
+Ngân hàng hiện có 200 câu đại diện cho các nhóm dạng đã chọn, gồm 100 câu ban đầu và 100 bài tập tính toán cùng dạng được bổ sung theo yêu cầu. Đây không phải bản chép toàn bộ câu hỏi của năm PDF hoặc xác nhận bao phủ mọi nội dung thi. Chưa có đầy đủ slide của học phần. Nguồn có phần thiếu sẽ được giữ nguyên trong `deon/`; không tái tạo phần không đọc được.

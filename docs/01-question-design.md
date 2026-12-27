@@ -77,4 +77,20 @@ Mỗi đề gồm 4 câu chủ đề 01, 7 câu chủ đề 02, 6 câu chủ đ�
 24. Độ cao nảy sau hao hụt cơ năng.
 25. Gia tốc trung bình từ vận tốc đa thức.
 
-Ngân hàng cuối cùng có 100 câu/7 chủ đề. Số câu theo chủ đề 01–07: 13, 23, 22, 12, 19, 6, 5. Cả bốn đề rời nhau, không có câu dùng lại giữa các đề. Danh mục tài liệu và các giới hạn đọc nguồn được ghi ở `docs/02-sources.md`.
+Sau đề 04, ngân hàng có 100 câu/7 chủ đề. Số câu theo chủ đề 01–07: 13, 23, 22, 12, 19, 6, 5. Bốn đề đầu rời nhau, không có câu dùng lại giữa các đề. Danh mục tài liệu và các giới hạn đọc nguồn được ghi ở `docs/02-sources.md`.
+
+## Đề 05–08 — chỉ bổ sung bài tập
+
+Theo yêu cầu chỉ sinh bài tập, thêm 100 bài tính toán với số liệu mới, chia thành bốn đề 25 câu/60 phút. Không thêm câu lý thuyết trong đợt này. Mỗi đề dùng cùng ma trận để có thể luyện lặp dạng với dữ kiện khác:
+
+| Chủ đề | Số bài mỗi đề | Dạng tính toán |
+| --- | --- | --- |
+| 01 | 3 | Vận tốc trung bình; khử thời gian tìm quỹ đạo; gia tốc trung bình |
+| 02 | 4 | Biến dạng cực đại lò xo; công đàn hồi; công lực biến thiên; cơ năng rơi tự do |
+| 03 | 4 | Động năng quay; mômen hợp lực; tích phân vận tốc góc; mômen hãm và đổi vòng/phút |
+| 04 | 3 | Nhiệt độ đoạn nhiệt thuận nghịch; áp suất đẳng nhiệt; phương trình khí giữa hai trạng thái |
+| 05 | 4 | Hiệu suất Carnot; nhiệt lượng khi nén đẳng áp; nung đẳng tích; nhiệt dung riêng |
+| 06 | 4 | Áp lực thang máy; mặt phẳng nghiêng có ma sát; Atwood; lực căng dây cân bằng |
+| 07 | 3 | Xung lượng khi bật ngược; va chạm dính; tọa độ khối tâm |
+
+Ngân hàng hiện có 200 câu, gồm 187 bài tập và 13 câu lý thuyết cũ. Số câu theo chủ đề 01–07 là 25, 39, 38, 24, 35, 22, 17. Tám đề rời nhau. Toàn bộ 100 mã câu cũ và nội dung của chúng được giữ nguyên; `tests/legacy-question-hashes.json` lưu dấu kiểm tra để phát hiện việc vô tình đánh số lại làm lệch tiến độ trình duyệt.

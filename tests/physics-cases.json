@@ -4963,23 +4963,23 @@
   {
     "kind": "isochoric_heat",
     "chapter": "05",
-    "prompt": "Bình cứng chứa $2,5$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $250$ K lên $350$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
+    "prompt": "Bình cứng chứa $2,4$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $250$ K lên $350$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.",
     "options": [
-      "3118,12 J",
-      "2078,75 J",
-      "6236,25 J",
-      "5196,88 J"
+      "2993,4 J",
+      "1995,6 J",
+      "5986,8 J",
+      "4989 J"
     ],
     "answer": 0,
-    "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2,5\\cdot1.5\\cdot8.315\\cdot(350-250)=3118,12$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
+    "explanation": "Bình cứng cho $\\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2,4\\cdot1.5\\cdot8.315\\cdot(350-250)=2993,4$ J. Toàn bộ nhiệt nhận làm tăng nội năng.",
     "section": 2,
     "exam": 8,
     "sourceNumber": 17,
     "verification": {
-      "value": 3118.125,
+      "value": 2993.399999999999,
       "unit": "J",
       "parameters": {
-        "n": 2.5,
+        "n": 2.4,
         "ti": 250,
         "tf": 350
       }

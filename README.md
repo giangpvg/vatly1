@@ -2,13 +2,13 @@
 
 Ứng dụng ôn Vật lý 1 dựa trên giao diện và tính năng của dự án tham khảo `thtt/`, với nội dung biên soạn theo đề và bài tập trong `deon/`.
 
-- **100 câu hỏi mới**, chia thành 7 chủ đề, có đáp án và lời giải.
-- **4 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng từ tài liệu mới.
+- **200 câu**, chia thành 7 chủ đề, có đáp án và lời giải; gồm 187 bài tập và 13 câu lý thuyết.
+- **8 đề cố định**, mỗi đề 25 câu/60 phút. Đề 01–03 giữ đủ 25 dạng của mã 899; đề 04 bổ sung Newton, động lượng, khối tâm và các dạng mở rộng. **Đề 05–08 chỉ gồm 100 bài tập tính toán mới.**
 - Ôn theo chủ đề, hiện lời giải ngay; thi thử cho sửa đáp án trước khi nộp và tự nộp khi hết giờ.
 - Lưu bài đang làm, lịch sử, câu sai và câu đánh dấu trên trình duyệt.
 - Công thức toán, tìm kiếm không dấu và giao diện điện thoại.
 
-Bốn đề dùng chung ngân hàng 100 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi gồm các dạng được chọn từ PDF đã cung cấp; chưa có toàn bộ bài giảng để xác nhận bao phủ toàn bộ học phần.
+Tám đề dùng chung ngân hàng 200 câu. Đây là tài liệu tự luyện biên soạn mới, không phải đề hoặc đáp án chính thức. Phạm vi gồm các dạng được chọn từ PDF đã cung cấp; chưa có toàn bộ bài giảng để xác nhận bao phủ toàn bộ học phần.
 
 ## Chạy web
 
@@ -27,6 +27,10 @@ Mở địa chỉ Vite in ra, thường là `http://localhost:5173/`. Chạy cá
 - [Đề ôn số 02](Dethi/de-02.md)
 - [Đề ôn số 03](Dethi/de-03.md)
 - [Đề ôn số 04 — bổ sung](Dethi/de-04.md)
+- [Đề 05 — bài tập tính toán](Dethi/de-05.md)
+- [Đề 06 — bài tập tính toán](Dethi/de-06.md)
+- [Đề 07 — bài tập tính toán](Dethi/de-07.md)
+- [Đề 08 — bài tập tính toán](Dethi/de-08.md)
 
 Mỗi file có phần đề, bảng đáp án nhanh và lời giải ở cuối. Nguồn câu hỏi theo chủ đề nằm trong `Cauhoi/`. Trang chủ có liên kết xem PDF minh họa gốc.
 
@@ -46,7 +50,7 @@ Hoặc sửa dữ kiện và lời giải trong `scripts/generate_physics.py`, s
 npm run generate
 ```
 
-Lệnh này **ghi lại toàn bộ bảy bộ câu hỏi, bốn file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới.
+Lệnh này **ghi lại toàn bộ bảy bộ câu hỏi, tám file đề, danh sách đề và dữ kiện kiểm chứng**. Nếu đã sửa Markdown thủ công, cần chuyển thay đổi sang bộ sinh trước khi chạy lại. Khi thêm/xóa câu, đồng bộ `src/exams.json` và kiểm thử tương ứng. Khóa lưu trữ nên đổi phiên bản khi thay nội dung nhưng giữ ID để tránh tiến độ cũ áp vào câu mới. Đợt bổ sung đề 05–08 giữ nguyên mã và nội dung của 100 câu trước; kiểm thử đối chiếu ảnh chụp dữ liệu xác nhận tiến độ cũ tiếp tục khớp.
 
 ## Kiểm tra
 
@@ -55,7 +59,7 @@ npm test
 npm run build
 ```
 
-Các kiểm thử kiểm tra cấu trúc 100 câu, 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
+Các kiểm thử kiểm tra cấu trúc 200 câu, 25 dạng ở mỗi đề, phép tính độc lập, công thức KaTeX, lọc câu, chấm điểm và đồng hồ. Đồng thời kiểm tra 100 câu mới đều là bài tập và 100 câu cũ giữ nguyên. Kiểm thử số học không thay thế duyệt học thuật bởi giảng viên.
 
 Máy đã cài Google Chrome có thể kiểm tra giao diện khi dev server đang chạy:
 

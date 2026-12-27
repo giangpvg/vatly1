@@ -240,12 +240,12 @@ B. -3000 J
 C. -6000 J
 D. 6000 J
 
-**Câu 34.** Bình cứng chứa $2,5$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $250$ K lên $350$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
+**Câu 34.** Bình cứng chứa $2,4$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $250$ K lên $350$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
 
-A. 3118,12 J
-B. 2078,75 J
-C. 6236,25 J
-D. 5196,88 J
+A. 2993,4 J
+B. 1995,6 J
+C. 5986,8 J
+D. 4989 J
 
 **Câu 35.** Đun $2$ kg nước từ $20$ °C lên $60$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.
 
@@ -360,6 +360,6 @@ D. 672 kJ
 
 - **Câu 33 (C):** $A=p(V_f-V_i)=120(20-50)=-3600$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A=-6000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.
 
-- **Câu 34 (A):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2,5\cdot1.5\cdot8.315\cdot(350-250)=3118,12$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
+- **Câu 34 (A):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2,4\cdot1.5\cdot8.315\cdot(350-250)=2993,4$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
 
 - **Câu 35 (C):** $Q=mc\Delta T=2\cdot4200\cdot(60-20)=336000$ J $=336$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.

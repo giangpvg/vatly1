@@ -488,7 +488,7 @@ def create_exercises(variant):
             rf'Một lượng khí bị nén đẳng áp ${fmt(pressure / 1000)}$ kPa từ ${fmt(vi * 1000)}$ lít xuống ${fmt(vf * 1000)}$ lít. Nội năng thay đổi ΔU = ${du}$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.',
             value, 'J', rf'$A=p(V_f-V_i)={fmt(pressure / 1000)}({fmt(vf * 1000)}-{fmt(vi * 1000)})={fmt(pressure * (vf - vi))}$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A={fmt(value)}$ J. Giá trị âm nghĩa là khí tỏa nhiệt.',
             alternatives=[-value, value / 2, value * 2], pressure=pressure, vi=vi, vf=vf, du=du)
-    n, ti, tf = [(1, 280, 400), (1.5, 300, 380), (3, 320, 420), (2.5, 250, 350)][variant]
+    n, ti, tf = [(1, 280, 400), (1.5, 300, 380), (3, 320, 420), (2.4, 250, 350)][variant]
     value = n * 1.5 * R * (tf - ti)
     numeric('isochoric_heat', '05',
             rf'Bình cứng chứa ${fmt(n)}$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ ${ti}$ K lên ${tf}$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.',

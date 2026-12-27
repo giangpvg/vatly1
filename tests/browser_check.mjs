@@ -149,8 +149,23 @@ try {
   }
   await finish();
   assert.equal((await stored()).history.at(-1).correct, 25);
+  for (const exam of exams.slice(4)) {
+    await home();
+    await page.locator(`[data-action="start-exam"][data-exam="${exam.id}"]`).click();
+    assert.deepEqual((await stored()).session.ids, exam.questionIds);
+    for (const [index, id] of exam.questionIds.entries()) {
+      assert.equal(questions.get(id).section, 2);
+      await page.locator(`[data-action="jump"][data-index="${index}"]`).click();
+      await page.locator(`[data-action="answer"][data-answer="${questions.get(id).answer}"]`).click();
+      assert.equal(await page.locator('.katex-error').count(), 0);
+    }
+    await finish();
+    assert.equal((await stored()).history.at(-1).correct, 25);
+    await page.locator('[data-action="review"]').first().click();
+    assert.equal(await page.locator('.explanation').count(), 1);
+  }
   await page.locator('.nav-item[data-view="history"]').click();
-  assert.equal(await page.locator('.history-card').count(), 4);
+  assert.equal(await page.locator('.history-card').count(), exams.length);
   await home();
   for (const width of [320, 390, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 900 });
