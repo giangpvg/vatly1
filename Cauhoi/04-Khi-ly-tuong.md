@@ -1,6 +1,6 @@
 # Bộ câu hỏi: Khí lý tưởng và các quá trình
 
-**Tổng số câu:** 12
+**Tổng số câu:** 24
 
 Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
@@ -93,6 +93,90 @@ B. 360 K
 C. 250 K
 D. 450 K
 
+**Câu 13.** Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $400$ K, $10$ lít tới thể tích $20$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.
+
+A. 303,14 K
+B. 800 K
+C. 200 K
+D. 400 K
+
+**Câu 14.** Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $750$ cm³ xuống $250$ cm³. Áp suất ban đầu $180$ kPa. Tính áp suất sau khi nén.
+
+A. 540 kPa
+B. 60 kPa
+C. 1080 kPa
+D. 180 kPa
+
+**Câu 15.** Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $320$ K, p = $120$ kPa, V = $8$ lít. Trạng thái sau: p = $180$ kPa, V = $10$ lít. Tìm nhiệt độ sau.
+
+A. 300 K
+B. 900 K
+C. 600 K
+D. 1200 K
+
+**Câu 16.** Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $350$ K, $12$ lít tới thể tích $18$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.
+
+A. 297,6 K
+B. 525 K
+C. 350 K
+D. 233,33 K
+
+**Câu 17.** Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $900$ cm³ xuống $300$ cm³. Áp suất ban đầu $300$ kPa. Tính áp suất sau khi nén.
+
+A. 300 kPa
+B. 1800 kPa
+C. 100 kPa
+D. 900 kPa
+
+**Câu 18.** Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $280$ K, p = $100$ kPa, V = $15$ lít. Trạng thái sau: p = $200$ kPa, V = $9$ lít. Tìm nhiệt độ sau.
+
+A. 672 K
+B. 168 K
+C. 336 K
+D. 504 K
+
+**Câu 19.** Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $450$ K, $8$ lít tới thể tích $24$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.
+
+A. 289,98 K
+B. 150 K
+C. 450 K
+D. 1350 K
+
+**Câu 20.** Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $500$ cm³ xuống $200$ cm³. Áp suất ban đầu $160$ kPa. Tính áp suất sau khi nén.
+
+A. 400 kPa
+B. 800 kPa
+C. 64 kPa
+D. 160 kPa
+
+**Câu 21.** Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $360$ K, p = $150$ kPa, V = $12$ lít. Trạng thái sau: p = $100$ kPa, V = $18$ lít. Tìm nhiệt độ sau.
+
+A. 180 K
+B. 360 K
+C. 720 K
+D. 540 K
+
+**Câu 22.** Khí lưỡng nguyên tử giãn nở đoạn nhiệt thuận nghịch từ $330$ K, $15$ lít tới thể tích $25$ lít. Cho γ = 1,4, bỏ qua kích thích dao động phân tử. Tính nhiệt độ cuối.
+
+A. 269,01 K
+B. 330 K
+C. 550 K
+D. 198 K
+
+**Câu 23.** Giữ nhiệt độ một lượng khí lý tưởng không đổi, nén từ $600$ cm³ xuống $150$ cm³. Áp suất ban đầu $220$ kPa. Tính áp suất sau khi nén.
+
+A. 880 kPa
+B. 220 kPa
+C. 1760 kPa
+D. 55 kPa
+
+**Câu 24.** Khí lý tưởng có lượng chất không đổi. Trạng thái đầu: T = $300$ K, p = $80$ kPa, V = $20$ lít. Trạng thái sau: p = $160$ kPa, V = $15$ lít. Tìm nhiệt độ sau.
+
+A. 900 K
+B. 450 K
+C. 675 K
+D. 225 K
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -109,6 +193,18 @@ D. 450 K
 | 10 | C |
 | 11 | C |
 | 12 | A |
+| 13 | A |
+| 14 | A |
+| 15 | C |
+| 16 | A |
+| 17 | D |
+| 18 | C |
+| 19 | A |
+| 20 | A |
+| 21 | B |
+| 22 | A |
+| 23 | A |
+| 24 | B |
 
 - **Câu 1 (A):** Dùng $TV^{\gamma-1}=\mathrm{const}$, suy ra $T_2=T_1(V_1/V_2)^{0.4}=320(12/24)^{0.4}\approx 242,51$ K. Giãn nở đoạn nhiệt làm khí lạnh đi.
 
@@ -133,3 +229,27 @@ D. 450 K
 - **Câu 11 (C):** $V=nRT/p=0.4\cdot8.315\cdot300/100000=0.009978$ m³, nên $V\approx 9,98$ lít. Nhân 1000 khi đổi m³ sang lít.
 
 - **Câu 12 (A):** $p_1V_1/T_1=p_2V_2/T_2$. Do đó $T_2=T_1p_2V_2/(p_1V_1)=300\cdot150\cdot12/(100\cdot10)=540$ K. Các áp suất và thể tích đã cùng đơn vị tương ứng.
+
+- **Câu 13 (A):** $T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}$. Vì vậy $T_2=400(10/20)^{0.4}\approx 303,14$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.
+
+- **Câu 14 (A):** Áp dụng $p_1V_1=p_2V_2$: $p_2=180\cdot750/250=540$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.
+
+- **Câu 15 (C):** $T_2=T_1p_2V_2/(p_1V_1)=320\cdot180\cdot10/(120\cdot8)=600$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.
+
+- **Câu 16 (A):** $T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}$. Vì vậy $T_2=350(12/18)^{0.4}\approx 297,6$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.
+
+- **Câu 17 (D):** Áp dụng $p_1V_1=p_2V_2$: $p_2=300\cdot900/300=900$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.
+
+- **Câu 18 (C):** $T_2=T_1p_2V_2/(p_1V_1)=280\cdot200\cdot9/(100\cdot15)=336$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.
+
+- **Câu 19 (A):** $T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}$. Vì vậy $T_2=450(8/24)^{0.4}\approx 289,98$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.
+
+- **Câu 20 (A):** Áp dụng $p_1V_1=p_2V_2$: $p_2=160\cdot500/200=400$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.
+
+- **Câu 21 (B):** $T_2=T_1p_2V_2/(p_1V_1)=360\cdot100\cdot18/(150\cdot12)=360$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.
+
+- **Câu 22 (A):** $T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}$. Vì vậy $T_2=330(15/25)^{0.4}\approx 269,01$ K. Khí thực hiện công mà không nhận nhiệt nên nhiệt độ giảm.
+
+- **Câu 23 (A):** Áp dụng $p_1V_1=p_2V_2$: $p_2=220\cdot600/150=880$ kPa. Thể tích giảm nên áp suất tăng; hai thể tích cùng đơn vị nên lấy tỉ số trực tiếp.
+
+- **Câu 24 (B):** $T_2=T_1p_2V_2/(p_1V_1)=300\cdot160\cdot15/(80\cdot20)=450$ K. Phương trình áp dụng cho nhiệt độ tuyệt đối và lượng khí không đổi.

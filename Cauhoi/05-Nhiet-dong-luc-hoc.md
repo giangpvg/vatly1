@@ -1,6 +1,6 @@
 # Bộ câu hỏi: Nguyên lý nhiệt động lực học
 
-**Tổng số câu:** 19
+**Tổng số câu:** 35
 
 Biên soạn mới theo các tài liệu trong `deon/`; không phải đề chính thức.
 Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
@@ -142,6 +142,118 @@ B. 3458,11 J
 C. 2494,5 J
 D. 1729,06 J
 
+**Câu 20.** Máy nhiệt Carnot có nguồn nóng $900$ K, nguồn lạnh $360$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.
+
+A. 30 %
+B. 40 %
+C. 60 %
+D. 28,57 %
+
+**Câu 21.** Một lượng khí bị nén đẳng áp $150$ kPa từ $40$ lít xuống $20$ lít. Nội năng thay đổi ΔU = $-2000$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.
+
+A. -2500 J
+B. 5000 J
+C. -5000 J
+D. -10000 J
+
+**Câu 22.** Bình cứng chứa $1$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $280$ K lên $400$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
+
+A. 1496,7 J
+B. 2494,5 J
+C. 997,8 J
+D. 2993,4 J
+
+**Câu 23.** Đun $0,8$ kg nước từ $25$ °C lên $75$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.
+
+A. 168000 kJ
+B. 336 kJ
+C. 168 kJ
+D. 84 kJ
+
+**Câu 24.** Máy nhiệt Carnot có nguồn nóng $1200$ K, nguồn lạnh $420$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.
+
+A. 32,5 %
+B. 65 %
+C. 35 %
+D. 25,93 %
+
+**Câu 25.** Một lượng khí bị nén đẳng áp $300$ kPa từ $25$ lít xuống $15$ lít. Nội năng thay đổi ΔU = $-1500$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.
+
+A. -9000 J
+B. -4500 J
+C. -2250 J
+D. 4500 J
+
+**Câu 26.** Bình cứng chứa $1,5$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $300$ K lên $380$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
+
+A. 1496,7 J
+B. 997,8 J
+C. 2494,5 J
+D. 2993,4 J
+
+**Câu 27.** Đun $1,2$ kg nước từ $15$ °C lên $45$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.
+
+A. 151200 kJ
+B. 75,6 kJ
+C. 302,4 kJ
+D. 151,2 kJ
+
+**Câu 28.** Máy nhiệt Carnot có nguồn nóng $600$ K, nguồn lạnh $240$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.
+
+A. 40 %
+B. 28,57 %
+C. 60 %
+D. 30 %
+
+**Câu 29.** Một lượng khí bị nén đẳng áp $250$ kPa từ $30$ lít xuống $10$ lít. Nội năng thay đổi ΔU = $-1000$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.
+
+A. -3000 J
+B. 6000 J
+C. -12000 J
+D. -6000 J
+
+**Câu 30.** Bình cứng chứa $3$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $320$ K lên $420$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
+
+A. 7483,5 J
+B. 2494,5 J
+C. 3741,75 J
+D. 6236,25 J
+
+**Câu 31.** Đun $0,6$ kg nước từ $30$ °C lên $80$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.
+
+A. 126000 kJ
+B. 252 kJ
+C. 126 kJ
+D. 63 kJ
+
+**Câu 32.** Máy nhiệt Carnot có nguồn nóng $800$ K, nguồn lạnh $200$ K. Tính hiệu suất tối đa của máy, biểu diễn theo phần trăm.
+
+A. 25 %
+B. 75 %
+C. 20 %
+D. 37,5 %
+
+**Câu 33.** Một lượng khí bị nén đẳng áp $120$ kPa từ $50$ lít xuống $20$ lít. Nội năng thay đổi ΔU = $-2400$ J. Theo Q = ΔU + A, A là công khí thực hiện, tính Q.
+
+A. -12000 J
+B. -3000 J
+C. -6000 J
+D. 6000 J
+
+**Câu 34.** Bình cứng chứa $2,5$ mol khí lý tưởng đơn nguyên tử. Nhiệt độ tăng từ $250$ K lên $350$ K. Cho R = 8,315 J/(mol·K), Cv = 3R/2. Tính nhiệt lượng khí nhận.
+
+A. 3118,12 J
+B. 2078,75 J
+C. 6236,25 J
+D. 5196,88 J
+
+**Câu 35.** Đun $2$ kg nước từ $20$ °C lên $60$ °C. Cho c = $4200$ J/(kg·K), bỏ qua nhiệt dung bình và hao phí, không có chuyển thể. Tính nhiệt lượng cần cung cấp theo kJ.
+
+A. 336000 kJ
+B. 168 kJ
+C. 336 kJ
+D. 672 kJ
+
 ## Đáp án và giải thích chi tiết
 
 | Câu | Đáp án |
@@ -165,6 +277,22 @@ D. 1729,06 J
 | 17 | A |
 | 18 | D |
 | 19 | D |
+| 20 | C |
+| 21 | C |
+| 22 | A |
+| 23 | C |
+| 24 | B |
+| 25 | B |
+| 26 | A |
+| 27 | D |
+| 28 | C |
+| 29 | D |
+| 30 | C |
+| 31 | C |
+| 32 | B |
+| 33 | C |
+| 34 | A |
+| 35 | C |
 
 - **Câu 1 (D):** Nội năng là hàm trạng thái. Với khí lý tưởng, $\Delta U=nC_V(T_2-T_1)$ chỉ phụ thuộc hai trạng thái. Nhiệt và công phụ thuộc quá trình.
 
@@ -203,3 +331,35 @@ D. 1729,06 J
 - **Câu 18 (D):** $Q=mc\Delta T=0.5\cdot4200\cdot(50-20)=63000$ J $=63$ kJ. Độ tăng nhiệt độ 30 °C cũng bằng 30 K; không cộng 273,15 vào độ chênh lệch.
 
 - **Câu 19 (D):** $A=\int p\,dV=nRT\ln(V_2/V_1)=1\cdot8.315\cdot300\ln2\approx 1729,06$ J. Đẳng nhiệt của khí lý tưởng có $\Delta U=0$, vì vậy khí nhận lượng nhiệt $Q=A$.
+
+- **Câu 20 (C):** $\eta=1-T_l/T_n=1-360/900=0,6$, tức $60\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.
+
+- **Câu 21 (C):** $A=p(V_f-V_i)=150(20-40)=-3000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A=-5000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.
+
+- **Câu 22 (A):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=1\cdot1.5\cdot8.315\cdot(400-280)=1496,7$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
+
+- **Câu 23 (C):** $Q=mc\Delta T=0,8\cdot4200\cdot(75-25)=168000$ J $=168$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.
+
+- **Câu 24 (B):** $\eta=1-T_l/T_n=1-420/1200=0,65$, tức $65\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.
+
+- **Câu 25 (B):** $A=p(V_f-V_i)=300(15-25)=-3000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A=-4500$ J. Giá trị âm nghĩa là khí tỏa nhiệt.
+
+- **Câu 26 (A):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=1,5\cdot1.5\cdot8.315\cdot(380-300)=1496,7$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
+
+- **Câu 27 (D):** $Q=mc\Delta T=1,2\cdot4200\cdot(45-15)=151200$ J $=151,2$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.
+
+- **Câu 28 (C):** $\eta=1-T_l/T_n=1-240/600=0,6$, tức $60\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.
+
+- **Câu 29 (D):** $A=p(V_f-V_i)=250(10-30)=-5000$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A=-6000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.
+
+- **Câu 30 (C):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=3\cdot1.5\cdot8.315\cdot(420-320)=3741,75$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
+
+- **Câu 31 (C):** $Q=mc\Delta T=0,6\cdot4200\cdot(80-30)=126000$ J $=126$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.
+
+- **Câu 32 (B):** $\eta=1-T_l/T_n=1-200/800=0,75$, tức $75\%$. Hai nhiệt độ được cho bằng Kelvin nên dùng trực tiếp trong tỉ số.
+
+- **Câu 33 (C):** $A=p(V_f-V_i)=120(20-50)=-3600$ J, vì $1$ kPa·lít $=1$ J. Suy ra $Q=\Delta U+A=-6000$ J. Giá trị âm nghĩa là khí tỏa nhiệt.
+
+- **Câu 34 (A):** Bình cứng cho $\Delta V=0$, do đó $A=0$ và $Q=nC_V(T_f-T_i)=2,5\cdot1.5\cdot8.315\cdot(350-250)=3118,12$ J. Toàn bộ nhiệt nhận làm tăng nội năng.
+
+- **Câu 35 (C):** $Q=mc\Delta T=2\cdot4200\cdot(60-20)=336000$ J $=336$ kJ. Độ chênh nhiệt độ theo °C và K có cùng trị số.
