@@ -1,0 +1,16 @@
+/thtt
+node_modules/
+dist/
+test-results/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.history/
+.agents/
+.codex/
+.aws/

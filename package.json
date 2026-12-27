@@ -1,0 +1,27 @@
+{
+  "name": "vatly1-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 scripts/build_questions.py",
+    "dev": "npm run data && vite --host 0.0.0.0",
+    "build": "npm run data && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "npm run data && node --test tests/*.test.js",
+    "generate": "python3 scripts/generate_physics.py && npm run data",
+    "test:browser": "node tests/browser_check.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.3.0",
+    "katex": "^0.16.25",
+    "marked": "^17.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "^6.4.1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

@@ -1,0 +1,165 @@
+# Bộ câu hỏi: Nguyên lý nhiệt động lực học
+
+**Tổng số câu:** 15
+
+Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
+
+## Phần I. Kiến thức nền tảng
+
+**Câu 1.** Khí lý tưởng đi từ trạng thái 1 đến trạng thái 2 theo hai quá trình khác nhau. Đại lượng nào chắc chắn như nhau?
+
+A. Công khí thực hiện.
+B. Nhiệt lượng trao đổi.
+C. Cả nhiệt lượng và công.
+D. Độ biến thiên nội năng.
+
+**Câu 2.** Một lượng khí lý tưởng trở về đúng trạng thái ban đầu sau một chu trình. Đại lượng nào bằng không?
+
+A. Tổng công luôn bằng không.
+B. Độ biến thiên nội năng cả chu trình.
+C. Tổng nhiệt lượng trao đổi luôn bằng không.
+D. Nhiệt lượng nhận từ nguồn nóng luôn bằng không.
+
+**Câu 3.** Với một lượng khí lý tưởng xác định và nhiệt dung không đổi, nội năng phụ thuộc vào đại lượng nào?
+
+A. Chỉ thể tích của khí.
+B. Chỉ áp suất của khí.
+C. Độ dài đường đi trên đồ thị p–V.
+D. Nhiệt độ tuyệt đối của khí.
+
+## Phần II. Bài tập vận dụng
+
+**Câu 4.** Động cơ Carnot hoạt động giữa nguồn nóng $800$ K và nguồn lạnh $320$ K. Hiệu suất lý tưởng bằng bao nhiêu?
+
+A. 40 %
+B. 28,57 %
+C. 30 %
+D. 60 %
+
+**Câu 5.** Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $3600$ J. Kết luận nào đúng?
+
+A. Hệ nhận công 3600 J.
+B. Hệ thực hiện công 3600 J.
+C. Nội năng tăng 3600 J.
+D. Công cả chu trình bằng không.
+
+**Câu 6.** Mỗi chu trình, động cơ nhận $500$ J từ nguồn nóng và thải $350$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?
+
+A. 30 %
+B. 42,86 %
+C. 15 %
+D. 70 %
+
+**Câu 7.** $1$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $300$ K đến $500$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?
+
+A. 11641 J
+B. 5820,5 J
+C. 4157,5 J
+D. 1663 J
+
+**Câu 8.** Động cơ Carnot hoạt động giữa nguồn nóng $1000$ K và nguồn lạnh $300$ K. Hiệu suất lý tưởng bằng bao nhiêu?
+
+A. 70 %
+B. 30 %
+C. 35 %
+D. 23,08 %
+
+**Câu 9.** Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $2800$ J. Kết luận nào đúng?
+
+A. Công cả chu trình bằng không.
+B. Hệ thực hiện công 2800 J.
+C. Nội năng tăng 2800 J.
+D. Hệ nhận công 2800 J.
+
+**Câu 10.** Mỗi chu trình, động cơ nhận $800$ J từ nguồn nóng và thải $600$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?
+
+A. 12,5 %
+B. 33,33 %
+C. 75 %
+D. 25 %
+
+**Câu 11.** $2$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $280$ K đến $340$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?
+
+A. 997,8 J
+B. 6984,6 J
+C. 2494,5 J
+D. 3492,3 J
+
+**Câu 12.** Động cơ Carnot hoạt động giữa nguồn nóng $750$ K và nguồn lạnh $450$ K. Hiệu suất lý tưởng bằng bao nhiêu?
+
+A. 40 %
+B. 60 %
+C. 20 %
+D. 37,5 %
+
+**Câu 13.** Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $5400$ J. Kết luận nào đúng?
+
+A. Hệ nhận công 5400 J.
+B. Nội năng tăng 5400 J.
+C. Hệ thực hiện công 5400 J.
+D. Công cả chu trình bằng không.
+
+**Câu 14.** Mỗi chu trình, động cơ nhận $900$ J từ nguồn nóng và thải $540$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?
+
+A. 20 %
+B. 40 %
+C. 60 %
+D. 66,67 %
+
+**Câu 15.** $1,5$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $320$ K đến $400$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?
+
+A. 2494,5 J
+B. 6984,6 J
+C. 997,8 J
+D. 3492,3 J
+
+## Đáp án và giải thích chi tiết
+
+| Câu | Đáp án |
+| --- | --- |
+| 1 | D |
+| 2 | B |
+| 3 | D |
+| 4 | D |
+| 5 | B |
+| 6 | A |
+| 7 | B |
+| 8 | A |
+| 9 | B |
+| 10 | D |
+| 11 | D |
+| 12 | A |
+| 13 | C |
+| 14 | B |
+| 15 | D |
+
+- **Câu 1 (D):** Nội năng là hàm trạng thái. Với khí lý tưởng, $\Delta U=nC_V(T_2-T_1)$ chỉ phụ thuộc hai trạng thái. Nhiệt và công phụ thuộc quá trình.
+
+- **Câu 2 (B):** $U$ là hàm trạng thái nên trở về trạng thái đầu cho $\Delta U=0$. Nhiệt và công cả chu trình vẫn có thể khác không và thỏa mãn $Q=A$.
+
+- **Câu 3 (D):** Mô hình khí lý tưởng có $U=nC_VT$ cộng một hằng số mốc. Với lượng khí và loại khí cố định, nội năng chỉ phụ thuộc nhiệt độ.
+
+- **Câu 4 (D):** $\eta_C=1-T_l/T_n=1-320/800=0,6=60\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.
+
+- **Câu 5 (B):** Chu trình kín có $\Delta U=0$. Với $Q=\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $3600$ J.
+
+- **Câu 6 (A):** Công có ích $A=Q_n-Q_l=500-350=150$ J. Hiệu suất $\eta=A/Q_n=(500-350)/500=30\%$. Mẫu số là nhiệt nhận từ nguồn nóng.
+
+- **Câu 7 (B):** $Q=nC_p\Delta T=1\cdot\frac72\cdot8.315\cdot(500-300)=5820,5$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.
+
+- **Câu 8 (A):** $\eta_C=1-T_l/T_n=1-300/1000=0,7=70\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.
+
+- **Câu 9 (B):** Chu trình kín có $\Delta U=0$. Với $Q=\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $2800$ J.
+
+- **Câu 10 (D):** Công có ích $A=Q_n-Q_l=800-600=200$ J. Hiệu suất $\eta=A/Q_n=(800-600)/800=25\%$. Mẫu số là nhiệt nhận từ nguồn nóng.
+
+- **Câu 11 (D):** $Q=nC_p\Delta T=2\cdot\frac72\cdot8.315\cdot(340-280)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.
+
+- **Câu 12 (A):** $\eta_C=1-T_l/T_n=1-450/750=0,4=40\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.
+
+- **Câu 13 (C):** Chu trình kín có $\Delta U=0$. Với $Q=\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $5400$ J.
+
+- **Câu 14 (B):** Công có ích $A=Q_n-Q_l=900-540=360$ J. Hiệu suất $\eta=A/Q_n=(900-540)/900=40\%$. Mẫu số là nhiệt nhận từ nguồn nóng.
+
+- **Câu 15 (D):** $Q=nC_p\Delta T=1,5\cdot\frac72\cdot8.315\cdot(400-320)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.

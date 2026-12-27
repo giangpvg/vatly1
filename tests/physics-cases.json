@@ -1,0 +1,1871 @@
+[
+  {
+    "kind": "spring_amplitude",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có $k=80$ N/m gắn với vật khối lượng $200$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $60$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?",
+    "options": [
+      "-3 cm",
+      "6 cm",
+      "3 cm",
+      "1,5 cm"
+    ],
+    "answer": 2,
+    "explanation": "Đổi $m=0,2$ kg, $v_0=0,6$ m/s. Bảo toàn cơ năng: $\\frac12mv_0^2=\\frac12kA^2$. Suy ra $A=v_0\\sqrt{m/k}=0,03$ m $=3$ cm. Không nhầm cm/s với m/s.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 1,
+    "verification": {
+      "value": 3.0,
+      "unit": "cm",
+      "parameters": {
+        "m": 0.2,
+        "k": 80,
+        "v": 0.6
+      }
+    },
+    "number": 4,
+    "id": "02-4"
+  },
+  {
+    "kind": "average_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm chuyển động trên trục $Ox$ theo phương trình $x=4-1,2t^3$ (m, s). Vận tốc trung bình từ $t=0$ đến $t=4$ s bằng bao nhiêu?",
+    "options": [
+      "-57,6 m/s",
+      "-19,2 m/s",
+      "-9,6 m/s",
+      "19,2 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$\\bar v=\\frac{x(4)-x(0)}{4-0}=\\frac{-1,2\\cdot 4^3}{4}=-19,2$ m/s. Đây là độ dời chia thời gian, không phải vận tốc tức thời $v=-3bt^2$.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 2,
+    "verification": {
+      "value": -19.2,
+      "unit": "m/s",
+      "parameters": {
+        "x0": 4,
+        "b": 1.2,
+        "t": 4
+      }
+    },
+    "number": 4,
+    "id": "01-4"
+  },
+  {
+    "kind": "adiabatic_temperature",
+    "chapter": "04",
+    "prompt": "Khí $N_2$ lý tưởng giãn nở đoạn nhiệt thuận nghịch từ $T_1=320$ K, $V_1=12$ lít đến $V_2=24$ lít. Bỏ qua kích thích dao động phân tử, lấy $\\gamma=7/5$. Nhiệt độ cuối xấp xỉ bằng bao nhiêu?",
+    "options": [
+      "242,51 K",
+      "320 K",
+      "640 K",
+      "160 K"
+    ],
+    "answer": 0,
+    "explanation": "Dùng $TV^{\\gamma-1}=\\mathrm{const}$, suy ra $T_2=T_1(V_1/V_2)^{0.4}=320(12/24)^{0.4}\\approx 242,51$ K. Giãn nở đoạn nhiệt làm khí lạnh đi.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 3,
+    "verification": {
+      "value": 242.51465064166368,
+      "unit": "K",
+      "parameters": {
+        "temp": 320,
+        "vi": 12,
+        "vf": 24
+      }
+    },
+    "number": 1,
+    "id": "04-1"
+  },
+  {
+    "kind": "spring_work",
+    "chapter": "02",
+    "prompt": "Lò xo có độ cứng $k=500$ N/m. Khi độ dãn giảm từ $10$ cm xuống $6$ cm, công của lực đàn hồi là bao nhiêu?",
+    "options": [
+      "1,6 J",
+      "0,8 J",
+      "-1,6 J",
+      "3,2 J"
+    ],
+    "answer": 0,
+    "explanation": "Công lực đàn hồi $A=U_1-U_2=\\frac12k(x_1^2-x_2^2)=\\frac12\\cdot500(0,1^2-0,06^2)=1,6$ J. Công dương vì thế năng đàn hồi giảm.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 4,
+    "verification": {
+      "value": 1.6000000000000005,
+      "unit": "J",
+      "parameters": {
+        "k": 500,
+        "xi": 0.1,
+        "xf": 0.06
+      }
+    },
+    "number": 5,
+    "id": "02-5"
+  },
+  {
+    "kind": "carnot",
+    "chapter": "05",
+    "prompt": "Động cơ Carnot hoạt động giữa nguồn nóng $800$ K và nguồn lạnh $320$ K. Hiệu suất lý tưởng bằng bao nhiêu?",
+    "options": [
+      "40 %",
+      "28,57 %",
+      "30 %",
+      "60 %"
+    ],
+    "answer": 3,
+    "explanation": "$\\eta_C=1-T_l/T_n=1-320/800=0,6=60\\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 5,
+    "verification": {
+      "value": 60.0,
+      "unit": "%",
+      "parameters": {
+        "hot": 800,
+        "cold": 320
+      }
+    },
+    "number": 4,
+    "id": "05-4"
+  },
+  {
+    "kind": "free_fall_energy",
+    "chapter": "02",
+    "prompt": "Thả rơi vật khối lượng $400$ g từ độ cao $3$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?",
+    "options": [
+      "12 J",
+      "6 J",
+      "12000 J",
+      "24 J"
+    ],
+    "answer": 0,
+    "explanation": "Cơ năng bảo toàn: $E=mgh=0,4\\cdot10\\cdot3=12$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 6,
+    "verification": {
+      "value": 12.0,
+      "unit": "J",
+      "parameters": {
+        "m": 0.4,
+        "h": 3
+      }
+    },
+    "number": 6,
+    "id": "02-6"
+  },
+  {
+    "kind": "normal_acceleration",
+    "chapter": "01",
+    "prompt": "Thành phần pháp tuyến của gia tốc trong chuyển động cong đặc trưng trực tiếp cho sự thay đổi nào?",
+    "options": [
+      "Hướng của vectơ vận tốc.",
+      "Độ lớn của vectơ vị trí.",
+      "Độ lớn của vận tốc.",
+      "Khối lượng của vật."
+    ],
+    "answer": 0,
+    "explanation": "Gia tốc pháp tuyến $a_n=v^2/\\rho$ vuông góc với vận tốc và làm thay đổi hướng vận tốc. Gia tốc tiếp tuyến làm thay đổi tốc độ.",
+    "section": 1,
+    "exam": 1,
+    "sourceNumber": 7,
+    "verification": {},
+    "number": 1,
+    "id": "01-1"
+  },
+  {
+    "kind": "train_work",
+    "chapter": "02",
+    "prompt": "Đoàn tàu khối lượng $600$ tấn tăng tốc từ $18$ km/h lên $54$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?",
+    "options": [
+      "-60 MJ",
+      "120 MJ",
+      "30 MJ",
+      "60 MJ"
+    ],
+    "answer": 3,
+    "explanation": "Đổi $m=600000$ kg, $v_1=5$ m/s, $v_2=15$ m/s. Định lý động năng: $A=\\frac12m(v_2^2-v_1^2)=60\\cdot10^6$ J $=60$ MJ. Đây là công hợp lực, không riêng công lực kéo.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 8,
+    "verification": {
+      "value": 60.0,
+      "unit": "MJ",
+      "parameters": {
+        "mass": 600,
+        "v1": 18,
+        "v2": 54
+      }
+    },
+    "number": 7,
+    "id": "02-7"
+  },
+  {
+    "kind": "ideal_gas_temperature",
+    "chapter": "04",
+    "prompt": "$2$ mol khí lý tưởng có áp suất $2$ atm và thể tích $24$ lít. Lấy $1$ atm $=101325$ Pa, $R=8{,}315$ J/(mol·K). Nhiệt độ của khí xấp xỉ bao nhiêu °C?",
+    "options": [
+      "292,46 °C",
+      "9,65 °C",
+      "19,31 °C",
+      "119,31 °C"
+    ],
+    "answer": 2,
+    "explanation": "$T=pV/(nR)=2\\cdot101325\\cdot0,02/(2\\cdot8.315)\\approx 292,46$ K. Suy ra $t=T-273.15\\approx 19,31$ °C. Phải đổi lít sang m³ và atm sang Pa.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 9,
+    "verification": {
+      "value": 19.309410703547883,
+      "unit": "°C",
+      "parameters": {
+        "n": 2,
+        "pressure": 2,
+        "volume": 24
+      }
+    },
+    "number": 2,
+    "id": "04-2"
+  },
+  {
+    "kind": "rotational_energy",
+    "chapter": "03",
+    "prompt": "Vật rắn quay quanh trục cố định với mômen quán tính $I=3$ kg·m² và tốc độ góc $12$ rad/s. Động năng quay bằng bao nhiêu?",
+    "options": [
+      "432 J",
+      "-216 J",
+      "108 J",
+      "216 J"
+    ],
+    "answer": 3,
+    "explanation": "$K_q=\\frac12I\\omega^2=\\frac12\\cdot3\\cdot12^2=216$ J. Không dùng $I\\omega$ vì đó là mômen động lượng đối với trục quay.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 10,
+    "verification": {
+      "value": 216.0,
+      "unit": "J",
+      "parameters": {
+        "inertia": 3,
+        "omega": 12
+      }
+    },
+    "number": 4,
+    "id": "03-4"
+  },
+  {
+    "kind": "torque",
+    "chapter": "03",
+    "prompt": "Đĩa tròn đồng chất có khối lượng $4$ kg, bán kính $0,5$ m quay quanh trục cố định qua tâm, vuông góc mặt đĩa với gia tốc góc $8$ rad/s². Cho $I=\\frac12MR^2$. Độ lớn mômen hợp lực bằng bao nhiêu?",
+    "options": [
+      "4 N·m",
+      "-4 N·m",
+      "8 N·m",
+      "2 N·m"
+    ],
+    "answer": 0,
+    "explanation": "$I=\\frac12MR^2=0,5$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,5\\cdot8=4$ N·m. Cần phân biệt khối lượng $M$ với mômen lực.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 11,
+    "verification": {
+      "value": 4.0,
+      "unit": "N·m",
+      "parameters": {
+        "mass": 4,
+        "radius": 0.5,
+        "alpha": 8
+      }
+    },
+    "number": 5,
+    "id": "03-5"
+  },
+  {
+    "kind": "cyclic_work",
+    "chapter": "05",
+    "prompt": "Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $3600$ J. Kết luận nào đúng?",
+    "options": [
+      "Hệ nhận công 3600 J.",
+      "Hệ thực hiện công 3600 J.",
+      "Nội năng tăng 3600 J.",
+      "Công cả chu trình bằng không."
+    ],
+    "answer": 1,
+    "explanation": "Chu trình kín có $\\Delta U=0$. Với $Q=\\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $3600$ J.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 12,
+    "verification": {
+      "heat": 3600
+    },
+    "number": 5,
+    "id": "05-5"
+  },
+  {
+    "kind": "friction",
+    "chapter": "02",
+    "prompt": "Công của lực ma sát trượt khi một vật trượt trên mặt phẳng cố định nói chung có đặc điểm nào?",
+    "options": [
+      "Phụ thuộc vào đường đi của vật.",
+      "Luôn dương.",
+      "Chỉ phụ thuộc điểm đầu và điểm cuối.",
+      "Luôn bằng không."
+    ],
+    "answer": 0,
+    "explanation": "Với lực ma sát trượt có độ lớn không đổi trên mặt phẳng cố định, $A_{ms}=-\\mu Ns$. Công phụ thuộc quãng đường $s$, vì vậy lực ma sát trượt không phải lực thế.",
+    "section": 1,
+    "exam": 1,
+    "sourceNumber": 13,
+    "verification": {},
+    "number": 1,
+    "id": "02-1"
+  },
+  {
+    "kind": "vector_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm có vectơ vị trí $\\vec r=2t^2\\vec i+(7-3t)\\vec j$ (cm, s). Vectơ vận tốc tại $t=2$ s là gì?",
+    "options": [
+      "$\\vec v=8\\vec i-6\\vec j$ cm/s",
+      "$\\vec v=4\\vec i-3\\vec j$ cm/s",
+      "$\\vec v=8\\vec i-3\\vec j$ cm/s",
+      "$\\vec v=8\\vec i+3\\vec j$ cm/s"
+    ],
+    "answer": 2,
+    "explanation": "Lấy đạo hàm theo từng thành phần: $\\vec v=d\\vec r/dt=4t\\vec i-3\\vec j$. Thay $t=2$ s được $\\vec v=8\\vec i-3\\vec j$ cm/s. Đơn vị vị trí là cm nên vận tốc là cm/s.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 14,
+    "verification": {
+      "a": 2,
+      "c": 7,
+      "d": 3,
+      "t": 2
+    },
+    "number": 5,
+    "id": "01-5"
+  },
+  {
+    "kind": "state_function",
+    "chapter": "05",
+    "prompt": "Khí lý tưởng đi từ trạng thái 1 đến trạng thái 2 theo hai quá trình khác nhau. Đại lượng nào chắc chắn như nhau?",
+    "options": [
+      "Công khí thực hiện.",
+      "Nhiệt lượng trao đổi.",
+      "Cả nhiệt lượng và công.",
+      "Độ biến thiên nội năng."
+    ],
+    "answer": 3,
+    "explanation": "Nội năng là hàm trạng thái. Với khí lý tưởng, $\\Delta U=nC_V(T_2-T_1)$ chỉ phụ thuộc hai trạng thái. Nhiệt và công phụ thuộc quá trình.",
+    "section": 1,
+    "exam": 1,
+    "sourceNumber": 15,
+    "verification": {},
+    "number": 1,
+    "id": "05-1"
+  },
+  {
+    "kind": "average_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=80t-3t^2$ (rad, s). Trong khoảng từ $1$ s đến $3$ s, vật quay theo một chiều. Tốc độ góc trung bình bằng bao nhiêu?",
+    "options": [
+      "74 rad/s",
+      "62 rad/s",
+      "80 rad/s",
+      "68 rad/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega=80-6t>0$ trên khoảng đang xét nên tốc độ góc trung bình bằng $\\Delta\\theta/\\Delta t=80-3(1+3)=68$ rad/s. Nếu đảo chiều phải dùng tổng góc quay, không dùng trực tiếp độ dời góc.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 16,
+    "verification": {
+      "value": 68,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 80,
+        "b": 3,
+        "t1": 1,
+        "t2": 3
+      }
+    },
+    "number": 6,
+    "id": "03-6"
+  },
+  {
+    "kind": "engine_efficiency",
+    "chapter": "05",
+    "prompt": "Mỗi chu trình, động cơ nhận $500$ J từ nguồn nóng và thải $350$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?",
+    "options": [
+      "30 %",
+      "42,86 %",
+      "15 %",
+      "70 %"
+    ],
+    "answer": 0,
+    "explanation": "Công có ích $A=Q_n-Q_l=500-350=150$ J. Hiệu suất $\\eta=A/Q_n=(500-350)/500=30\\%$. Mẫu số là nhiệt nhận từ nguồn nóng.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 17,
+    "verification": {
+      "value": 30.0,
+      "unit": "%",
+      "parameters": {
+        "qhot": 500,
+        "qcold": 350
+      }
+    },
+    "number": 6,
+    "id": "05-6"
+  },
+  {
+    "kind": "spring_potential",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có độ cứng $400$ N/m bị nén $3$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?",
+    "options": [
+      "-180 mJ",
+      "180 mJ",
+      "360 mJ",
+      "90 mJ"
+    ],
+    "answer": 1,
+    "explanation": "$U=\\frac12kx^2=\\frac12\\cdot400\\cdot0,03^2=0,18$ J $=180$ mJ. Thế năng đều không âm khi nén hoặc dãn.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 18,
+    "verification": {
+      "value": 180.0,
+      "unit": "mJ",
+      "parameters": {
+        "k": 400,
+        "x": 0.03
+      }
+    },
+    "number": 8,
+    "id": "02-8"
+  },
+  {
+    "kind": "angular_position",
+    "chapter": "03",
+    "prompt": "Vật rắn có vận tốc góc $\\omega_z=4t-3$ (rad/s), với $t$ tính bằng giây và $\\theta(0)=2$ rad. Phương trình tọa độ góc là gì?",
+    "options": [
+      "$\\theta=4t^2-3t+2$ rad",
+      "$\\theta=2t^2-3t-2$ rad",
+      "$\\theta=2t^2+3t+2$ rad",
+      "$\\theta=2t^2-3t+2$ rad"
+    ],
+    "answer": 3,
+    "explanation": "Tích phân $d\\theta/dt=4t-3$ cho $\\theta=2t^2-3t+C$. Điều kiện đầu cho $C=2$, vậy $\\theta=2t^2-3t+2$ rad. Khi tích phân $at$, hệ số phải là $a/2$.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 19,
+    "verification": {
+      "a": 4,
+      "b": 3,
+      "theta0": 2
+    },
+    "number": 7,
+    "id": "03-7"
+  },
+  {
+    "kind": "isothermal_pressure",
+    "chapter": "04",
+    "prompt": "Nén đẳng nhiệt một lượng khí lý tưởng từ thể tích $600$ cm³, áp suất $150$ kPa xuống còn $200$ cm³. Áp suất cuối bằng bao nhiêu?",
+    "options": [
+      "150 kPa",
+      "450 kPa",
+      "50 kPa",
+      "900 kPa"
+    ],
+    "answer": 1,
+    "explanation": "Đẳng nhiệt với lượng khí không đổi: $p_1V_1=p_2V_2$. Suy ra $p_2=p_1V_1/V_2=150\\cdot600/200=450$ kPa. Hai thể tích cùng đơn vị nên có thể lấy tỉ số trực tiếp.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 20,
+    "verification": {
+      "value": 450.0,
+      "unit": "kPa",
+      "parameters": {
+        "p1": 150000.0,
+        "v1": 600,
+        "v2": 200
+      }
+    },
+    "number": 3,
+    "id": "04-3"
+  },
+  {
+    "kind": "isobaric_heat",
+    "chapter": "05",
+    "prompt": "$1$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $300$ K đến $500$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?",
+    "options": [
+      "11641 J",
+      "5820,5 J",
+      "4157,5 J",
+      "1663 J"
+    ],
+    "answer": 1,
+    "explanation": "$Q=nC_p\\Delta T=1\\cdot\\frac72\\cdot8.315\\cdot(500-300)=5820,5$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 21,
+    "verification": {
+      "value": 5820.5,
+      "unit": "J",
+      "parameters": {
+        "n": 1,
+        "t1": 300,
+        "t2": 500
+      }
+    },
+    "number": 7,
+    "id": "05-7"
+  },
+  {
+    "kind": "instant_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=3t^2-8t+2$ (rad, s). Tốc độ góc tại $t=1$ s bằng bao nhiêu?",
+    "options": [
+      "-4 rad/s",
+      "2 rad/s",
+      "-2 rad/s",
+      "4 rad/s"
+    ],
+    "answer": 1,
+    "explanation": "Vận tốc góc $\\omega=d\\theta/dt=6t-8$, nên $\\omega(1)=-2$ rad/s. Tốc độ góc là độ lớn $|\\omega|=2$ rad/s và luôn không âm.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 22,
+    "verification": {
+      "value": 2,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 3,
+        "b": 8,
+        "t": 1
+      }
+    },
+    "number": 8,
+    "id": "03-8"
+  },
+  {
+    "kind": "dot_product_work",
+    "chapter": "02",
+    "prompt": "Lực không đổi $\\vec F=12\\vec i+16\\vec j$ N làm vật dịch chuyển $\\vec s=3\\vec i+4\\vec j$ m. Công của lực bằng bao nhiêu?",
+    "options": [
+      "100 J",
+      "200 J",
+      "36 J",
+      "64 J"
+    ],
+    "answer": 0,
+    "explanation": "$A=\\vec F\\cdot\\vec s=F_xs_x+F_ys_y=12\\cdot3+16\\cdot4=100$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 23,
+    "verification": {
+      "value": 100,
+      "unit": "J",
+      "parameters": {
+        "fx": 12,
+        "fy": 16,
+        "sx": 3,
+        "sy": 4
+      }
+    },
+    "number": 9,
+    "id": "02-9"
+  },
+  {
+    "kind": "angular_definition",
+    "chapter": "03",
+    "prompt": "Vận tốc góc trung bình trong khoảng thời gian từ t₁ đến t₂ được định nghĩa thế nào?",
+    "options": [
+      "$\\bar\\omega=\\theta_1+\\theta_2$.",
+      "$\\bar\\omega=d\\theta/dt$ tại mọi thời điểm.",
+      "$\\bar\\omega=(\\omega_2-\\omega_1)/(t_2-t_1)$.",
+      "$\\bar\\omega=(\\theta_2-\\theta_1)/(t_2-t_1)$."
+    ],
+    "answer": 3,
+    "explanation": "Vận tốc góc trung bình bằng độ dời góc chia khoảng thời gian. Đạo hàm $d\\theta/dt$ là vận tốc góc tức thời; $\\Delta\\omega/\\Delta t$ là gia tốc góc trung bình.",
+    "section": 1,
+    "exam": 1,
+    "sourceNumber": 24,
+    "verification": {},
+    "number": 1,
+    "id": "03-1"
+  },
+  {
+    "kind": "trajectory",
+    "chapter": "01",
+    "prompt": "Chất điểm có $\\vec r=2t\\vec i+(6t-8t^3)\\vec j$ (cm, s). Khi $x,y$ đo bằng cm, phương trình quỹ đạo là gì?",
+    "options": [
+      "$y=3x+1x^3$",
+      "$y=6x-8x^3$",
+      "$y=3x-1x^3$",
+      "$y=3x^2-1x^3$"
+    ],
+    "answer": 2,
+    "explanation": "Từ $x=2t$ suy ra $t=x/2$. Thay vào $y=6t-8t^3$ được $y=(6/2)x-(8/2^3)x^3$, tức $y=3x-1x^3$. Cần chia hệ số bậc ba cho $2^3$, không phải $2$.",
+    "section": 2,
+    "exam": 1,
+    "sourceNumber": 25,
+    "verification": {
+      "ax": 2,
+      "by": 6,
+      "cy": 8
+    },
+    "number": 6,
+    "id": "01-6"
+  },
+  {
+    "kind": "spring_amplitude",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có $k=100$ N/m gắn với vật khối lượng $250$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $80$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?",
+    "options": [
+      "-4 cm",
+      "2 cm",
+      "8 cm",
+      "4 cm"
+    ],
+    "answer": 3,
+    "explanation": "Đổi $m=0,25$ kg, $v_0=0,8$ m/s. Bảo toàn cơ năng: $\\frac12mv_0^2=\\frac12kA^2$. Suy ra $A=v_0\\sqrt{m/k}=0,04$ m $=4$ cm. Không nhầm cm/s với m/s.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 1,
+    "verification": {
+      "value": 4.000000000000001,
+      "unit": "cm",
+      "parameters": {
+        "m": 0.25,
+        "k": 100,
+        "v": 0.8
+      }
+    },
+    "number": 10,
+    "id": "02-10"
+  },
+  {
+    "kind": "average_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm chuyển động trên trục $Ox$ theo phương trình $x=6-0,8t^3$ (m, s). Vận tốc trung bình từ $t=0$ đến $t=5$ s bằng bao nhiêu?",
+    "options": [
+      "20 m/s",
+      "-20 m/s",
+      "-60 m/s",
+      "-10 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$\\bar v=\\frac{x(5)-x(0)}{5-0}=\\frac{-0,8\\cdot 5^3}{5}=-20$ m/s. Đây là độ dời chia thời gian, không phải vận tốc tức thời $v=-3bt^2$.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 2,
+    "verification": {
+      "value": -20.0,
+      "unit": "m/s",
+      "parameters": {
+        "x0": 6,
+        "b": 0.8,
+        "t": 5
+      }
+    },
+    "number": 7,
+    "id": "01-7"
+  },
+  {
+    "kind": "adiabatic_temperature",
+    "chapter": "04",
+    "prompt": "Khí $N_2$ lý tưởng giãn nở đoạn nhiệt thuận nghịch từ $T_1=360$ K, $V_1=10$ lít đến $V_2=15$ lít. Bỏ qua kích thích dao động phân tử, lấy $\\gamma=7/5$. Nhiệt độ cuối xấp xỉ bằng bao nhiêu?",
+    "options": [
+      "360 K",
+      "540 K",
+      "240 K",
+      "306,1 K"
+    ],
+    "answer": 3,
+    "explanation": "Dùng $TV^{\\gamma-1}=\\mathrm{const}$, suy ra $T_2=T_1(V_1/V_2)^{0.4}=360(10/15)^{0.4}\\approx 306,1$ K. Giãn nở đoạn nhiệt làm khí lạnh đi.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 3,
+    "verification": {
+      "value": 306.1018801501898,
+      "unit": "K",
+      "parameters": {
+        "temp": 360,
+        "vi": 10,
+        "vf": 15
+      }
+    },
+    "number": 4,
+    "id": "04-4"
+  },
+  {
+    "kind": "spring_work",
+    "chapter": "02",
+    "prompt": "Lò xo có độ cứng $k=800$ N/m. Khi độ dãn giảm từ $8$ cm xuống $4$ cm, công của lực đàn hồi là bao nhiêu?",
+    "options": [
+      "0,96 J",
+      "3,84 J",
+      "1,92 J",
+      "-1,92 J"
+    ],
+    "answer": 2,
+    "explanation": "Công lực đàn hồi $A=U_1-U_2=\\frac12k(x_1^2-x_2^2)=\\frac12\\cdot800(0,08^2-0,04^2)=1,92$ J. Công dương vì thế năng đàn hồi giảm.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 4,
+    "verification": {
+      "value": 1.9200000000000002,
+      "unit": "J",
+      "parameters": {
+        "k": 800,
+        "xi": 0.08,
+        "xf": 0.04
+      }
+    },
+    "number": 11,
+    "id": "02-11"
+  },
+  {
+    "kind": "carnot",
+    "chapter": "05",
+    "prompt": "Động cơ Carnot hoạt động giữa nguồn nóng $1000$ K và nguồn lạnh $300$ K. Hiệu suất lý tưởng bằng bao nhiêu?",
+    "options": [
+      "70 %",
+      "30 %",
+      "35 %",
+      "23,08 %"
+    ],
+    "answer": 0,
+    "explanation": "$\\eta_C=1-T_l/T_n=1-300/1000=0,7=70\\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 5,
+    "verification": {
+      "value": 70.0,
+      "unit": "%",
+      "parameters": {
+        "hot": 1000,
+        "cold": 300
+      }
+    },
+    "number": 8,
+    "id": "05-8"
+  },
+  {
+    "kind": "free_fall_energy",
+    "chapter": "02",
+    "prompt": "Thả rơi vật khối lượng $250$ g từ độ cao $8$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?",
+    "options": [
+      "10 J",
+      "40 J",
+      "20 J",
+      "20000 J"
+    ],
+    "answer": 2,
+    "explanation": "Cơ năng bảo toàn: $E=mgh=0,25\\cdot10\\cdot8=20$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 6,
+    "verification": {
+      "value": 20.0,
+      "unit": "J",
+      "parameters": {
+        "m": 0.25,
+        "h": 8
+      }
+    },
+    "number": 12,
+    "id": "02-12"
+  },
+  {
+    "kind": "normal_acceleration",
+    "chapter": "01",
+    "prompt": "Một vật chuyển động tròn đều. Phát biểu nào về gia tốc của vật là đúng?",
+    "options": [
+      "Gia tốc khác không và hướng vào tâm quỹ đạo.",
+      "Gia tốc luôn cùng chiều vận tốc.",
+      "Gia tốc bằng không vì tốc độ không đổi.",
+      "Gia tốc hướng ra xa tâm quỹ đạo."
+    ],
+    "answer": 0,
+    "explanation": "Tốc độ không đổi nên $a_t=0$, nhưng hướng vận tốc đổi liên tục nên $a_n=v^2/r>0$ hướng vào tâm.",
+    "section": 1,
+    "exam": 2,
+    "sourceNumber": 7,
+    "verification": {},
+    "number": 2,
+    "id": "01-2"
+  },
+  {
+    "kind": "train_work",
+    "chapter": "02",
+    "prompt": "Đoàn tàu khối lượng $400$ tấn tăng tốc từ $36$ km/h lên $72$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?",
+    "options": [
+      "30 MJ",
+      "-60 MJ",
+      "60 MJ",
+      "120 MJ"
+    ],
+    "answer": 2,
+    "explanation": "Đổi $m=400000$ kg, $v_1=10$ m/s, $v_2=20$ m/s. Định lý động năng: $A=\\frac12m(v_2^2-v_1^2)=60\\cdot10^6$ J $=60$ MJ. Đây là công hợp lực, không riêng công lực kéo.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 8,
+    "verification": {
+      "value": 60.0,
+      "unit": "MJ",
+      "parameters": {
+        "mass": 400,
+        "v1": 36,
+        "v2": 72
+      }
+    },
+    "number": 13,
+    "id": "02-13"
+  },
+  {
+    "kind": "ideal_gas_temperature",
+    "chapter": "04",
+    "prompt": "$3$ mol khí lý tưởng có áp suất $2,5$ atm và thể tích $30$ lít. Lấy $1$ atm $=101325$ Pa, $R=8{,}315$ J/(mol·K). Nhiệt độ của khí xấp xỉ bao nhiêu °C?",
+    "options": [
+      "304,65 °C",
+      "131,5 °C",
+      "15,75 °C",
+      "31,5 °C"
+    ],
+    "answer": 3,
+    "explanation": "$T=pV/(nR)=2,5\\cdot101325\\cdot0,03/(3\\cdot8.315)\\approx 304,65$ K. Suy ra $t=T-273.15\\approx 31,5$ °C. Phải đổi lít sang m³ và atm sang Pa.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 9,
+    "verification": {
+      "value": 31.495219482862296,
+      "unit": "°C",
+      "parameters": {
+        "n": 3,
+        "pressure": 2.5,
+        "volume": 30
+      }
+    },
+    "number": 5,
+    "id": "04-5"
+  },
+  {
+    "kind": "rotational_energy",
+    "chapter": "03",
+    "prompt": "Vật rắn quay quanh trục cố định với mômen quán tính $I=1,5$ kg·m² và tốc độ góc $20$ rad/s. Động năng quay bằng bao nhiêu?",
+    "options": [
+      "600 J",
+      "300 J",
+      "150 J",
+      "-300 J"
+    ],
+    "answer": 1,
+    "explanation": "$K_q=\\frac12I\\omega^2=\\frac12\\cdot1,5\\cdot20^2=300$ J. Không dùng $I\\omega$ vì đó là mômen động lượng đối với trục quay.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 10,
+    "verification": {
+      "value": 300.0,
+      "unit": "J",
+      "parameters": {
+        "inertia": 1.5,
+        "omega": 20
+      }
+    },
+    "number": 9,
+    "id": "03-9"
+  },
+  {
+    "kind": "torque",
+    "chapter": "03",
+    "prompt": "Đĩa tròn đồng chất có khối lượng $3$ kg, bán kính $0,4$ m quay quanh trục cố định qua tâm, vuông góc mặt đĩa với gia tốc góc $10$ rad/s². Cho $I=\\frac12MR^2$. Độ lớn mômen hợp lực bằng bao nhiêu?",
+    "options": [
+      "4,8 N·m",
+      "-2,4 N·m",
+      "2,4 N·m",
+      "1,2 N·m"
+    ],
+    "answer": 2,
+    "explanation": "$I=\\frac12MR^2=0,24$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,24\\cdot10=2,4$ N·m. Cần phân biệt khối lượng $M$ với mômen lực.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 11,
+    "verification": {
+      "value": 2.4000000000000004,
+      "unit": "N·m",
+      "parameters": {
+        "mass": 3,
+        "radius": 0.4,
+        "alpha": 10
+      }
+    },
+    "number": 10,
+    "id": "03-10"
+  },
+  {
+    "kind": "cyclic_work",
+    "chapter": "05",
+    "prompt": "Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $2800$ J. Kết luận nào đúng?",
+    "options": [
+      "Công cả chu trình bằng không.",
+      "Hệ thực hiện công 2800 J.",
+      "Nội năng tăng 2800 J.",
+      "Hệ nhận công 2800 J."
+    ],
+    "answer": 1,
+    "explanation": "Chu trình kín có $\\Delta U=0$. Với $Q=\\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $2800$ J.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 12,
+    "verification": {
+      "heat": 2800
+    },
+    "number": 9,
+    "id": "05-9"
+  },
+  {
+    "kind": "friction",
+    "chapter": "02",
+    "prompt": "Trên mặt phẳng ngang cố định, cùng một vật trượt giữa hai điểm theo hai đường có độ dài khác nhau; hệ số ma sát không đổi. Kết luận nào đúng?",
+    "options": [
+      "Công ma sát chỉ do độ cao hai đầu quyết định.",
+      "Đường dài hơn có công ma sát âm với độ lớn lớn hơn.",
+      "Công ma sát trên hai đường luôn bằng nhau.",
+      "Đường dài hơn có công ma sát dương."
+    ],
+    "answer": 1,
+    "explanation": "$N=mg$ và $A_{ms}=-\\mu mgs$. Quãng đường càng dài thì độ lớn công cản càng lớn. Giả sử vật trượt suốt đường và mặt phẳng đứng yên.",
+    "section": 1,
+    "exam": 2,
+    "sourceNumber": 13,
+    "verification": {},
+    "number": 2,
+    "id": "02-2"
+  },
+  {
+    "kind": "vector_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm có vectơ vị trí $\\vec r=3t^2\\vec i+(4-2t)\\vec j$ (cm, s). Vectơ vận tốc tại $t=1$ s là gì?",
+    "options": [
+      "$\\vec v=3\\vec i-2\\vec j$ cm/s",
+      "$\\vec v=6\\vec i-4\\vec j$ cm/s",
+      "$\\vec v=6\\vec i-2\\vec j$ cm/s",
+      "$\\vec v=6\\vec i+2\\vec j$ cm/s"
+    ],
+    "answer": 2,
+    "explanation": "Lấy đạo hàm theo từng thành phần: $\\vec v=d\\vec r/dt=6t\\vec i-2\\vec j$. Thay $t=1$ s được $\\vec v=6\\vec i-2\\vec j$ cm/s. Đơn vị vị trí là cm nên vận tốc là cm/s.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 14,
+    "verification": {
+      "a": 3,
+      "c": 4,
+      "d": 2,
+      "t": 1
+    },
+    "number": 8,
+    "id": "01-8"
+  },
+  {
+    "kind": "state_function",
+    "chapter": "05",
+    "prompt": "Một lượng khí lý tưởng trở về đúng trạng thái ban đầu sau một chu trình. Đại lượng nào bằng không?",
+    "options": [
+      "Tổng công luôn bằng không.",
+      "Độ biến thiên nội năng cả chu trình.",
+      "Tổng nhiệt lượng trao đổi luôn bằng không.",
+      "Nhiệt lượng nhận từ nguồn nóng luôn bằng không."
+    ],
+    "answer": 1,
+    "explanation": "$U$ là hàm trạng thái nên trở về trạng thái đầu cho $\\Delta U=0$. Nhiệt và công cả chu trình vẫn có thể khác không và thỏa mãn $Q=A$.",
+    "section": 1,
+    "exam": 2,
+    "sourceNumber": 15,
+    "verification": {},
+    "number": 2,
+    "id": "05-2"
+  },
+  {
+    "kind": "average_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=100t-4t^2$ (rad, s). Trong khoảng từ $2$ s đến $4$ s, vật quay theo một chiều. Tốc độ góc trung bình bằng bao nhiêu?",
+    "options": [
+      "84 rad/s",
+      "100 rad/s",
+      "68 rad/s",
+      "76 rad/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega=100-8t>0$ trên khoảng đang xét nên tốc độ góc trung bình bằng $\\Delta\\theta/\\Delta t=100-4(2+4)=76$ rad/s. Nếu đảo chiều phải dùng tổng góc quay, không dùng trực tiếp độ dời góc.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 16,
+    "verification": {
+      "value": 76,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 100,
+        "b": 4,
+        "t1": 2,
+        "t2": 4
+      }
+    },
+    "number": 11,
+    "id": "03-11"
+  },
+  {
+    "kind": "engine_efficiency",
+    "chapter": "05",
+    "prompt": "Mỗi chu trình, động cơ nhận $800$ J từ nguồn nóng và thải $600$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?",
+    "options": [
+      "12,5 %",
+      "33,33 %",
+      "75 %",
+      "25 %"
+    ],
+    "answer": 3,
+    "explanation": "Công có ích $A=Q_n-Q_l=800-600=200$ J. Hiệu suất $\\eta=A/Q_n=(800-600)/800=25\\%$. Mẫu số là nhiệt nhận từ nguồn nóng.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 17,
+    "verification": {
+      "value": 25.0,
+      "unit": "%",
+      "parameters": {
+        "qhot": 800,
+        "qcold": 600
+      }
+    },
+    "number": 10,
+    "id": "05-10"
+  },
+  {
+    "kind": "spring_potential",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có độ cứng $200$ N/m bị nén $4$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?",
+    "options": [
+      "160 mJ",
+      "80 mJ",
+      "-160 mJ",
+      "320 mJ"
+    ],
+    "answer": 0,
+    "explanation": "$U=\\frac12kx^2=\\frac12\\cdot200\\cdot0,04^2=0,16$ J $=160$ mJ. Thế năng đều không âm khi nén hoặc dãn.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 18,
+    "verification": {
+      "value": 160.0,
+      "unit": "mJ",
+      "parameters": {
+        "k": 200,
+        "x": 0.04
+      }
+    },
+    "number": 14,
+    "id": "02-14"
+  },
+  {
+    "kind": "angular_position",
+    "chapter": "03",
+    "prompt": "Vật rắn có vận tốc góc $\\omega_z=6t-4$ (rad/s), với $t$ tính bằng giây và $\\theta(0)=7$ rad. Phương trình tọa độ góc là gì?",
+    "options": [
+      "$\\theta=3t^2-4t+7$ rad",
+      "$\\theta=6t^2-4t+7$ rad",
+      "$\\theta=3t^2-4t-7$ rad",
+      "$\\theta=3t^2+4t+7$ rad"
+    ],
+    "answer": 0,
+    "explanation": "Tích phân $d\\theta/dt=6t-4$ cho $\\theta=3t^2-4t+C$. Điều kiện đầu cho $C=7$, vậy $\\theta=3t^2-4t+7$ rad. Khi tích phân $at$, hệ số phải là $a/2$.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 19,
+    "verification": {
+      "a": 6,
+      "b": 4,
+      "theta0": 7
+    },
+    "number": 12,
+    "id": "03-12"
+  },
+  {
+    "kind": "isothermal_pressure",
+    "chapter": "04",
+    "prompt": "Nén đẳng nhiệt một lượng khí lý tưởng từ thể tích $800$ cm³, áp suất $240$ kPa xuống còn $200$ cm³. Áp suất cuối bằng bao nhiêu?",
+    "options": [
+      "960 kPa",
+      "240 kPa",
+      "60 kPa",
+      "1920 kPa"
+    ],
+    "answer": 0,
+    "explanation": "Đẳng nhiệt với lượng khí không đổi: $p_1V_1=p_2V_2$. Suy ra $p_2=p_1V_1/V_2=240\\cdot800/200=960$ kPa. Hai thể tích cùng đơn vị nên có thể lấy tỉ số trực tiếp.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 20,
+    "verification": {
+      "value": 960.0,
+      "unit": "kPa",
+      "parameters": {
+        "p1": 240000.0,
+        "v1": 800,
+        "v2": 200
+      }
+    },
+    "number": 6,
+    "id": "04-6"
+  },
+  {
+    "kind": "isobaric_heat",
+    "chapter": "05",
+    "prompt": "$2$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $280$ K đến $340$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?",
+    "options": [
+      "997,8 J",
+      "6984,6 J",
+      "2494,5 J",
+      "3492,3 J"
+    ],
+    "answer": 3,
+    "explanation": "$Q=nC_p\\Delta T=2\\cdot\\frac72\\cdot8.315\\cdot(340-280)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 21,
+    "verification": {
+      "value": 3492.2999999999997,
+      "unit": "J",
+      "parameters": {
+        "n": 2,
+        "t1": 280,
+        "t2": 340
+      }
+    },
+    "number": 11,
+    "id": "05-11"
+  },
+  {
+    "kind": "instant_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=2t^2-11t+2$ (rad, s). Tốc độ góc tại $t=2$ s bằng bao nhiêu?",
+    "options": [
+      "6 rad/s",
+      "-3 rad/s",
+      "-6 rad/s",
+      "3 rad/s"
+    ],
+    "answer": 3,
+    "explanation": "Vận tốc góc $\\omega=d\\theta/dt=4t-11$, nên $\\omega(2)=-3$ rad/s. Tốc độ góc là độ lớn $|\\omega|=3$ rad/s và luôn không âm.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 22,
+    "verification": {
+      "value": 3,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 2,
+        "b": 11,
+        "t": 2
+      }
+    },
+    "number": 13,
+    "id": "03-13"
+  },
+  {
+    "kind": "dot_product_work",
+    "chapter": "02",
+    "prompt": "Lực không đổi $\\vec F=15\\vec i+20\\vec j$ N làm vật dịch chuyển $\\vec s=4\\vec i+2\\vec j$ m. Công của lực bằng bao nhiêu?",
+    "options": [
+      "200 J",
+      "100 J",
+      "40 J",
+      "60 J"
+    ],
+    "answer": 1,
+    "explanation": "$A=\\vec F\\cdot\\vec s=F_xs_x+F_ys_y=15\\cdot4+20\\cdot2=100$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 23,
+    "verification": {
+      "value": 100,
+      "unit": "J",
+      "parameters": {
+        "fx": 15,
+        "fy": 20,
+        "sx": 4,
+        "sy": 2
+      }
+    },
+    "number": 15,
+    "id": "02-15"
+  },
+  {
+    "kind": "angular_definition",
+    "chapter": "03",
+    "prompt": "Một bánh xe quay rồi đổi chiều trong khoảng khảo sát. Đại lượng nào bằng độ dời góc chia khoảng thời gian?",
+    "options": [
+      "Vận tốc góc trung bình.",
+      "Gia tốc góc tức thời.",
+      "Mômen động lượng.",
+      "Tốc độ góc trung bình luôn không âm."
+    ],
+    "answer": 0,
+    "explanation": "$\\bar\\omega=\\Delta\\theta/\\Delta t$ có thể mang dấu hoặc bằng không. Tốc độ góc trung bình bằng tổng góc quay chia thời gian nên khác $|\\bar\\omega|$ nếu có đổi chiều.",
+    "section": 1,
+    "exam": 2,
+    "sourceNumber": 24,
+    "verification": {},
+    "number": 2,
+    "id": "03-2"
+  },
+  {
+    "kind": "trajectory",
+    "chapter": "01",
+    "prompt": "Chất điểm có $\\vec r=4t\\vec i+(8t-64t^3)\\vec j$ (cm, s). Khi $x,y$ đo bằng cm, phương trình quỹ đạo là gì?",
+    "options": [
+      "$y=2x-1x^3$",
+      "$y=8x-64x^3$",
+      "$y=2x+1x^3$",
+      "$y=2x^2-1x^3$"
+    ],
+    "answer": 0,
+    "explanation": "Từ $x=4t$ suy ra $t=x/4$. Thay vào $y=8t-64t^3$ được $y=(8/4)x-(64/4^3)x^3$, tức $y=2x-1x^3$. Cần chia hệ số bậc ba cho $4^3$, không phải $4$.",
+    "section": 2,
+    "exam": 2,
+    "sourceNumber": 25,
+    "verification": {
+      "ax": 4,
+      "by": 8,
+      "cy": 64
+    },
+    "number": 9,
+    "id": "01-9"
+  },
+  {
+    "kind": "spring_amplitude",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có $k=64$ N/m gắn với vật khối lượng $160$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $120$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?",
+    "options": [
+      "3 cm",
+      "12 cm",
+      "6 cm",
+      "-6 cm"
+    ],
+    "answer": 2,
+    "explanation": "Đổi $m=0,16$ kg, $v_0=1,2$ m/s. Bảo toàn cơ năng: $\\frac12mv_0^2=\\frac12kA^2$. Suy ra $A=v_0\\sqrt{m/k}=0,06$ m $=6$ cm. Không nhầm cm/s với m/s.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 1,
+    "verification": {
+      "value": 6.0,
+      "unit": "cm",
+      "parameters": {
+        "m": 0.16,
+        "k": 64,
+        "v": 1.2
+      }
+    },
+    "number": 16,
+    "id": "02-16"
+  },
+  {
+    "kind": "average_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm chuyển động trên trục $Ox$ theo phương trình $x=2-1,5t^3$ (m, s). Vận tốc trung bình từ $t=0$ đến $t=3$ s bằng bao nhiêu?",
+    "options": [
+      "13,5 m/s",
+      "-6,75 m/s",
+      "-40,5 m/s",
+      "-13,5 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\bar v=\\frac{x(3)-x(0)}{3-0}=\\frac{-1,5\\cdot 3^3}{3}=-13,5$ m/s. Đây là độ dời chia thời gian, không phải vận tốc tức thời $v=-3bt^2$.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 2,
+    "verification": {
+      "value": -13.5,
+      "unit": "m/s",
+      "parameters": {
+        "x0": 2,
+        "b": 1.5,
+        "t": 3
+      }
+    },
+    "number": 10,
+    "id": "01-10"
+  },
+  {
+    "kind": "adiabatic_temperature",
+    "chapter": "04",
+    "prompt": "Khí $N_2$ lý tưởng giãn nở đoạn nhiệt thuận nghịch từ $T_1=300$ K, $V_1=8$ lít đến $V_2=16$ lít. Bỏ qua kích thích dao động phân tử, lấy $\\gamma=7/5$. Nhiệt độ cuối xấp xỉ bằng bao nhiêu?",
+    "options": [
+      "227,36 K",
+      "150 K",
+      "300 K",
+      "600 K"
+    ],
+    "answer": 0,
+    "explanation": "Dùng $TV^{\\gamma-1}=\\mathrm{const}$, suy ra $T_2=T_1(V_1/V_2)^{0.4}=300(8/16)^{0.4}\\approx 227,36$ K. Giãn nở đoạn nhiệt làm khí lạnh đi.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 3,
+    "verification": {
+      "value": 227.3574849765597,
+      "unit": "K",
+      "parameters": {
+        "temp": 300,
+        "vi": 8,
+        "vf": 16
+      }
+    },
+    "number": 7,
+    "id": "04-7"
+  },
+  {
+    "kind": "spring_work",
+    "chapter": "02",
+    "prompt": "Lò xo có độ cứng $k=400$ N/m. Khi độ dãn giảm từ $12$ cm xuống $6$ cm, công của lực đàn hồi là bao nhiêu?",
+    "options": [
+      "-2,16 J",
+      "1,08 J",
+      "2,16 J",
+      "4,32 J"
+    ],
+    "answer": 2,
+    "explanation": "Công lực đàn hồi $A=U_1-U_2=\\frac12k(x_1^2-x_2^2)=\\frac12\\cdot400(0,12^2-0,06^2)=2,16$ J. Công dương vì thế năng đàn hồi giảm.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 4,
+    "verification": {
+      "value": 2.16,
+      "unit": "J",
+      "parameters": {
+        "k": 400,
+        "xi": 0.12,
+        "xf": 0.06
+      }
+    },
+    "number": 17,
+    "id": "02-17"
+  },
+  {
+    "kind": "carnot",
+    "chapter": "05",
+    "prompt": "Động cơ Carnot hoạt động giữa nguồn nóng $750$ K và nguồn lạnh $450$ K. Hiệu suất lý tưởng bằng bao nhiêu?",
+    "options": [
+      "40 %",
+      "60 %",
+      "20 %",
+      "37,5 %"
+    ],
+    "answer": 0,
+    "explanation": "$\\eta_C=1-T_l/T_n=1-450/750=0,4=40\\%$. Công thức dùng nhiệt độ tuyệt đối Kelvin.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 5,
+    "verification": {
+      "value": 40.0,
+      "unit": "%",
+      "parameters": {
+        "hot": 750,
+        "cold": 450
+      }
+    },
+    "number": 12,
+    "id": "05-12"
+  },
+  {
+    "kind": "free_fall_energy",
+    "chapter": "02",
+    "prompt": "Thả rơi vật khối lượng $600$ g từ độ cao $5$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?",
+    "options": [
+      "30 J",
+      "30000 J",
+      "15 J",
+      "60 J"
+    ],
+    "answer": 0,
+    "explanation": "Cơ năng bảo toàn: $E=mgh=0,6\\cdot10\\cdot5=30$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 6,
+    "verification": {
+      "value": 30.0,
+      "unit": "J",
+      "parameters": {
+        "m": 0.6,
+        "h": 5
+      }
+    },
+    "number": 18,
+    "id": "02-18"
+  },
+  {
+    "kind": "normal_acceleration",
+    "chapter": "01",
+    "prompt": "Trong chuyển động cong, thành phần gia tốc nào trực tiếp làm thay đổi độ lớn của vận tốc?",
+    "options": [
+      "Cả hai thành phần luôn bằng không.",
+      "Thành phần pháp tuyến.",
+      "Chỉ thành phần hướng về gốc tọa độ.",
+      "Thành phần tiếp tuyến."
+    ],
+    "answer": 3,
+    "explanation": "$a_t=dv/dt$ với $v$ là tốc độ. Thành phần pháp tuyến chỉ làm đổi hướng vận tốc.",
+    "section": 1,
+    "exam": 3,
+    "sourceNumber": 7,
+    "verification": {},
+    "number": 3,
+    "id": "01-3"
+  },
+  {
+    "kind": "train_work",
+    "chapter": "02",
+    "prompt": "Đoàn tàu khối lượng $500$ tấn tăng tốc từ $18$ km/h lên $36$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?",
+    "options": [
+      "18,75 MJ",
+      "37,5 MJ",
+      "9,38 MJ",
+      "-18,75 MJ"
+    ],
+    "answer": 0,
+    "explanation": "Đổi $m=500000$ kg, $v_1=5$ m/s, $v_2=10$ m/s. Định lý động năng: $A=\\frac12m(v_2^2-v_1^2)=18,75\\cdot10^6$ J $=18,75$ MJ. Đây là công hợp lực, không riêng công lực kéo.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 8,
+    "verification": {
+      "value": 18.75,
+      "unit": "MJ",
+      "parameters": {
+        "mass": 500,
+        "v1": 18,
+        "v2": 36
+      }
+    },
+    "number": 19,
+    "id": "02-19"
+  },
+  {
+    "kind": "ideal_gas_temperature",
+    "chapter": "04",
+    "prompt": "$1,5$ mol khí lý tưởng có áp suất $1,2$ atm và thể tích $36$ lít. Lấy $1$ atm $=101325$ Pa, $R=8{,}315$ J/(mol·K). Nhiệt độ của khí xấp xỉ bao nhiêu °C?",
+    "options": [
+      "77,8 °C",
+      "38,9 °C",
+      "177,8 °C",
+      "350,95 °C"
+    ],
+    "answer": 0,
+    "explanation": "$T=pV/(nR)=1,2\\cdot101325\\cdot0,04/(1,5\\cdot8.315)\\approx 350,95$ K. Suy ra $t=T-273.15\\approx 77,8$ °C. Phải đổi lít sang m³ và atm sang Pa.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 9,
+    "verification": {
+      "value": 77.80129284425738,
+      "unit": "°C",
+      "parameters": {
+        "n": 1.5,
+        "pressure": 1.2,
+        "volume": 36
+      }
+    },
+    "number": 8,
+    "id": "04-8"
+  },
+  {
+    "kind": "rotational_energy",
+    "chapter": "03",
+    "prompt": "Vật rắn quay quanh trục cố định với mômen quán tính $I=4$ kg·m² và tốc độ góc $15$ rad/s. Động năng quay bằng bao nhiêu?",
+    "options": [
+      "450 J",
+      "-450 J",
+      "900 J",
+      "225 J"
+    ],
+    "answer": 0,
+    "explanation": "$K_q=\\frac12I\\omega^2=\\frac12\\cdot4\\cdot15^2=450$ J. Không dùng $I\\omega$ vì đó là mômen động lượng đối với trục quay.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 10,
+    "verification": {
+      "value": 450.0,
+      "unit": "J",
+      "parameters": {
+        "inertia": 4,
+        "omega": 15
+      }
+    },
+    "number": 14,
+    "id": "03-14"
+  },
+  {
+    "kind": "torque",
+    "chapter": "03",
+    "prompt": "Đĩa tròn đồng chất có khối lượng $5$ kg, bán kính $0,6$ m quay quanh trục cố định qua tâm, vuông góc mặt đĩa với gia tốc góc $4$ rad/s². Cho $I=\\frac12MR^2$. Độ lớn mômen hợp lực bằng bao nhiêu?",
+    "options": [
+      "7,2 N·m",
+      "1,8 N·m",
+      "3,6 N·m",
+      "-3,6 N·m"
+    ],
+    "answer": 2,
+    "explanation": "$I=\\frac12MR^2=0,9$ kg·m². Mômen hợp lực $\\tau=I\\alpha=0,9\\cdot4=3,6$ N·m. Cần phân biệt khối lượng $M$ với mômen lực.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 11,
+    "verification": {
+      "value": 3.5999999999999996,
+      "unit": "N·m",
+      "parameters": {
+        "mass": 5,
+        "radius": 0.6,
+        "alpha": 4
+      }
+    },
+    "number": 15,
+    "id": "03-15"
+  },
+  {
+    "kind": "cyclic_work",
+    "chapter": "05",
+    "prompt": "Một hệ khí thực hiện chu trình kín theo chiều kim đồng hồ trên đồ thị $p$–$V$, với $V$ trên trục ngang và $p$ trên trục đứng. Độ lớn nhiệt lượng tổng cộng trao đổi trong chu trình là $5400$ J. Kết luận nào đúng?",
+    "options": [
+      "Hệ nhận công 5400 J.",
+      "Nội năng tăng 5400 J.",
+      "Hệ thực hiện công 5400 J.",
+      "Công cả chu trình bằng không."
+    ],
+    "answer": 2,
+    "explanation": "Chu trình kín có $\\Delta U=0$. Với $Q=\\Delta U+A$, suy ra $Q=A$. Chu trình thuận chiều kim đồng hồ trên đồ thị $p$–$V$ cho $A>0$ nên hệ nhận nhiệt tổng cộng và thực hiện công $5400$ J.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 12,
+    "verification": {
+      "heat": 5400
+    },
+    "number": 13,
+    "id": "05-13"
+  },
+  {
+    "kind": "friction",
+    "chapter": "02",
+    "prompt": "Trong các lực sau, lực nào không phải là lực thế?",
+    "options": [
+      "Lực đàn hồi của lò xo lý tưởng.",
+      "Lực hấp dẫn Newton.",
+      "Lực ma sát trượt.",
+      "Trọng lực gần mặt đất."
+    ],
+    "answer": 2,
+    "explanation": "Lực thế có công chỉ phụ thuộc hai đầu quỹ đạo. Công ma sát trượt phụ thuộc đường đi nên không thể gán cho nó một thế năng chỉ phụ thuộc vị trí.",
+    "section": 1,
+    "exam": 3,
+    "sourceNumber": 13,
+    "verification": {},
+    "number": 3,
+    "id": "02-3"
+  },
+  {
+    "kind": "vector_velocity",
+    "chapter": "01",
+    "prompt": "Chất điểm có vectơ vị trí $\\vec r=1,5t^2\\vec i+(8-5t)\\vec j$ (cm, s). Vectơ vận tốc tại $t=2$ s là gì?",
+    "options": [
+      "$\\vec v=6\\vec i-10\\vec j$ cm/s",
+      "$\\vec v=3\\vec i-5\\vec j$ cm/s",
+      "$\\vec v=6\\vec i-5\\vec j$ cm/s",
+      "$\\vec v=6\\vec i+5\\vec j$ cm/s"
+    ],
+    "answer": 2,
+    "explanation": "Lấy đạo hàm theo từng thành phần: $\\vec v=d\\vec r/dt=3t\\vec i-5\\vec j$. Thay $t=2$ s được $\\vec v=6\\vec i-5\\vec j$ cm/s. Đơn vị vị trí là cm nên vận tốc là cm/s.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 14,
+    "verification": {
+      "a": 1.5,
+      "c": 8,
+      "d": 5,
+      "t": 2
+    },
+    "number": 11,
+    "id": "01-11"
+  },
+  {
+    "kind": "state_function",
+    "chapter": "05",
+    "prompt": "Với một lượng khí lý tưởng xác định và nhiệt dung không đổi, nội năng phụ thuộc vào đại lượng nào?",
+    "options": [
+      "Chỉ thể tích của khí.",
+      "Chỉ áp suất của khí.",
+      "Độ dài đường đi trên đồ thị p–V.",
+      "Nhiệt độ tuyệt đối của khí."
+    ],
+    "answer": 3,
+    "explanation": "Mô hình khí lý tưởng có $U=nC_VT$ cộng một hằng số mốc. Với lượng khí và loại khí cố định, nội năng chỉ phụ thuộc nhiệt độ.",
+    "section": 1,
+    "exam": 3,
+    "sourceNumber": 15,
+    "verification": {},
+    "number": 3,
+    "id": "05-3"
+  },
+  {
+    "kind": "average_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=90t-2t^2$ (rad, s). Trong khoảng từ $1$ s đến $4$ s, vật quay theo một chiều. Tốc độ góc trung bình bằng bao nhiêu?",
+    "options": [
+      "80 rad/s",
+      "74 rad/s",
+      "90 rad/s",
+      "86 rad/s"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega=90-4t>0$ trên khoảng đang xét nên tốc độ góc trung bình bằng $\\Delta\\theta/\\Delta t=90-2(1+4)=80$ rad/s. Nếu đảo chiều phải dùng tổng góc quay, không dùng trực tiếp độ dời góc.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 16,
+    "verification": {
+      "value": 80,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 90,
+        "b": 2,
+        "t1": 1,
+        "t2": 4
+      }
+    },
+    "number": 16,
+    "id": "03-16"
+  },
+  {
+    "kind": "engine_efficiency",
+    "chapter": "05",
+    "prompt": "Mỗi chu trình, động cơ nhận $900$ J từ nguồn nóng và thải $540$ J cho nguồn lạnh. Hiệu suất của động cơ bằng bao nhiêu?",
+    "options": [
+      "20 %",
+      "40 %",
+      "60 %",
+      "66,67 %"
+    ],
+    "answer": 1,
+    "explanation": "Công có ích $A=Q_n-Q_l=900-540=360$ J. Hiệu suất $\\eta=A/Q_n=(900-540)/900=40\\%$. Mẫu số là nhiệt nhận từ nguồn nóng.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 17,
+    "verification": {
+      "value": 40.0,
+      "unit": "%",
+      "parameters": {
+        "qhot": 900,
+        "qcold": 540
+      }
+    },
+    "number": 14,
+    "id": "05-14"
+  },
+  {
+    "kind": "spring_potential",
+    "chapter": "02",
+    "prompt": "Lò xo lý tưởng có độ cứng $600$ N/m bị nén $2$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?",
+    "options": [
+      "240 mJ",
+      "120 mJ",
+      "60 mJ",
+      "-120 mJ"
+    ],
+    "answer": 1,
+    "explanation": "$U=\\frac12kx^2=\\frac12\\cdot600\\cdot0,02^2=0,12$ J $=120$ mJ. Thế năng đều không âm khi nén hoặc dãn.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 18,
+    "verification": {
+      "value": 120.0,
+      "unit": "mJ",
+      "parameters": {
+        "k": 600,
+        "x": 0.02
+      }
+    },
+    "number": 20,
+    "id": "02-20"
+  },
+  {
+    "kind": "angular_position",
+    "chapter": "03",
+    "prompt": "Vật rắn có vận tốc góc $\\omega_z=8t-5$ (rad/s), với $t$ tính bằng giây và $\\theta(0)=3$ rad. Phương trình tọa độ góc là gì?",
+    "options": [
+      "$\\theta=8t^2-5t+3$ rad",
+      "$\\theta=4t^2-5t+3$ rad",
+      "$\\theta=4t^2-5t-3$ rad",
+      "$\\theta=4t^2+5t+3$ rad"
+    ],
+    "answer": 1,
+    "explanation": "Tích phân $d\\theta/dt=8t-5$ cho $\\theta=4t^2-5t+C$. Điều kiện đầu cho $C=3$, vậy $\\theta=4t^2-5t+3$ rad. Khi tích phân $at$, hệ số phải là $a/2$.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 19,
+    "verification": {
+      "a": 8,
+      "b": 5,
+      "theta0": 3
+    },
+    "number": 17,
+    "id": "03-17"
+  },
+  {
+    "kind": "isothermal_pressure",
+    "chapter": "04",
+    "prompt": "Nén đẳng nhiệt một lượng khí lý tưởng từ thể tích $900$ cm³, áp suất $120$ kPa xuống còn $300$ cm³. Áp suất cuối bằng bao nhiêu?",
+    "options": [
+      "720 kPa",
+      "360 kPa",
+      "40 kPa",
+      "120 kPa"
+    ],
+    "answer": 1,
+    "explanation": "Đẳng nhiệt với lượng khí không đổi: $p_1V_1=p_2V_2$. Suy ra $p_2=p_1V_1/V_2=120\\cdot900/300=360$ kPa. Hai thể tích cùng đơn vị nên có thể lấy tỉ số trực tiếp.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 20,
+    "verification": {
+      "value": 360.0,
+      "unit": "kPa",
+      "parameters": {
+        "p1": 120000.0,
+        "v1": 900,
+        "v2": 300
+      }
+    },
+    "number": 9,
+    "id": "04-9"
+  },
+  {
+    "kind": "isobaric_heat",
+    "chapter": "05",
+    "prompt": "$1,5$ mol khí lý tưởng lưỡng nguyên tử được nung nóng đẳng áp từ $320$ K đến $400$ K. Bỏ qua kích thích dao động, lấy $C_p=7R/2$, $R=8{,}315$ J/(mol·K). Khí nhận nhiệt lượng xấp xỉ bao nhiêu?",
+    "options": [
+      "2494,5 J",
+      "6984,6 J",
+      "997,8 J",
+      "3492,3 J"
+    ],
+    "answer": 3,
+    "explanation": "$Q=nC_p\\Delta T=1,5\\cdot\\frac72\\cdot8.315\\cdot(400-320)=3492,3$ J. Đẳng áp dùng $C_p$, không dùng $C_V=5R/2$. Do nhiệt độ tăng nên $Q>0$.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 21,
+    "verification": {
+      "value": 3492.2999999999997,
+      "unit": "J",
+      "parameters": {
+        "n": 1.5,
+        "t1": 320,
+        "t2": 400
+      }
+    },
+    "number": 15,
+    "id": "05-15"
+  },
+  {
+    "kind": "instant_angular_speed",
+    "chapter": "03",
+    "prompt": "Đĩa quay có tọa độ góc $\\theta=4t^2-10t+2$ (rad, s). Tốc độ góc tại $t=1$ s bằng bao nhiêu?",
+    "options": [
+      "4 rad/s",
+      "-4 rad/s",
+      "-2 rad/s",
+      "2 rad/s"
+    ],
+    "answer": 3,
+    "explanation": "Vận tốc góc $\\omega=d\\theta/dt=8t-10$, nên $\\omega(1)=-2$ rad/s. Tốc độ góc là độ lớn $|\\omega|=2$ rad/s và luôn không âm.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 22,
+    "verification": {
+      "value": 2,
+      "unit": "rad/s",
+      "parameters": {
+        "a": 4,
+        "b": 10,
+        "t": 1
+      }
+    },
+    "number": 18,
+    "id": "03-18"
+  },
+  {
+    "kind": "dot_product_work",
+    "chapter": "02",
+    "prompt": "Lực không đổi $\\vec F=25\\vec i+10\\vec j$ N làm vật dịch chuyển $\\vec s=2\\vec i+4\\vec j$ m. Công của lực bằng bao nhiêu?",
+    "options": [
+      "180 J",
+      "90 J",
+      "40 J",
+      "50 J"
+    ],
+    "answer": 1,
+    "explanation": "$A=\\vec F\\cdot\\vec s=F_xs_x+F_ys_y=25\\cdot2+10\\cdot4=90$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 23,
+    "verification": {
+      "value": 90,
+      "unit": "J",
+      "parameters": {
+        "fx": 25,
+        "fy": 10,
+        "sx": 2,
+        "sy": 4
+      }
+    },
+    "number": 21,
+    "id": "02-21"
+  },
+  {
+    "kind": "angular_definition",
+    "chapter": "03",
+    "prompt": "Gia tốc góc trung bình của một vật rắn quay được xác định bằng biểu thức nào?",
+    "options": [
+      "$\\bar\\alpha=(\\theta_2-\\theta_1)/(t_2-t_1)$.",
+      "$\\bar\\alpha=(\\omega_2-\\omega_1)/(t_2-t_1)$.",
+      "$\\bar\\alpha=\\omega_1+\\omega_2$.",
+      "$\\bar\\alpha=I\\omega$."
+    ],
+    "answer": 1,
+    "explanation": "Gia tốc góc trung bình là độ biến thiên vận tốc góc trên một đơn vị thời gian, đơn vị rad/s². Độ dời góc chia thời gian là vận tốc góc trung bình.",
+    "section": 1,
+    "exam": 3,
+    "sourceNumber": 24,
+    "verification": {},
+    "number": 3,
+    "id": "03-3"
+  },
+  {
+    "kind": "trajectory",
+    "chapter": "01",
+    "prompt": "Chất điểm có $\\vec r=3t\\vec i+(12t-54t^3)\\vec j$ (cm, s). Khi $x,y$ đo bằng cm, phương trình quỹ đạo là gì?",
+    "options": [
+      "$y=4x^2-2x^3$",
+      "$y=4x-2x^3$",
+      "$y=12x-54x^3$",
+      "$y=4x+2x^3$"
+    ],
+    "answer": 1,
+    "explanation": "Từ $x=3t$ suy ra $t=x/3$. Thay vào $y=12t-54t^3$ được $y=(12/3)x-(54/3^3)x^3$, tức $y=4x-2x^3$. Cần chia hệ số bậc ba cho $3^3$, không phải $3$.",
+    "section": 2,
+    "exam": 3,
+    "sourceNumber": 25,
+    "verification": {
+      "ax": 3,
+      "by": 12,
+      "cy": 54
+    },
+    "number": 12,
+    "id": "01-12"
+  }
+]

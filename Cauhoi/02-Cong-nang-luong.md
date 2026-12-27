@@ -1,0 +1,225 @@
+# Bộ câu hỏi: Công, năng lượng và lò xo
+
+**Tổng số câu:** 21
+
+Biên soạn mới theo dạng đề minh họa mã 899 trong `deon/`; không phải đề chính thức.
+Mọi số gần đúng được làm tròn đến hai chữ số thập phân.
+
+## Phần I. Kiến thức nền tảng
+
+**Câu 1.** Công của lực ma sát trượt khi một vật trượt trên mặt phẳng cố định nói chung có đặc điểm nào?
+
+A. Phụ thuộc vào đường đi của vật.
+B. Luôn dương.
+C. Chỉ phụ thuộc điểm đầu và điểm cuối.
+D. Luôn bằng không.
+
+**Câu 2.** Trên mặt phẳng ngang cố định, cùng một vật trượt giữa hai điểm theo hai đường có độ dài khác nhau; hệ số ma sát không đổi. Kết luận nào đúng?
+
+A. Công ma sát chỉ do độ cao hai đầu quyết định.
+B. Đường dài hơn có công ma sát âm với độ lớn lớn hơn.
+C. Công ma sát trên hai đường luôn bằng nhau.
+D. Đường dài hơn có công ma sát dương.
+
+**Câu 3.** Trong các lực sau, lực nào không phải là lực thế?
+
+A. Lực đàn hồi của lò xo lý tưởng.
+B. Lực hấp dẫn Newton.
+C. Lực ma sát trượt.
+D. Trọng lực gần mặt đất.
+
+## Phần II. Bài tập vận dụng
+
+**Câu 4.** Lò xo lý tưởng có $k=80$ N/m gắn với vật khối lượng $200$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $60$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?
+
+A. -3 cm
+B. 6 cm
+C. 3 cm
+D. 1,5 cm
+
+**Câu 5.** Lò xo có độ cứng $k=500$ N/m. Khi độ dãn giảm từ $10$ cm xuống $6$ cm, công của lực đàn hồi là bao nhiêu?
+
+A. 1,6 J
+B. 0,8 J
+C. -1,6 J
+D. 3,2 J
+
+**Câu 6.** Thả rơi vật khối lượng $400$ g từ độ cao $3$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?
+
+A. 12 J
+B. 6 J
+C. 12000 J
+D. 24 J
+
+**Câu 7.** Đoàn tàu khối lượng $600$ tấn tăng tốc từ $18$ km/h lên $54$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?
+
+A. -60 MJ
+B. 120 MJ
+C. 30 MJ
+D. 60 MJ
+
+**Câu 8.** Lò xo lý tưởng có độ cứng $400$ N/m bị nén $3$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?
+
+A. -180 mJ
+B. 180 mJ
+C. 360 mJ
+D. 90 mJ
+
+**Câu 9.** Lực không đổi $\vec F=12\vec i+16\vec j$ N làm vật dịch chuyển $\vec s=3\vec i+4\vec j$ m. Công của lực bằng bao nhiêu?
+
+A. 100 J
+B. 200 J
+C. 36 J
+D. 64 J
+
+**Câu 10.** Lò xo lý tưởng có $k=100$ N/m gắn với vật khối lượng $250$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $80$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?
+
+A. -4 cm
+B. 2 cm
+C. 8 cm
+D. 4 cm
+
+**Câu 11.** Lò xo có độ cứng $k=800$ N/m. Khi độ dãn giảm từ $8$ cm xuống $4$ cm, công của lực đàn hồi là bao nhiêu?
+
+A. 0,96 J
+B. 3,84 J
+C. 1,92 J
+D. -1,92 J
+
+**Câu 12.** Thả rơi vật khối lượng $250$ g từ độ cao $8$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?
+
+A. 10 J
+B. 40 J
+C. 20 J
+D. 20000 J
+
+**Câu 13.** Đoàn tàu khối lượng $400$ tấn tăng tốc từ $36$ km/h lên $72$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?
+
+A. 30 MJ
+B. -60 MJ
+C. 60 MJ
+D. 120 MJ
+
+**Câu 14.** Lò xo lý tưởng có độ cứng $200$ N/m bị nén $4$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?
+
+A. 160 mJ
+B. 80 mJ
+C. -160 mJ
+D. 320 mJ
+
+**Câu 15.** Lực không đổi $\vec F=15\vec i+20\vec j$ N làm vật dịch chuyển $\vec s=4\vec i+2\vec j$ m. Công của lực bằng bao nhiêu?
+
+A. 200 J
+B. 100 J
+C. 40 J
+D. 60 J
+
+**Câu 16.** Lò xo lý tưởng có $k=64$ N/m gắn với vật khối lượng $160$ g trên mặt phẳng ngang không ma sát. Tại vị trí lò xo không biến dạng, truyền cho vật tốc độ $120$ cm/s dọc trục lò xo. Độ biến dạng cực đại là bao nhiêu?
+
+A. 3 cm
+B. 12 cm
+C. 6 cm
+D. -6 cm
+
+**Câu 17.** Lò xo có độ cứng $k=400$ N/m. Khi độ dãn giảm từ $12$ cm xuống $6$ cm, công của lực đàn hồi là bao nhiêu?
+
+A. -2,16 J
+B. 1,08 J
+C. 2,16 J
+D. 4,32 J
+
+**Câu 18.** Thả rơi vật khối lượng $600$ g từ độ cao $5$ m. Bỏ qua lực cản, lấy $g=10$ m/s², mốc thế năng tại mặt đất. Cơ năng của vật khi ở độ cao $h/2$ là bao nhiêu?
+
+A. 30 J
+B. 30000 J
+C. 15 J
+D. 60 J
+
+**Câu 19.** Đoàn tàu khối lượng $500$ tấn tăng tốc từ $18$ km/h lên $36$ km/h trên đường ngang. Công của hợp lực tác dụng lên tàu bằng bao nhiêu?
+
+A. 18,75 MJ
+B. 37,5 MJ
+C. 9,38 MJ
+D. -18,75 MJ
+
+**Câu 20.** Lò xo lý tưởng có độ cứng $600$ N/m bị nén $2$ cm. Chọn thế năng bằng không khi lò xo không biến dạng. Thế năng đàn hồi bằng bao nhiêu?
+
+A. 240 mJ
+B. 120 mJ
+C. 60 mJ
+D. -120 mJ
+
+**Câu 21.** Lực không đổi $\vec F=25\vec i+10\vec j$ N làm vật dịch chuyển $\vec s=2\vec i+4\vec j$ m. Công của lực bằng bao nhiêu?
+
+A. 180 J
+B. 90 J
+C. 40 J
+D. 50 J
+
+## Đáp án và giải thích chi tiết
+
+| Câu | Đáp án |
+| --- | --- |
+| 1 | A |
+| 2 | B |
+| 3 | C |
+| 4 | C |
+| 5 | A |
+| 6 | A |
+| 7 | D |
+| 8 | B |
+| 9 | A |
+| 10 | D |
+| 11 | C |
+| 12 | C |
+| 13 | C |
+| 14 | A |
+| 15 | B |
+| 16 | C |
+| 17 | C |
+| 18 | A |
+| 19 | A |
+| 20 | B |
+| 21 | B |
+
+- **Câu 1 (A):** Với lực ma sát trượt có độ lớn không đổi trên mặt phẳng cố định, $A_{ms}=-\mu Ns$. Công phụ thuộc quãng đường $s$, vì vậy lực ma sát trượt không phải lực thế.
+
+- **Câu 2 (B):** $N=mg$ và $A_{ms}=-\mu mgs$. Quãng đường càng dài thì độ lớn công cản càng lớn. Giả sử vật trượt suốt đường và mặt phẳng đứng yên.
+
+- **Câu 3 (C):** Lực thế có công chỉ phụ thuộc hai đầu quỹ đạo. Công ma sát trượt phụ thuộc đường đi nên không thể gán cho nó một thế năng chỉ phụ thuộc vị trí.
+
+- **Câu 4 (C):** Đổi $m=0,2$ kg, $v_0=0,6$ m/s. Bảo toàn cơ năng: $\frac12mv_0^2=\frac12kA^2$. Suy ra $A=v_0\sqrt{m/k}=0,03$ m $=3$ cm. Không nhầm cm/s với m/s.
+
+- **Câu 5 (A):** Công lực đàn hồi $A=U_1-U_2=\frac12k(x_1^2-x_2^2)=\frac12\cdot500(0,1^2-0,06^2)=1,6$ J. Công dương vì thế năng đàn hồi giảm.
+
+- **Câu 6 (A):** Cơ năng bảo toàn: $E=mgh=0,4\cdot10\cdot3=12$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.
+
+- **Câu 7 (D):** Đổi $m=600000$ kg, $v_1=5$ m/s, $v_2=15$ m/s. Định lý động năng: $A=\frac12m(v_2^2-v_1^2)=60\cdot10^6$ J $=60$ MJ. Đây là công hợp lực, không riêng công lực kéo.
+
+- **Câu 8 (B):** $U=\frac12kx^2=\frac12\cdot400\cdot0,03^2=0,18$ J $=180$ mJ. Thế năng đều không âm khi nén hoặc dãn.
+
+- **Câu 9 (A):** $A=\vec F\cdot\vec s=F_xs_x+F_ys_y=12\cdot3+16\cdot4=100$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.
+
+- **Câu 10 (D):** Đổi $m=0,25$ kg, $v_0=0,8$ m/s. Bảo toàn cơ năng: $\frac12mv_0^2=\frac12kA^2$. Suy ra $A=v_0\sqrt{m/k}=0,04$ m $=4$ cm. Không nhầm cm/s với m/s.
+
+- **Câu 11 (C):** Công lực đàn hồi $A=U_1-U_2=\frac12k(x_1^2-x_2^2)=\frac12\cdot800(0,08^2-0,04^2)=1,92$ J. Công dương vì thế năng đàn hồi giảm.
+
+- **Câu 12 (C):** Cơ năng bảo toàn: $E=mgh=0,25\cdot10\cdot8=20$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.
+
+- **Câu 13 (C):** Đổi $m=400000$ kg, $v_1=10$ m/s, $v_2=20$ m/s. Định lý động năng: $A=\frac12m(v_2^2-v_1^2)=60\cdot10^6$ J $=60$ MJ. Đây là công hợp lực, không riêng công lực kéo.
+
+- **Câu 14 (A):** $U=\frac12kx^2=\frac12\cdot200\cdot0,04^2=0,16$ J $=160$ mJ. Thế năng đều không âm khi nén hoặc dãn.
+
+- **Câu 15 (B):** $A=\vec F\cdot\vec s=F_xs_x+F_ys_y=15\cdot4+20\cdot2=100$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.
+
+- **Câu 16 (C):** Đổi $m=0,16$ kg, $v_0=1,2$ m/s. Bảo toàn cơ năng: $\frac12mv_0^2=\frac12kA^2$. Suy ra $A=v_0\sqrt{m/k}=0,06$ m $=6$ cm. Không nhầm cm/s với m/s.
+
+- **Câu 17 (C):** Công lực đàn hồi $A=U_1-U_2=\frac12k(x_1^2-x_2^2)=\frac12\cdot400(0,12^2-0,06^2)=2,16$ J. Công dương vì thế năng đàn hồi giảm.
+
+- **Câu 18 (A):** Cơ năng bảo toàn: $E=mgh=0,6\cdot10\cdot5=30$ J. Ở $h/2$, thế năng và động năng đều bằng $E/2$ nhưng tổng vẫn là $E$.
+
+- **Câu 19 (A):** Đổi $m=500000$ kg, $v_1=5$ m/s, $v_2=10$ m/s. Định lý động năng: $A=\frac12m(v_2^2-v_1^2)=18,75\cdot10^6$ J $=18,75$ MJ. Đây là công hợp lực, không riêng công lực kéo.
+
+- **Câu 20 (B):** $U=\frac12kx^2=\frac12\cdot600\cdot0,02^2=0,12$ J $=120$ mJ. Thế năng đều không âm khi nén hoặc dãn.
+
+- **Câu 21 (B):** $A=\vec F\cdot\vec s=F_xs_x+F_ys_y=25\cdot2+10\cdot4=90$ J. Phải lấy tích vô hướng, không nhân độ lớn hai vectơ nếu chưa xét góc giữa chúng.
